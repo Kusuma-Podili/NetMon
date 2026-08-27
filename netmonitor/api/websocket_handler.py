@@ -10,7 +10,7 @@ from __future__ import annotations
 import json
 import threading
 import logging
-from typing import Set, Dict, Any, Callable
+from typing import Set, Dict, Any, Callable, Optional
 
 logger = logging.getLogger("netmonitor.api.websocket")
 

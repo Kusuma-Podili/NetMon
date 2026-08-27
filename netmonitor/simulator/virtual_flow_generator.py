@@ -13,7 +13,7 @@ import socket
 import random
 import threading
 import logging
-from typing import List
+from typing import List, Optional
 
 from netmonitor.protocols.netflow_v5 import NetFlowV5Packet, NetFlowV5Record
 

@@ -8,7 +8,7 @@ detects added/removed interface blocks, ACL changes, and tracks compliance drift
 
 from __future__ import annotations
 import difflib
-from typing import List, Dict, Any, Tuple
+from typing import List, Dict, Any, Tuple, Optional
 from dataclasses import dataclass
 
 

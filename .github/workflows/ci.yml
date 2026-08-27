@@ -16,10 +16,10 @@ jobs:
         python-version: ["3.10", "3.11", "3.12"]
 
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v4
 
     - name: Set up Python ${{ matrix.python-version }}
-      uses: actions/setup-python@v4
+      uses: actions/setup-python@v5
       with:
         python-version: ${{ matrix.python-version }}
 
@@ -28,62 +28,22 @@ jobs:
         python -m pip install --upgrade pip
         pip install -e .
 
-    - name: Run ASN.1 and SNMP Protocol Tests
+    - name: Run Complete Test Suite
       run: |
-        python -m unittest tests/test_asn1_snmp.py -v
-
-    - name: Run Flow Parser Tests (NetFlow/sFlow/IPFIX)
-      run: |
-        python -m unittest tests/test_flow_parsers.py -v
-
-    - name: Run DPI & Packet Dissector Tests
-      run: |
-        python -m unittest tests/test_dpi_packet.py -v
-
-    - name: Run Topology Graph Algorithm Tests
-      run: |
-        python -m unittest tests/test_topology_engine.py -v
-
-    - name: Run Time-Series & Anomaly Detection Tests
-      run: |
-        python -m unittest tests/test_time_series_anomaly.py -v
-
-    - name: Run Alerting & Escalation Tests
-      run: |
-        python -m unittest tests/test_alerting_rules.py -v
-
-    - name: Run IPAM Subnet & Conflict Tests
-      run: |
-        python -m unittest tests/test_ipam_subnet.py -v
-
-    - name: Run Config Drift & Compliance Tests
-      run: |
-        python -m unittest tests/test_config_diff.py -v
-
-    - name: Run REST API Integration Tests
-      run: |
-        python -m unittest tests/test_api_endpoints.py -v
-
-    - name: Run Virtual Network Simulator Tests
-      run: |
-        python -m unittest tests/test_simulator.py -v
-
-    - name: Run End-to-End Telemetry Pipeline Tests
-      run: |
-        python -m unittest tests/test_e2e_pipeline.py -v
+        python -m unittest discover -s tests -p "test_*.py" -v
 
   docker:
     name: Docker Build Verification
     runs-on: ubuntu-latest
     needs: test
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v4
 
     - name: Set up Docker Buildx
-      uses: docker/setup-buildx-action@v2
+      uses: docker/setup-buildx-action@v3
 
     - name: Build Core Docker Image
-      uses: docker/build-push-action@v4
+      uses: docker/build-push-action@v5
       with:
         context: .
         file: ./Dockerfile
@@ -91,7 +51,7 @@ jobs:
         tags: netmonitor/core:latest
 
     - name: Build Simulator Docker Image
-      uses: docker/build-push-action@v4
+      uses: docker/build-push-action@v5
       with:
         context: .
         file: ./Dockerfile.simulator

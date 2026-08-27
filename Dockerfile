@@ -3,7 +3,7 @@ FROM python:3.11-slim
 
 WORKDIR /app
 
-# Install system utilities (libpcap-dev for raw sockets if needed)
+# Install system utilities
 RUN apt-get update && apt-get install -y --no-install-recommends \
     gcc \
     iputils-ping \
@@ -11,7 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     && rm -rf /var/lib/apt/lists/*
 
 # Copy project files
-COPY pyproject.toml setup.py README.md LICENSE /app/
+COPY pyproject.toml setup.py README.md /app/
 COPY netmonitor /app/netmonitor
 
 # Install netmonitor
@@ -24,4 +24,4 @@ ENV NETMONITOR_PORT=8080
 ENV NETMONITOR_DATA_DIR=/app/data
 
 # Start NetMonitor Core
-CMD ["python", "-m", "netmonitor.cli", "start", "--port", "8080"]
+CMD ["python", "-m", "netmonitor", "start", "--port", "8080"]

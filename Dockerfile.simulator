@@ -4,7 +4,7 @@ FROM python:3.11-slim
 WORKDIR /app
 
 # Copy project files
-COPY pyproject.toml setup.py README.md LICENSE /app/
+COPY pyproject.toml setup.py README.md /app/
 COPY netmonitor /app/netmonitor
 
 RUN pip install --no-cache-dir -e .
