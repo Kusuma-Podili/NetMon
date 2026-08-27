@@ -1,0 +1,120 @@
+IF-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, mib-2,
+    NOTIFICATION-TYPE                        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue,
+    RowStatus, TimeStamp, AutonomousType,
+    TestAndIncr                             FROM SNMPv2-TC
+    MODULE-COMPLIANCE, OBJECT-GROUP,
+    NOTIFICATION-GROUP                       FROM SNMPv2-CONF
+    snmpTraps                                FROM SNMPv2-MIB
+    InterfaceIndex, InterfaceIndexOrZero,
+    ifGeneralInformationGroup, ifFixedLengthGroup,
+    ifHCPacketGroup, ifVHCPacketGroup,
+    ifRcvAddressGroup, ifCompliance,
+    ifCompliance2                            FROM IF-MIB;
+
+ifMIB MODULE-IDENTITY
+    LAST-UPDATED "200006080000Z"
+    ORGANIZATION "IETF Interfaces MIB Working Group"
+    CONTACT-INFO "Keith McCloghrie"
+    DESCRIPTION
+            "The MIB module to describe generic objects for network interface
+            sub-layers and 64-bit high-capacity packet and octet counters."
+    ::= { mib-2 31 }
+
+ifMIBObjects OBJECT IDENTIFIER ::= { ifMIB 1 }
+
+ifXTable OBJECT-TYPE
+    SYNTAX      SEQUENCE OF IfXEntry
+    MAX-ACCESS  not-accessible
+    STATUS      current
+    DESCRIPTION
+            "A list of interface entries containing additional objects including
+            high capacity counters."
+    ::= { ifMIBObjects 1 }
+
+ifXEntry OBJECT-TYPE
+    SYNTAX      IfXEntry
+    MAX-ACCESS  not-accessible
+    STATUS      current
+    DESCRIPTION
+            "An entry containing additional management information applicable to
+            a particular interface."
+    AUGMENTS    { ifEntry }
+    ::= { ifXTable 1 }
+
+IfXEntry ::=
+    SEQUENCE {
+        ifName                   DisplayString,
+        ifInMulticastPkts        Counter32,
+        ifInBroadcastPkts        Counter32,
+        ifOutMulticastPkts       Counter32,
+        ifOutBroadcastPkts       Counter32,
+        ifHCInOctets             Counter64,
+        ifHCInUcastPkts          Counter64,
+        ifHCInMulticastPkts      Counter64,
+        ifHCInBroadcastPkts      Counter64,
+        ifHCOutOctets            Counter64,
+        ifHCOutUcastPkts         Counter64,
+        ifHCOutMulticastPkts     Counter64,
+        ifHCOutBroadcastPkts     Counter64,
+        ifLinkUpDownTrapEnable   INTEGER,
+        ifHighSpeed              Gauge32,
+        ifPromiscuousMode        TruthValue,
+        ifConnectorPresent       TruthValue,
+        ifAlias                  DisplayString,
+        ifCounterDiscontinuityTime TimeStamp
+    }
+
+ifName OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION
+            "The textual name of the interface. The value of this object
+            should be the name of the interface as assigned by the local
+            device, e.g., 'fastethernet0/1' or 'ge-0/0/0'."
+    ::= { ifXEntry 1 }
+
+ifHCInOctets OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION
+            "The total number of octets received on the interface, including
+            framing characters. This object is a 64-bit version of ifInOctets."
+    ::= { ifXEntry 6 }
+
+ifHCOutOctets OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION
+            "The total number of octets transmitted out of the interface,
+            including framing characters. This object is a 64-bit version of
+            ifOutOctets."
+    ::= { ifXEntry 10 }
+
+ifHighSpeed OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION
+            "An estimate of the interface's current bandwidth in units of
+            1,000,000 bits per second (e.g. 1000 for 1Gbps, 10000 for 10Gbps)."
+    ::= { ifXEntry 15 }
+
+ifAlias OBJECT-TYPE
+    SYNTAX      DisplayString (SIZE(0..64))
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION
+            "This object is an 'alias' name for the interface as specified by a
+            network manager, and provides a non-volatile 'handle' for the
+            interface."
+    ::= { ifXEntry 18 }
+
+END

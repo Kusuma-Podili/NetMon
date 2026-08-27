@@ -1,0 +1,75 @@
+CISCO-STACK-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Integer32, Gauge32
+        FROM SNMPv2-SMI
+    DisplayString
+        FROM SNMPv2-TC
+    ciscoProducts, ciscoMgmt
+        FROM CISCO-SMI;
+
+ciscoStackMIB MODULE-IDENTITY
+    LAST-UPDATED "200212180000Z"
+    ORGANIZATION "Cisco Systems, Inc."
+    CONTACT-INFO "Cisco Systems Enterprise Support"
+    DESCRIPTION
+            "The MIB module for managing chassis, line cards, power supplies,
+            and fans on Cisco Catalyst and Nexus switches."
+    ::= { ciscoMgmt 500 }
+
+ciscoStackMIBObjects OBJECT IDENTIFIER ::= { ciscoStackMIB 1 }
+
+chasTable OBJECT-TYPE
+    SYNTAX      SEQUENCE OF ChasEntry
+    MAX-ACCESS  not-accessible
+    STATUS      current
+    DESCRIPTION
+            "A table of chassis-level hardware properties."
+    ::= { ciscoStackMIBObjects 1 }
+
+chasEntry OBJECT-TYPE
+    SYNTAX      ChasEntry
+    MAX-ACCESS  not-accessible
+    STATUS      current
+    DESCRIPTION
+            "A chassis entry containing hardware specifications."
+    INDEX       { chasIndex }
+    ::= { chasTable 1 }
+
+ChasEntry ::=
+    SEQUENCE {
+        chasIndex               Integer32,
+        chasType                OBJECT IDENTIFIER,
+        chasDescr               DisplayString,
+        chasSerialNumber        DisplayString,
+        chasPowerSupply1Status  INTEGER,
+        chasPowerSupply2Status  INTEGER,
+        chasFanStatus           INTEGER,
+        chasTemperature         Gauge32
+    }
+
+chasIndex OBJECT-TYPE
+    SYNTAX      Integer32 (1..255)
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION
+            "Unique index for chassis entry."
+    ::= { chasEntry 1 }
+
+chasSerialNumber OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION
+            "Hardware chassis serial number."
+    ::= { chasEntry 4 }
+
+chasTemperature OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION
+            "Internal chassis thermal sensor temperature in Celsius."
+    ::= { chasEntry 8 }
+
+END

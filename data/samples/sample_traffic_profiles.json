@@ -1,0 +1,27 @@
+{
+  "profiles": [
+    {
+      "name": "enterprise_mix",
+      "description": "Balanced corporate traffic: 60% HTTPS web, 20% Database SQL, 10% DNS, 5% SSH, 5% VoIP",
+      "flows_per_second": 250,
+      "burst_multiplier": 1.5,
+      "services": [
+        { "protocol": "TCP", "port": 443, "weight": 60, "avg_bytes": 14500 },
+        { "protocol": "TCP", "port": 5432, "weight": 20, "avg_bytes": 62000 },
+        { "protocol": "UDP", "port": 53, "weight": 10, "avg_bytes": 128 },
+        { "protocol": "TCP", "port": 22, "weight": 5, "avg_bytes": 4096 },
+        { "protocol": "UDP", "port": 5060, "weight": 5, "avg_bytes": 1024 }
+      ]
+    },
+    {
+      "name": "ddos_volumetric",
+      "description": "High-volume UDP reflection attack targeting edge routers",
+      "flows_per_second": 15000,
+      "burst_multiplier": 5.0,
+      "services": [
+        { "protocol": "UDP", "port": 123, "weight": 80, "avg_bytes": 1400 },
+        { "protocol": "UDP", "port": 53, "weight": 20, "avg_bytes": 1400 }
+      ]
+    }
+  ]
+}

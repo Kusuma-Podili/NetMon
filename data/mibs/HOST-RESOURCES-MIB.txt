@@ -1,0 +1,71 @@
+HOST-RESOURCES-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Integer32, Gauge32,
+    Counter32, TimeTicks, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, DateAndTime, AutonomousType
+        FROM SNMPv2-TC;
+
+host MODULE-IDENTITY
+    LAST-UPDATED "200003060000Z"
+    ORGANIZATION "IETF Host Resources MIB Working Group"
+    CONTACT-INFO "Steve Waldbusser"
+    DESCRIPTION
+            "The MIB Module for managing host operating systems, storage devices,
+            memory pools, file systems, and CPU processor load."
+    ::= { mib-2 25 }
+
+hrSystem        OBJECT IDENTIFIER ::= { host 1 }
+hrStorage       OBJECT IDENTIFIER ::= { host 2 }
+hrDevice        OBJECT IDENTIFIER ::= { host 3 }
+
+hrSystemUptime OBJECT-TYPE
+    SYNTAX     TimeTicks
+    MAX-ACCESS read-only
+    STATUS     current
+    DESCRIPTION
+            "The amount of time since this host was last rebooted."
+    ::= { hrSystem 1 }
+
+hrSystemProcesses OBJECT-TYPE
+    SYNTAX     Gauge32
+    MAX-ACCESS read-only
+    STATUS     current
+    DESCRIPTION
+            "The number of currently loaded processes in kernel process table."
+    ::= { hrSystem 6 }
+
+hrProcessorTable OBJECT-TYPE
+    SYNTAX     SEQUENCE OF HrProcessorEntry
+    MAX-ACCESS not-accessible
+    STATUS     current
+    DESCRIPTION
+            "The (conceptual) table of processors contained by the host."
+    ::= { hrDevice 3 }
+
+hrProcessorEntry OBJECT-TYPE
+    SYNTAX     HrProcessorEntry
+    MAX-ACCESS not-accessible
+    STATUS     current
+    DESCRIPTION
+            "A (conceptual) entry for one processor contained by the host."
+    INDEX      { hrDeviceIndex }
+    ::= { hrProcessorTable 1 }
+
+HrProcessorEntry ::= SEQUENCE {
+    hrDeviceIndex     Integer32,
+    hrProcessorFrwID  AutonomousType,
+    hrProcessorLoad   Integer32
+}
+
+hrProcessorLoad OBJECT-TYPE
+    SYNTAX     Integer32 (0..100)
+    MAX-ACCESS read-only
+    STATUS     current
+    DESCRIPTION
+            "The average, over the last minute, of the percentage of time
+            that this processor was not idle."
+    ::= { hrProcessorEntry 2 }
+
+END
