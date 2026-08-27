@@ -1,0 +1,14 @@
+{
+  "name": "netmon-enterprise",
+  "version": "2.4.0",
+  "description": "NetMon Enterprise Network Monitoring and Management Platform",
+  "private": true,
+  "license": "UNLICENSED",
+  "scripts": {
+    "test": "python -m unittest discover -s tests -p 'test_*.py'"
+  },
+  "devDependencies": {
+    "d3": "^7.8.5",
+    "chart.js": "^4.4.1"
+  }
+}

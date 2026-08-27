@@ -8,13 +8,13 @@ version = "2.4.0"
 description = "Enterprise Network Monitoring, IPAM, Flow Analytics, and DPI Platform"
 readme = "README.md"
 authors = [{ name = "NetMonitor Core Team", email = "dev@netmonitor.io" }]
-license = { text = "Apache-2.0" }
+license = { text = "Proprietary" }
 requires-python = ">=3.10"
 classifiers = [
     "Development Status :: 5 - Production/Stable",
     "Intended Audience :: System Administrators",
     "Intended Audience :: Telecommunications Industry",
-    "License :: OSI Approved :: Apache Software License",
+    "License :: Other/Proprietary License",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.10",

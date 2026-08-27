@@ -19,11 +19,12 @@ setup(
     long_description_content_type="text/markdown",
     url="https://github.com/netmonitor-org/netmonitor",
     packages=find_packages(exclude=["tests*", "docs*"]),
+    license="Proprietary",
     include_package_data=True,
     classifiers=[
         "Development Status :: 5 - Production/Stable",
         "Intended Audience :: System Administrators",
-        "License :: OSI Approved :: Apache Software License",
+        "License :: Other/Proprietary License",
         "Operating System :: OS Independent",
         "Programming Language :: Python :: 3",
         "Programming Language :: Python :: 3.10",
