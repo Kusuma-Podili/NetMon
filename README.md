@@ -1,7 +1,7 @@
 # NetMonitor – Enterprise Network Monitoring and Management Platform
 
 [![CI Pipeline](https://github.com/netmonitor-org/netmonitor/actions/workflows/ci.yml/badge.svg)](https://github.com/netmonitor-org/netmonitor/actions)
-[![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+[![License: Proprietary](https://img.shields.io/badge/License-Proprietary-red.svg)]()
 [![Python Version](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-brightgreen.svg)](https://www.python.org/)
 [![Code Style: Black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
 [![Lines of Code](https://img.shields.io/badge/LOC-50k%2B-orange.svg)]()
@@ -107,4 +107,4 @@ python -m unittest discover -s tests -p "test_*.py" -v
 ---
 
 ## License
-Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE) for details.
+Proprietary and Confidential. Copyright (c) 2026 NetMon Enterprise Platform. All rights reserved.
