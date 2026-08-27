@@ -1,0 +1,324 @@
+PALOALTO-THREAT-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+PALOALTO_THREAT_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "Palo Alto WildFire and Threat Prevention MIB"
+    ::= { 1.3.6.1.4.1.25461.1.2 }
+
+paloaltothreatmibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject1."
+    ::= { PALOALTO_THREAT_MIB 1 }
+
+paloaltothreatmibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject2."
+    ::= { PALOALTO_THREAT_MIB 2 }
+
+paloaltothreatmibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject3."
+    ::= { PALOALTO_THREAT_MIB 3 }
+
+paloaltothreatmibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject4."
+    ::= { PALOALTO_THREAT_MIB 4 }
+
+paloaltothreatmibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject5."
+    ::= { PALOALTO_THREAT_MIB 5 }
+
+paloaltothreatmibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject6."
+    ::= { PALOALTO_THREAT_MIB 6 }
+
+paloaltothreatmibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject7."
+    ::= { PALOALTO_THREAT_MIB 7 }
+
+paloaltothreatmibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject8."
+    ::= { PALOALTO_THREAT_MIB 8 }
+
+paloaltothreatmibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject9."
+    ::= { PALOALTO_THREAT_MIB 9 }
+
+paloaltothreatmibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject10."
+    ::= { PALOALTO_THREAT_MIB 10 }
+
+paloaltothreatmibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject11."
+    ::= { PALOALTO_THREAT_MIB 11 }
+
+paloaltothreatmibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject12."
+    ::= { PALOALTO_THREAT_MIB 12 }
+
+paloaltothreatmibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject13."
+    ::= { PALOALTO_THREAT_MIB 13 }
+
+paloaltothreatmibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject14."
+    ::= { PALOALTO_THREAT_MIB 14 }
+
+paloaltothreatmibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject15."
+    ::= { PALOALTO_THREAT_MIB 15 }
+
+paloaltothreatmibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject16."
+    ::= { PALOALTO_THREAT_MIB 16 }
+
+paloaltothreatmibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject17."
+    ::= { PALOALTO_THREAT_MIB 17 }
+
+paloaltothreatmibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject18."
+    ::= { PALOALTO_THREAT_MIB 18 }
+
+paloaltothreatmibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject19."
+    ::= { PALOALTO_THREAT_MIB 19 }
+
+paloaltothreatmibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject20."
+    ::= { PALOALTO_THREAT_MIB 20 }
+
+paloaltothreatmibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject21."
+    ::= { PALOALTO_THREAT_MIB 21 }
+
+paloaltothreatmibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject22."
+    ::= { PALOALTO_THREAT_MIB 22 }
+
+paloaltothreatmibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject23."
+    ::= { PALOALTO_THREAT_MIB 23 }
+
+paloaltothreatmibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject24."
+    ::= { PALOALTO_THREAT_MIB 24 }
+
+paloaltothreatmibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject25."
+    ::= { PALOALTO_THREAT_MIB 25 }
+
+paloaltothreatmibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject26."
+    ::= { PALOALTO_THREAT_MIB 26 }
+
+paloaltothreatmibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject27."
+    ::= { PALOALTO_THREAT_MIB 27 }
+
+paloaltothreatmibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject28."
+    ::= { PALOALTO_THREAT_MIB 28 }
+
+paloaltothreatmibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject29."
+    ::= { PALOALTO_THREAT_MIB 29 }
+
+paloaltothreatmibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject30."
+    ::= { PALOALTO_THREAT_MIB 30 }
+
+paloaltothreatmibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject31."
+    ::= { PALOALTO_THREAT_MIB 31 }
+
+paloaltothreatmibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject32."
+    ::= { PALOALTO_THREAT_MIB 32 }
+
+paloaltothreatmibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject33."
+    ::= { PALOALTO_THREAT_MIB 33 }
+
+paloaltothreatmibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject34."
+    ::= { PALOALTO_THREAT_MIB 34 }
+
+paloaltothreatmibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject35."
+    ::= { PALOALTO_THREAT_MIB 35 }
+
+paloaltothreatmibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject36."
+    ::= { PALOALTO_THREAT_MIB 36 }
+
+paloaltothreatmibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject37."
+    ::= { PALOALTO_THREAT_MIB 37 }
+
+paloaltothreatmibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject38."
+    ::= { PALOALTO_THREAT_MIB 38 }
+
+paloaltothreatmibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject39."
+    ::= { PALOALTO_THREAT_MIB 39 }
+
+paloaltothreatmibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject40."
+    ::= { PALOALTO_THREAT_MIB 40 }
+
+paloaltothreatmibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject41."
+    ::= { PALOALTO_THREAT_MIB 41 }
+
+paloaltothreatmibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject42."
+    ::= { PALOALTO_THREAT_MIB 42 }
+
+paloaltothreatmibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject43."
+    ::= { PALOALTO_THREAT_MIB 43 }
+
+paloaltothreatmibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltothreatmibObject44."
+    ::= { PALOALTO_THREAT_MIB 44 }
+
+END

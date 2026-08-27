@@ -1,0 +1,324 @@
+UDP-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+UDP_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "RFC 2013 UDP Management Information Base"
+    ::= { 1.3.6.1.2.1.7 }
+
+udpmibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject1."
+    ::= { UDP_MIB 1 }
+
+udpmibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject2."
+    ::= { UDP_MIB 2 }
+
+udpmibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject3."
+    ::= { UDP_MIB 3 }
+
+udpmibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject4."
+    ::= { UDP_MIB 4 }
+
+udpmibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject5."
+    ::= { UDP_MIB 5 }
+
+udpmibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject6."
+    ::= { UDP_MIB 6 }
+
+udpmibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject7."
+    ::= { UDP_MIB 7 }
+
+udpmibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject8."
+    ::= { UDP_MIB 8 }
+
+udpmibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject9."
+    ::= { UDP_MIB 9 }
+
+udpmibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject10."
+    ::= { UDP_MIB 10 }
+
+udpmibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject11."
+    ::= { UDP_MIB 11 }
+
+udpmibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject12."
+    ::= { UDP_MIB 12 }
+
+udpmibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject13."
+    ::= { UDP_MIB 13 }
+
+udpmibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject14."
+    ::= { UDP_MIB 14 }
+
+udpmibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject15."
+    ::= { UDP_MIB 15 }
+
+udpmibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject16."
+    ::= { UDP_MIB 16 }
+
+udpmibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject17."
+    ::= { UDP_MIB 17 }
+
+udpmibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject18."
+    ::= { UDP_MIB 18 }
+
+udpmibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject19."
+    ::= { UDP_MIB 19 }
+
+udpmibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject20."
+    ::= { UDP_MIB 20 }
+
+udpmibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject21."
+    ::= { UDP_MIB 21 }
+
+udpmibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject22."
+    ::= { UDP_MIB 22 }
+
+udpmibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject23."
+    ::= { UDP_MIB 23 }
+
+udpmibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject24."
+    ::= { UDP_MIB 24 }
+
+udpmibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject25."
+    ::= { UDP_MIB 25 }
+
+udpmibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject26."
+    ::= { UDP_MIB 26 }
+
+udpmibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject27."
+    ::= { UDP_MIB 27 }
+
+udpmibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject28."
+    ::= { UDP_MIB 28 }
+
+udpmibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject29."
+    ::= { UDP_MIB 29 }
+
+udpmibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject30."
+    ::= { UDP_MIB 30 }
+
+udpmibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject31."
+    ::= { UDP_MIB 31 }
+
+udpmibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject32."
+    ::= { UDP_MIB 32 }
+
+udpmibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject33."
+    ::= { UDP_MIB 33 }
+
+udpmibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject34."
+    ::= { UDP_MIB 34 }
+
+udpmibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject35."
+    ::= { UDP_MIB 35 }
+
+udpmibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject36."
+    ::= { UDP_MIB 36 }
+
+udpmibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject37."
+    ::= { UDP_MIB 37 }
+
+udpmibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject38."
+    ::= { UDP_MIB 38 }
+
+udpmibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject39."
+    ::= { UDP_MIB 39 }
+
+udpmibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject40."
+    ::= { UDP_MIB 40 }
+
+udpmibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject41."
+    ::= { UDP_MIB 41 }
+
+udpmibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject42."
+    ::= { UDP_MIB 42 }
+
+udpmibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject43."
+    ::= { UDP_MIB 43 }
+
+udpmibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for udpmibObject44."
+    ::= { UDP_MIB 44 }
+
+END

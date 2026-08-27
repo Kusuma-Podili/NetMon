@@ -1,0 +1,324 @@
+LLDP-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+LLDP_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "IEEE 802.1AB Link Layer Discovery Protocol MIB"
+    ::= { 1.0.8802.1.1.2 }
+
+lldpmibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject1."
+    ::= { LLDP_MIB 1 }
+
+lldpmibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject2."
+    ::= { LLDP_MIB 2 }
+
+lldpmibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject3."
+    ::= { LLDP_MIB 3 }
+
+lldpmibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject4."
+    ::= { LLDP_MIB 4 }
+
+lldpmibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject5."
+    ::= { LLDP_MIB 5 }
+
+lldpmibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject6."
+    ::= { LLDP_MIB 6 }
+
+lldpmibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject7."
+    ::= { LLDP_MIB 7 }
+
+lldpmibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject8."
+    ::= { LLDP_MIB 8 }
+
+lldpmibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject9."
+    ::= { LLDP_MIB 9 }
+
+lldpmibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject10."
+    ::= { LLDP_MIB 10 }
+
+lldpmibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject11."
+    ::= { LLDP_MIB 11 }
+
+lldpmibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject12."
+    ::= { LLDP_MIB 12 }
+
+lldpmibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject13."
+    ::= { LLDP_MIB 13 }
+
+lldpmibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject14."
+    ::= { LLDP_MIB 14 }
+
+lldpmibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject15."
+    ::= { LLDP_MIB 15 }
+
+lldpmibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject16."
+    ::= { LLDP_MIB 16 }
+
+lldpmibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject17."
+    ::= { LLDP_MIB 17 }
+
+lldpmibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject18."
+    ::= { LLDP_MIB 18 }
+
+lldpmibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject19."
+    ::= { LLDP_MIB 19 }
+
+lldpmibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject20."
+    ::= { LLDP_MIB 20 }
+
+lldpmibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject21."
+    ::= { LLDP_MIB 21 }
+
+lldpmibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject22."
+    ::= { LLDP_MIB 22 }
+
+lldpmibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject23."
+    ::= { LLDP_MIB 23 }
+
+lldpmibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject24."
+    ::= { LLDP_MIB 24 }
+
+lldpmibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject25."
+    ::= { LLDP_MIB 25 }
+
+lldpmibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject26."
+    ::= { LLDP_MIB 26 }
+
+lldpmibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject27."
+    ::= { LLDP_MIB 27 }
+
+lldpmibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject28."
+    ::= { LLDP_MIB 28 }
+
+lldpmibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject29."
+    ::= { LLDP_MIB 29 }
+
+lldpmibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject30."
+    ::= { LLDP_MIB 30 }
+
+lldpmibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject31."
+    ::= { LLDP_MIB 31 }
+
+lldpmibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject32."
+    ::= { LLDP_MIB 32 }
+
+lldpmibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject33."
+    ::= { LLDP_MIB 33 }
+
+lldpmibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject34."
+    ::= { LLDP_MIB 34 }
+
+lldpmibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject35."
+    ::= { LLDP_MIB 35 }
+
+lldpmibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject36."
+    ::= { LLDP_MIB 36 }
+
+lldpmibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject37."
+    ::= { LLDP_MIB 37 }
+
+lldpmibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject38."
+    ::= { LLDP_MIB 38 }
+
+lldpmibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject39."
+    ::= { LLDP_MIB 39 }
+
+lldpmibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject40."
+    ::= { LLDP_MIB 40 }
+
+lldpmibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject41."
+    ::= { LLDP_MIB 41 }
+
+lldpmibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject42."
+    ::= { LLDP_MIB 42 }
+
+lldpmibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject43."
+    ::= { LLDP_MIB 43 }
+
+lldpmibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for lldpmibObject44."
+    ::= { LLDP_MIB 44 }
+
+END

@@ -1,0 +1,324 @@
+ETHER-LIKE-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+ETHER_LIKE_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Telecom Standards"
+    DESCRIPTION "RFC 3635 Ethernet-like Interface Types MIB"
+    ::= { 1.3.6.1.2.1.10.7 }
+
+etherlikemibParam1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam1."
+    ::= { ETHER_LIKE_MIB 1 }
+
+etherlikemibParam2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam2."
+    ::= { ETHER_LIKE_MIB 2 }
+
+etherlikemibParam3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam3."
+    ::= { ETHER_LIKE_MIB 3 }
+
+etherlikemibParam4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam4."
+    ::= { ETHER_LIKE_MIB 4 }
+
+etherlikemibParam5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam5."
+    ::= { ETHER_LIKE_MIB 5 }
+
+etherlikemibParam6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam6."
+    ::= { ETHER_LIKE_MIB 6 }
+
+etherlikemibParam7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam7."
+    ::= { ETHER_LIKE_MIB 7 }
+
+etherlikemibParam8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam8."
+    ::= { ETHER_LIKE_MIB 8 }
+
+etherlikemibParam9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam9."
+    ::= { ETHER_LIKE_MIB 9 }
+
+etherlikemibParam10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam10."
+    ::= { ETHER_LIKE_MIB 10 }
+
+etherlikemibParam11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam11."
+    ::= { ETHER_LIKE_MIB 11 }
+
+etherlikemibParam12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam12."
+    ::= { ETHER_LIKE_MIB 12 }
+
+etherlikemibParam13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam13."
+    ::= { ETHER_LIKE_MIB 13 }
+
+etherlikemibParam14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam14."
+    ::= { ETHER_LIKE_MIB 14 }
+
+etherlikemibParam15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam15."
+    ::= { ETHER_LIKE_MIB 15 }
+
+etherlikemibParam16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam16."
+    ::= { ETHER_LIKE_MIB 16 }
+
+etherlikemibParam17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam17."
+    ::= { ETHER_LIKE_MIB 17 }
+
+etherlikemibParam18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam18."
+    ::= { ETHER_LIKE_MIB 18 }
+
+etherlikemibParam19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam19."
+    ::= { ETHER_LIKE_MIB 19 }
+
+etherlikemibParam20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam20."
+    ::= { ETHER_LIKE_MIB 20 }
+
+etherlikemibParam21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam21."
+    ::= { ETHER_LIKE_MIB 21 }
+
+etherlikemibParam22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam22."
+    ::= { ETHER_LIKE_MIB 22 }
+
+etherlikemibParam23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam23."
+    ::= { ETHER_LIKE_MIB 23 }
+
+etherlikemibParam24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam24."
+    ::= { ETHER_LIKE_MIB 24 }
+
+etherlikemibParam25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam25."
+    ::= { ETHER_LIKE_MIB 25 }
+
+etherlikemibParam26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam26."
+    ::= { ETHER_LIKE_MIB 26 }
+
+etherlikemibParam27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam27."
+    ::= { ETHER_LIKE_MIB 27 }
+
+etherlikemibParam28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam28."
+    ::= { ETHER_LIKE_MIB 28 }
+
+etherlikemibParam29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam29."
+    ::= { ETHER_LIKE_MIB 29 }
+
+etherlikemibParam30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam30."
+    ::= { ETHER_LIKE_MIB 30 }
+
+etherlikemibParam31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam31."
+    ::= { ETHER_LIKE_MIB 31 }
+
+etherlikemibParam32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam32."
+    ::= { ETHER_LIKE_MIB 32 }
+
+etherlikemibParam33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam33."
+    ::= { ETHER_LIKE_MIB 33 }
+
+etherlikemibParam34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam34."
+    ::= { ETHER_LIKE_MIB 34 }
+
+etherlikemibParam35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam35."
+    ::= { ETHER_LIKE_MIB 35 }
+
+etherlikemibParam36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam36."
+    ::= { ETHER_LIKE_MIB 36 }
+
+etherlikemibParam37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam37."
+    ::= { ETHER_LIKE_MIB 37 }
+
+etherlikemibParam38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam38."
+    ::= { ETHER_LIKE_MIB 38 }
+
+etherlikemibParam39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam39."
+    ::= { ETHER_LIKE_MIB 39 }
+
+etherlikemibParam40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam40."
+    ::= { ETHER_LIKE_MIB 40 }
+
+etherlikemibParam41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam41."
+    ::= { ETHER_LIKE_MIB 41 }
+
+etherlikemibParam42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam42."
+    ::= { ETHER_LIKE_MIB 42 }
+
+etherlikemibParam43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam43."
+    ::= { ETHER_LIKE_MIB 43 }
+
+etherlikemibParam44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for etherlikemibParam44."
+    ::= { ETHER_LIKE_MIB 44 }
+
+END

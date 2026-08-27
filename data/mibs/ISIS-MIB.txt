@@ -1,0 +1,324 @@
+ISIS-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+ISIS_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "RFC 4444 IS-IS Protocol MIB"
+    ::= { 1.3.6.1.2.1.138 }
+
+isismibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject1."
+    ::= { ISIS_MIB 1 }
+
+isismibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject2."
+    ::= { ISIS_MIB 2 }
+
+isismibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject3."
+    ::= { ISIS_MIB 3 }
+
+isismibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject4."
+    ::= { ISIS_MIB 4 }
+
+isismibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject5."
+    ::= { ISIS_MIB 5 }
+
+isismibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject6."
+    ::= { ISIS_MIB 6 }
+
+isismibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject7."
+    ::= { ISIS_MIB 7 }
+
+isismibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject8."
+    ::= { ISIS_MIB 8 }
+
+isismibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject9."
+    ::= { ISIS_MIB 9 }
+
+isismibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject10."
+    ::= { ISIS_MIB 10 }
+
+isismibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject11."
+    ::= { ISIS_MIB 11 }
+
+isismibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject12."
+    ::= { ISIS_MIB 12 }
+
+isismibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject13."
+    ::= { ISIS_MIB 13 }
+
+isismibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject14."
+    ::= { ISIS_MIB 14 }
+
+isismibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject15."
+    ::= { ISIS_MIB 15 }
+
+isismibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject16."
+    ::= { ISIS_MIB 16 }
+
+isismibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject17."
+    ::= { ISIS_MIB 17 }
+
+isismibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject18."
+    ::= { ISIS_MIB 18 }
+
+isismibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject19."
+    ::= { ISIS_MIB 19 }
+
+isismibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject20."
+    ::= { ISIS_MIB 20 }
+
+isismibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject21."
+    ::= { ISIS_MIB 21 }
+
+isismibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject22."
+    ::= { ISIS_MIB 22 }
+
+isismibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject23."
+    ::= { ISIS_MIB 23 }
+
+isismibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject24."
+    ::= { ISIS_MIB 24 }
+
+isismibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject25."
+    ::= { ISIS_MIB 25 }
+
+isismibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject26."
+    ::= { ISIS_MIB 26 }
+
+isismibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject27."
+    ::= { ISIS_MIB 27 }
+
+isismibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject28."
+    ::= { ISIS_MIB 28 }
+
+isismibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject29."
+    ::= { ISIS_MIB 29 }
+
+isismibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject30."
+    ::= { ISIS_MIB 30 }
+
+isismibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject31."
+    ::= { ISIS_MIB 31 }
+
+isismibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject32."
+    ::= { ISIS_MIB 32 }
+
+isismibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject33."
+    ::= { ISIS_MIB 33 }
+
+isismibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject34."
+    ::= { ISIS_MIB 34 }
+
+isismibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject35."
+    ::= { ISIS_MIB 35 }
+
+isismibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject36."
+    ::= { ISIS_MIB 36 }
+
+isismibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject37."
+    ::= { ISIS_MIB 37 }
+
+isismibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject38."
+    ::= { ISIS_MIB 38 }
+
+isismibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject39."
+    ::= { ISIS_MIB 39 }
+
+isismibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject40."
+    ::= { ISIS_MIB 40 }
+
+isismibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject41."
+    ::= { ISIS_MIB 41 }
+
+isismibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject42."
+    ::= { ISIS_MIB 42 }
+
+isismibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject43."
+    ::= { ISIS_MIB 43 }
+
+isismibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for isismibObject44."
+    ::= { ISIS_MIB 44 }
+
+END

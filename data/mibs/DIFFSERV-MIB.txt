@@ -1,0 +1,324 @@
+DIFFSERV-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+DIFFSERV_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "RFC 3289 Differentiated Services Architecture MIB"
+    ::= { 1.3.6.1.2.1.97 }
+
+diffservmibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject1."
+    ::= { DIFFSERV_MIB 1 }
+
+diffservmibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject2."
+    ::= { DIFFSERV_MIB 2 }
+
+diffservmibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject3."
+    ::= { DIFFSERV_MIB 3 }
+
+diffservmibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject4."
+    ::= { DIFFSERV_MIB 4 }
+
+diffservmibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject5."
+    ::= { DIFFSERV_MIB 5 }
+
+diffservmibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject6."
+    ::= { DIFFSERV_MIB 6 }
+
+diffservmibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject7."
+    ::= { DIFFSERV_MIB 7 }
+
+diffservmibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject8."
+    ::= { DIFFSERV_MIB 8 }
+
+diffservmibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject9."
+    ::= { DIFFSERV_MIB 9 }
+
+diffservmibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject10."
+    ::= { DIFFSERV_MIB 10 }
+
+diffservmibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject11."
+    ::= { DIFFSERV_MIB 11 }
+
+diffservmibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject12."
+    ::= { DIFFSERV_MIB 12 }
+
+diffservmibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject13."
+    ::= { DIFFSERV_MIB 13 }
+
+diffservmibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject14."
+    ::= { DIFFSERV_MIB 14 }
+
+diffservmibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject15."
+    ::= { DIFFSERV_MIB 15 }
+
+diffservmibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject16."
+    ::= { DIFFSERV_MIB 16 }
+
+diffservmibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject17."
+    ::= { DIFFSERV_MIB 17 }
+
+diffservmibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject18."
+    ::= { DIFFSERV_MIB 18 }
+
+diffservmibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject19."
+    ::= { DIFFSERV_MIB 19 }
+
+diffservmibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject20."
+    ::= { DIFFSERV_MIB 20 }
+
+diffservmibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject21."
+    ::= { DIFFSERV_MIB 21 }
+
+diffservmibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject22."
+    ::= { DIFFSERV_MIB 22 }
+
+diffservmibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject23."
+    ::= { DIFFSERV_MIB 23 }
+
+diffservmibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject24."
+    ::= { DIFFSERV_MIB 24 }
+
+diffservmibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject25."
+    ::= { DIFFSERV_MIB 25 }
+
+diffservmibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject26."
+    ::= { DIFFSERV_MIB 26 }
+
+diffservmibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject27."
+    ::= { DIFFSERV_MIB 27 }
+
+diffservmibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject28."
+    ::= { DIFFSERV_MIB 28 }
+
+diffservmibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject29."
+    ::= { DIFFSERV_MIB 29 }
+
+diffservmibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject30."
+    ::= { DIFFSERV_MIB 30 }
+
+diffservmibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject31."
+    ::= { DIFFSERV_MIB 31 }
+
+diffservmibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject32."
+    ::= { DIFFSERV_MIB 32 }
+
+diffservmibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject33."
+    ::= { DIFFSERV_MIB 33 }
+
+diffservmibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject34."
+    ::= { DIFFSERV_MIB 34 }
+
+diffservmibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject35."
+    ::= { DIFFSERV_MIB 35 }
+
+diffservmibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject36."
+    ::= { DIFFSERV_MIB 36 }
+
+diffservmibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject37."
+    ::= { DIFFSERV_MIB 37 }
+
+diffservmibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject38."
+    ::= { DIFFSERV_MIB 38 }
+
+diffservmibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject39."
+    ::= { DIFFSERV_MIB 39 }
+
+diffservmibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject40."
+    ::= { DIFFSERV_MIB 40 }
+
+diffservmibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject41."
+    ::= { DIFFSERV_MIB 41 }
+
+diffservmibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject42."
+    ::= { DIFFSERV_MIB 42 }
+
+diffservmibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject43."
+    ::= { DIFFSERV_MIB 43 }
+
+diffservmibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for diffservmibObject44."
+    ::= { DIFFSERV_MIB 44 }
+
+END

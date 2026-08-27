@@ -1,0 +1,324 @@
+TRANSPORT-ADDRESS-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+TRANSPORT_ADDRESS_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Telecom Standards"
+    DESCRIPTION "RFC 3419 Transport Address Textual Conventions"
+    ::= { 1.3.6.1.2.1.100 }
+
+transportaddressmibParam1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam1."
+    ::= { TRANSPORT_ADDRESS_MIB 1 }
+
+transportaddressmibParam2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam2."
+    ::= { TRANSPORT_ADDRESS_MIB 2 }
+
+transportaddressmibParam3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam3."
+    ::= { TRANSPORT_ADDRESS_MIB 3 }
+
+transportaddressmibParam4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam4."
+    ::= { TRANSPORT_ADDRESS_MIB 4 }
+
+transportaddressmibParam5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam5."
+    ::= { TRANSPORT_ADDRESS_MIB 5 }
+
+transportaddressmibParam6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam6."
+    ::= { TRANSPORT_ADDRESS_MIB 6 }
+
+transportaddressmibParam7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam7."
+    ::= { TRANSPORT_ADDRESS_MIB 7 }
+
+transportaddressmibParam8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam8."
+    ::= { TRANSPORT_ADDRESS_MIB 8 }
+
+transportaddressmibParam9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam9."
+    ::= { TRANSPORT_ADDRESS_MIB 9 }
+
+transportaddressmibParam10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam10."
+    ::= { TRANSPORT_ADDRESS_MIB 10 }
+
+transportaddressmibParam11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam11."
+    ::= { TRANSPORT_ADDRESS_MIB 11 }
+
+transportaddressmibParam12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam12."
+    ::= { TRANSPORT_ADDRESS_MIB 12 }
+
+transportaddressmibParam13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam13."
+    ::= { TRANSPORT_ADDRESS_MIB 13 }
+
+transportaddressmibParam14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam14."
+    ::= { TRANSPORT_ADDRESS_MIB 14 }
+
+transportaddressmibParam15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam15."
+    ::= { TRANSPORT_ADDRESS_MIB 15 }
+
+transportaddressmibParam16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam16."
+    ::= { TRANSPORT_ADDRESS_MIB 16 }
+
+transportaddressmibParam17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam17."
+    ::= { TRANSPORT_ADDRESS_MIB 17 }
+
+transportaddressmibParam18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam18."
+    ::= { TRANSPORT_ADDRESS_MIB 18 }
+
+transportaddressmibParam19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam19."
+    ::= { TRANSPORT_ADDRESS_MIB 19 }
+
+transportaddressmibParam20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam20."
+    ::= { TRANSPORT_ADDRESS_MIB 20 }
+
+transportaddressmibParam21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam21."
+    ::= { TRANSPORT_ADDRESS_MIB 21 }
+
+transportaddressmibParam22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam22."
+    ::= { TRANSPORT_ADDRESS_MIB 22 }
+
+transportaddressmibParam23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam23."
+    ::= { TRANSPORT_ADDRESS_MIB 23 }
+
+transportaddressmibParam24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam24."
+    ::= { TRANSPORT_ADDRESS_MIB 24 }
+
+transportaddressmibParam25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam25."
+    ::= { TRANSPORT_ADDRESS_MIB 25 }
+
+transportaddressmibParam26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam26."
+    ::= { TRANSPORT_ADDRESS_MIB 26 }
+
+transportaddressmibParam27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam27."
+    ::= { TRANSPORT_ADDRESS_MIB 27 }
+
+transportaddressmibParam28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam28."
+    ::= { TRANSPORT_ADDRESS_MIB 28 }
+
+transportaddressmibParam29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam29."
+    ::= { TRANSPORT_ADDRESS_MIB 29 }
+
+transportaddressmibParam30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam30."
+    ::= { TRANSPORT_ADDRESS_MIB 30 }
+
+transportaddressmibParam31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam31."
+    ::= { TRANSPORT_ADDRESS_MIB 31 }
+
+transportaddressmibParam32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam32."
+    ::= { TRANSPORT_ADDRESS_MIB 32 }
+
+transportaddressmibParam33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam33."
+    ::= { TRANSPORT_ADDRESS_MIB 33 }
+
+transportaddressmibParam34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam34."
+    ::= { TRANSPORT_ADDRESS_MIB 34 }
+
+transportaddressmibParam35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam35."
+    ::= { TRANSPORT_ADDRESS_MIB 35 }
+
+transportaddressmibParam36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam36."
+    ::= { TRANSPORT_ADDRESS_MIB 36 }
+
+transportaddressmibParam37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam37."
+    ::= { TRANSPORT_ADDRESS_MIB 37 }
+
+transportaddressmibParam38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam38."
+    ::= { TRANSPORT_ADDRESS_MIB 38 }
+
+transportaddressmibParam39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam39."
+    ::= { TRANSPORT_ADDRESS_MIB 39 }
+
+transportaddressmibParam40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam40."
+    ::= { TRANSPORT_ADDRESS_MIB 40 }
+
+transportaddressmibParam41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam41."
+    ::= { TRANSPORT_ADDRESS_MIB 41 }
+
+transportaddressmibParam42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam42."
+    ::= { TRANSPORT_ADDRESS_MIB 42 }
+
+transportaddressmibParam43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam43."
+    ::= { TRANSPORT_ADDRESS_MIB 43 }
+
+transportaddressmibParam44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for transportaddressmibParam44."
+    ::= { TRANSPORT_ADDRESS_MIB 44 }
+
+END

@@ -1,0 +1,324 @@
+VRRPv3-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+VRRPv3_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "RFC 6527 VRRP Version 3 for IPv4 and IPv6 MIB"
+    ::= { 1.3.6.1.2.1.207 }
+
+vrrpv3mibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject1."
+    ::= { VRRPv3_MIB 1 }
+
+vrrpv3mibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject2."
+    ::= { VRRPv3_MIB 2 }
+
+vrrpv3mibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject3."
+    ::= { VRRPv3_MIB 3 }
+
+vrrpv3mibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject4."
+    ::= { VRRPv3_MIB 4 }
+
+vrrpv3mibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject5."
+    ::= { VRRPv3_MIB 5 }
+
+vrrpv3mibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject6."
+    ::= { VRRPv3_MIB 6 }
+
+vrrpv3mibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject7."
+    ::= { VRRPv3_MIB 7 }
+
+vrrpv3mibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject8."
+    ::= { VRRPv3_MIB 8 }
+
+vrrpv3mibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject9."
+    ::= { VRRPv3_MIB 9 }
+
+vrrpv3mibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject10."
+    ::= { VRRPv3_MIB 10 }
+
+vrrpv3mibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject11."
+    ::= { VRRPv3_MIB 11 }
+
+vrrpv3mibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject12."
+    ::= { VRRPv3_MIB 12 }
+
+vrrpv3mibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject13."
+    ::= { VRRPv3_MIB 13 }
+
+vrrpv3mibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject14."
+    ::= { VRRPv3_MIB 14 }
+
+vrrpv3mibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject15."
+    ::= { VRRPv3_MIB 15 }
+
+vrrpv3mibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject16."
+    ::= { VRRPv3_MIB 16 }
+
+vrrpv3mibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject17."
+    ::= { VRRPv3_MIB 17 }
+
+vrrpv3mibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject18."
+    ::= { VRRPv3_MIB 18 }
+
+vrrpv3mibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject19."
+    ::= { VRRPv3_MIB 19 }
+
+vrrpv3mibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject20."
+    ::= { VRRPv3_MIB 20 }
+
+vrrpv3mibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject21."
+    ::= { VRRPv3_MIB 21 }
+
+vrrpv3mibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject22."
+    ::= { VRRPv3_MIB 22 }
+
+vrrpv3mibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject23."
+    ::= { VRRPv3_MIB 23 }
+
+vrrpv3mibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject24."
+    ::= { VRRPv3_MIB 24 }
+
+vrrpv3mibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject25."
+    ::= { VRRPv3_MIB 25 }
+
+vrrpv3mibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject26."
+    ::= { VRRPv3_MIB 26 }
+
+vrrpv3mibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject27."
+    ::= { VRRPv3_MIB 27 }
+
+vrrpv3mibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject28."
+    ::= { VRRPv3_MIB 28 }
+
+vrrpv3mibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject29."
+    ::= { VRRPv3_MIB 29 }
+
+vrrpv3mibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject30."
+    ::= { VRRPv3_MIB 30 }
+
+vrrpv3mibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject31."
+    ::= { VRRPv3_MIB 31 }
+
+vrrpv3mibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject32."
+    ::= { VRRPv3_MIB 32 }
+
+vrrpv3mibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject33."
+    ::= { VRRPv3_MIB 33 }
+
+vrrpv3mibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject34."
+    ::= { VRRPv3_MIB 34 }
+
+vrrpv3mibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject35."
+    ::= { VRRPv3_MIB 35 }
+
+vrrpv3mibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject36."
+    ::= { VRRPv3_MIB 36 }
+
+vrrpv3mibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject37."
+    ::= { VRRPv3_MIB 37 }
+
+vrrpv3mibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject38."
+    ::= { VRRPv3_MIB 38 }
+
+vrrpv3mibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject39."
+    ::= { VRRPv3_MIB 39 }
+
+vrrpv3mibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject40."
+    ::= { VRRPv3_MIB 40 }
+
+vrrpv3mibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject41."
+    ::= { VRRPv3_MIB 41 }
+
+vrrpv3mibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject42."
+    ::= { VRRPv3_MIB 42 }
+
+vrrpv3mibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject43."
+    ::= { VRRPv3_MIB 43 }
+
+vrrpv3mibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for vrrpv3mibObject44."
+    ::= { VRRPv3_MIB 44 }
+
+END

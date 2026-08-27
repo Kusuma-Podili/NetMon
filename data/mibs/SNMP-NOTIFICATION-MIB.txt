@@ -1,0 +1,324 @@
+SNMP-NOTIFICATION-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+SNMP_NOTIFICATION_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "RFC 3413 SNMP Notification Parameters MIB"
+    ::= { 1.3.6.1.6.3.13 }
+
+snmpnotificationmibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject1."
+    ::= { SNMP_NOTIFICATION_MIB 1 }
+
+snmpnotificationmibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject2."
+    ::= { SNMP_NOTIFICATION_MIB 2 }
+
+snmpnotificationmibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject3."
+    ::= { SNMP_NOTIFICATION_MIB 3 }
+
+snmpnotificationmibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject4."
+    ::= { SNMP_NOTIFICATION_MIB 4 }
+
+snmpnotificationmibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject5."
+    ::= { SNMP_NOTIFICATION_MIB 5 }
+
+snmpnotificationmibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject6."
+    ::= { SNMP_NOTIFICATION_MIB 6 }
+
+snmpnotificationmibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject7."
+    ::= { SNMP_NOTIFICATION_MIB 7 }
+
+snmpnotificationmibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject8."
+    ::= { SNMP_NOTIFICATION_MIB 8 }
+
+snmpnotificationmibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject9."
+    ::= { SNMP_NOTIFICATION_MIB 9 }
+
+snmpnotificationmibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject10."
+    ::= { SNMP_NOTIFICATION_MIB 10 }
+
+snmpnotificationmibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject11."
+    ::= { SNMP_NOTIFICATION_MIB 11 }
+
+snmpnotificationmibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject12."
+    ::= { SNMP_NOTIFICATION_MIB 12 }
+
+snmpnotificationmibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject13."
+    ::= { SNMP_NOTIFICATION_MIB 13 }
+
+snmpnotificationmibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject14."
+    ::= { SNMP_NOTIFICATION_MIB 14 }
+
+snmpnotificationmibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject15."
+    ::= { SNMP_NOTIFICATION_MIB 15 }
+
+snmpnotificationmibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject16."
+    ::= { SNMP_NOTIFICATION_MIB 16 }
+
+snmpnotificationmibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject17."
+    ::= { SNMP_NOTIFICATION_MIB 17 }
+
+snmpnotificationmibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject18."
+    ::= { SNMP_NOTIFICATION_MIB 18 }
+
+snmpnotificationmibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject19."
+    ::= { SNMP_NOTIFICATION_MIB 19 }
+
+snmpnotificationmibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject20."
+    ::= { SNMP_NOTIFICATION_MIB 20 }
+
+snmpnotificationmibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject21."
+    ::= { SNMP_NOTIFICATION_MIB 21 }
+
+snmpnotificationmibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject22."
+    ::= { SNMP_NOTIFICATION_MIB 22 }
+
+snmpnotificationmibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject23."
+    ::= { SNMP_NOTIFICATION_MIB 23 }
+
+snmpnotificationmibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject24."
+    ::= { SNMP_NOTIFICATION_MIB 24 }
+
+snmpnotificationmibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject25."
+    ::= { SNMP_NOTIFICATION_MIB 25 }
+
+snmpnotificationmibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject26."
+    ::= { SNMP_NOTIFICATION_MIB 26 }
+
+snmpnotificationmibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject27."
+    ::= { SNMP_NOTIFICATION_MIB 27 }
+
+snmpnotificationmibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject28."
+    ::= { SNMP_NOTIFICATION_MIB 28 }
+
+snmpnotificationmibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject29."
+    ::= { SNMP_NOTIFICATION_MIB 29 }
+
+snmpnotificationmibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject30."
+    ::= { SNMP_NOTIFICATION_MIB 30 }
+
+snmpnotificationmibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject31."
+    ::= { SNMP_NOTIFICATION_MIB 31 }
+
+snmpnotificationmibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject32."
+    ::= { SNMP_NOTIFICATION_MIB 32 }
+
+snmpnotificationmibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject33."
+    ::= { SNMP_NOTIFICATION_MIB 33 }
+
+snmpnotificationmibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject34."
+    ::= { SNMP_NOTIFICATION_MIB 34 }
+
+snmpnotificationmibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject35."
+    ::= { SNMP_NOTIFICATION_MIB 35 }
+
+snmpnotificationmibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject36."
+    ::= { SNMP_NOTIFICATION_MIB 36 }
+
+snmpnotificationmibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject37."
+    ::= { SNMP_NOTIFICATION_MIB 37 }
+
+snmpnotificationmibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject38."
+    ::= { SNMP_NOTIFICATION_MIB 38 }
+
+snmpnotificationmibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject39."
+    ::= { SNMP_NOTIFICATION_MIB 39 }
+
+snmpnotificationmibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject40."
+    ::= { SNMP_NOTIFICATION_MIB 40 }
+
+snmpnotificationmibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject41."
+    ::= { SNMP_NOTIFICATION_MIB 41 }
+
+snmpnotificationmibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject42."
+    ::= { SNMP_NOTIFICATION_MIB 42 }
+
+snmpnotificationmibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject43."
+    ::= { SNMP_NOTIFICATION_MIB 43 }
+
+snmpnotificationmibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpnotificationmibObject44."
+    ::= { SNMP_NOTIFICATION_MIB 44 }
+
+END

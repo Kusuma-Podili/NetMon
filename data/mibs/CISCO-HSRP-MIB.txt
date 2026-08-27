@@ -1,0 +1,324 @@
+CISCO-HSRP-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+CISCO_HSRP_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "Cisco Hot Standby Router Protocol MIB"
+    ::= { 1.3.6.1.4.1.9.9.106 }
+
+ciscohsrpmibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject1."
+    ::= { CISCO_HSRP_MIB 1 }
+
+ciscohsrpmibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject2."
+    ::= { CISCO_HSRP_MIB 2 }
+
+ciscohsrpmibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject3."
+    ::= { CISCO_HSRP_MIB 3 }
+
+ciscohsrpmibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject4."
+    ::= { CISCO_HSRP_MIB 4 }
+
+ciscohsrpmibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject5."
+    ::= { CISCO_HSRP_MIB 5 }
+
+ciscohsrpmibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject6."
+    ::= { CISCO_HSRP_MIB 6 }
+
+ciscohsrpmibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject7."
+    ::= { CISCO_HSRP_MIB 7 }
+
+ciscohsrpmibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject8."
+    ::= { CISCO_HSRP_MIB 8 }
+
+ciscohsrpmibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject9."
+    ::= { CISCO_HSRP_MIB 9 }
+
+ciscohsrpmibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject10."
+    ::= { CISCO_HSRP_MIB 10 }
+
+ciscohsrpmibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject11."
+    ::= { CISCO_HSRP_MIB 11 }
+
+ciscohsrpmibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject12."
+    ::= { CISCO_HSRP_MIB 12 }
+
+ciscohsrpmibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject13."
+    ::= { CISCO_HSRP_MIB 13 }
+
+ciscohsrpmibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject14."
+    ::= { CISCO_HSRP_MIB 14 }
+
+ciscohsrpmibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject15."
+    ::= { CISCO_HSRP_MIB 15 }
+
+ciscohsrpmibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject16."
+    ::= { CISCO_HSRP_MIB 16 }
+
+ciscohsrpmibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject17."
+    ::= { CISCO_HSRP_MIB 17 }
+
+ciscohsrpmibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject18."
+    ::= { CISCO_HSRP_MIB 18 }
+
+ciscohsrpmibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject19."
+    ::= { CISCO_HSRP_MIB 19 }
+
+ciscohsrpmibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject20."
+    ::= { CISCO_HSRP_MIB 20 }
+
+ciscohsrpmibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject21."
+    ::= { CISCO_HSRP_MIB 21 }
+
+ciscohsrpmibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject22."
+    ::= { CISCO_HSRP_MIB 22 }
+
+ciscohsrpmibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject23."
+    ::= { CISCO_HSRP_MIB 23 }
+
+ciscohsrpmibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject24."
+    ::= { CISCO_HSRP_MIB 24 }
+
+ciscohsrpmibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject25."
+    ::= { CISCO_HSRP_MIB 25 }
+
+ciscohsrpmibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject26."
+    ::= { CISCO_HSRP_MIB 26 }
+
+ciscohsrpmibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject27."
+    ::= { CISCO_HSRP_MIB 27 }
+
+ciscohsrpmibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject28."
+    ::= { CISCO_HSRP_MIB 28 }
+
+ciscohsrpmibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject29."
+    ::= { CISCO_HSRP_MIB 29 }
+
+ciscohsrpmibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject30."
+    ::= { CISCO_HSRP_MIB 30 }
+
+ciscohsrpmibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject31."
+    ::= { CISCO_HSRP_MIB 31 }
+
+ciscohsrpmibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject32."
+    ::= { CISCO_HSRP_MIB 32 }
+
+ciscohsrpmibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject33."
+    ::= { CISCO_HSRP_MIB 33 }
+
+ciscohsrpmibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject34."
+    ::= { CISCO_HSRP_MIB 34 }
+
+ciscohsrpmibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject35."
+    ::= { CISCO_HSRP_MIB 35 }
+
+ciscohsrpmibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject36."
+    ::= { CISCO_HSRP_MIB 36 }
+
+ciscohsrpmibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject37."
+    ::= { CISCO_HSRP_MIB 37 }
+
+ciscohsrpmibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject38."
+    ::= { CISCO_HSRP_MIB 38 }
+
+ciscohsrpmibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject39."
+    ::= { CISCO_HSRP_MIB 39 }
+
+ciscohsrpmibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject40."
+    ::= { CISCO_HSRP_MIB 40 }
+
+ciscohsrpmibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject41."
+    ::= { CISCO_HSRP_MIB 41 }
+
+ciscohsrpmibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject42."
+    ::= { CISCO_HSRP_MIB 42 }
+
+ciscohsrpmibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject43."
+    ::= { CISCO_HSRP_MIB 43 }
+
+ciscohsrpmibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscohsrpmibObject44."
+    ::= { CISCO_HSRP_MIB 44 }
+
+END

@@ -1,0 +1,324 @@
+SNMP-COMMUNITY-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+SNMP_COMMUNITY_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "RFC 3584 SNMP Coexistence Community MIB"
+    ::= { 1.3.6.1.6.3.18 }
+
+snmpcommunitymibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject1."
+    ::= { SNMP_COMMUNITY_MIB 1 }
+
+snmpcommunitymibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject2."
+    ::= { SNMP_COMMUNITY_MIB 2 }
+
+snmpcommunitymibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject3."
+    ::= { SNMP_COMMUNITY_MIB 3 }
+
+snmpcommunitymibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject4."
+    ::= { SNMP_COMMUNITY_MIB 4 }
+
+snmpcommunitymibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject5."
+    ::= { SNMP_COMMUNITY_MIB 5 }
+
+snmpcommunitymibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject6."
+    ::= { SNMP_COMMUNITY_MIB 6 }
+
+snmpcommunitymibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject7."
+    ::= { SNMP_COMMUNITY_MIB 7 }
+
+snmpcommunitymibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject8."
+    ::= { SNMP_COMMUNITY_MIB 8 }
+
+snmpcommunitymibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject9."
+    ::= { SNMP_COMMUNITY_MIB 9 }
+
+snmpcommunitymibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject10."
+    ::= { SNMP_COMMUNITY_MIB 10 }
+
+snmpcommunitymibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject11."
+    ::= { SNMP_COMMUNITY_MIB 11 }
+
+snmpcommunitymibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject12."
+    ::= { SNMP_COMMUNITY_MIB 12 }
+
+snmpcommunitymibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject13."
+    ::= { SNMP_COMMUNITY_MIB 13 }
+
+snmpcommunitymibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject14."
+    ::= { SNMP_COMMUNITY_MIB 14 }
+
+snmpcommunitymibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject15."
+    ::= { SNMP_COMMUNITY_MIB 15 }
+
+snmpcommunitymibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject16."
+    ::= { SNMP_COMMUNITY_MIB 16 }
+
+snmpcommunitymibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject17."
+    ::= { SNMP_COMMUNITY_MIB 17 }
+
+snmpcommunitymibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject18."
+    ::= { SNMP_COMMUNITY_MIB 18 }
+
+snmpcommunitymibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject19."
+    ::= { SNMP_COMMUNITY_MIB 19 }
+
+snmpcommunitymibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject20."
+    ::= { SNMP_COMMUNITY_MIB 20 }
+
+snmpcommunitymibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject21."
+    ::= { SNMP_COMMUNITY_MIB 21 }
+
+snmpcommunitymibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject22."
+    ::= { SNMP_COMMUNITY_MIB 22 }
+
+snmpcommunitymibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject23."
+    ::= { SNMP_COMMUNITY_MIB 23 }
+
+snmpcommunitymibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject24."
+    ::= { SNMP_COMMUNITY_MIB 24 }
+
+snmpcommunitymibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject25."
+    ::= { SNMP_COMMUNITY_MIB 25 }
+
+snmpcommunitymibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject26."
+    ::= { SNMP_COMMUNITY_MIB 26 }
+
+snmpcommunitymibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject27."
+    ::= { SNMP_COMMUNITY_MIB 27 }
+
+snmpcommunitymibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject28."
+    ::= { SNMP_COMMUNITY_MIB 28 }
+
+snmpcommunitymibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject29."
+    ::= { SNMP_COMMUNITY_MIB 29 }
+
+snmpcommunitymibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject30."
+    ::= { SNMP_COMMUNITY_MIB 30 }
+
+snmpcommunitymibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject31."
+    ::= { SNMP_COMMUNITY_MIB 31 }
+
+snmpcommunitymibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject32."
+    ::= { SNMP_COMMUNITY_MIB 32 }
+
+snmpcommunitymibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject33."
+    ::= { SNMP_COMMUNITY_MIB 33 }
+
+snmpcommunitymibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject34."
+    ::= { SNMP_COMMUNITY_MIB 34 }
+
+snmpcommunitymibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject35."
+    ::= { SNMP_COMMUNITY_MIB 35 }
+
+snmpcommunitymibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject36."
+    ::= { SNMP_COMMUNITY_MIB 36 }
+
+snmpcommunitymibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject37."
+    ::= { SNMP_COMMUNITY_MIB 37 }
+
+snmpcommunitymibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject38."
+    ::= { SNMP_COMMUNITY_MIB 38 }
+
+snmpcommunitymibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject39."
+    ::= { SNMP_COMMUNITY_MIB 39 }
+
+snmpcommunitymibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject40."
+    ::= { SNMP_COMMUNITY_MIB 40 }
+
+snmpcommunitymibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject41."
+    ::= { SNMP_COMMUNITY_MIB 41 }
+
+snmpcommunitymibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject42."
+    ::= { SNMP_COMMUNITY_MIB 42 }
+
+snmpcommunitymibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject43."
+    ::= { SNMP_COMMUNITY_MIB 43 }
+
+snmpcommunitymibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpcommunitymibObject44."
+    ::= { SNMP_COMMUNITY_MIB 44 }
+
+END

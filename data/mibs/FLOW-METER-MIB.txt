@@ -1,0 +1,324 @@
+FLOW-METER-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+FLOW_METER_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Telecom Standards"
+    DESCRIPTION "RFC 2720 Traffic Flow Measurement MIB"
+    ::= { 1.3.6.1.2.1.10.168 }
+
+flowmetermibParam1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam1."
+    ::= { FLOW_METER_MIB 1 }
+
+flowmetermibParam2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam2."
+    ::= { FLOW_METER_MIB 2 }
+
+flowmetermibParam3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam3."
+    ::= { FLOW_METER_MIB 3 }
+
+flowmetermibParam4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam4."
+    ::= { FLOW_METER_MIB 4 }
+
+flowmetermibParam5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam5."
+    ::= { FLOW_METER_MIB 5 }
+
+flowmetermibParam6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam6."
+    ::= { FLOW_METER_MIB 6 }
+
+flowmetermibParam7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam7."
+    ::= { FLOW_METER_MIB 7 }
+
+flowmetermibParam8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam8."
+    ::= { FLOW_METER_MIB 8 }
+
+flowmetermibParam9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam9."
+    ::= { FLOW_METER_MIB 9 }
+
+flowmetermibParam10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam10."
+    ::= { FLOW_METER_MIB 10 }
+
+flowmetermibParam11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam11."
+    ::= { FLOW_METER_MIB 11 }
+
+flowmetermibParam12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam12."
+    ::= { FLOW_METER_MIB 12 }
+
+flowmetermibParam13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam13."
+    ::= { FLOW_METER_MIB 13 }
+
+flowmetermibParam14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam14."
+    ::= { FLOW_METER_MIB 14 }
+
+flowmetermibParam15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam15."
+    ::= { FLOW_METER_MIB 15 }
+
+flowmetermibParam16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam16."
+    ::= { FLOW_METER_MIB 16 }
+
+flowmetermibParam17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam17."
+    ::= { FLOW_METER_MIB 17 }
+
+flowmetermibParam18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam18."
+    ::= { FLOW_METER_MIB 18 }
+
+flowmetermibParam19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam19."
+    ::= { FLOW_METER_MIB 19 }
+
+flowmetermibParam20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam20."
+    ::= { FLOW_METER_MIB 20 }
+
+flowmetermibParam21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam21."
+    ::= { FLOW_METER_MIB 21 }
+
+flowmetermibParam22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam22."
+    ::= { FLOW_METER_MIB 22 }
+
+flowmetermibParam23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam23."
+    ::= { FLOW_METER_MIB 23 }
+
+flowmetermibParam24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam24."
+    ::= { FLOW_METER_MIB 24 }
+
+flowmetermibParam25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam25."
+    ::= { FLOW_METER_MIB 25 }
+
+flowmetermibParam26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam26."
+    ::= { FLOW_METER_MIB 26 }
+
+flowmetermibParam27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam27."
+    ::= { FLOW_METER_MIB 27 }
+
+flowmetermibParam28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam28."
+    ::= { FLOW_METER_MIB 28 }
+
+flowmetermibParam29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam29."
+    ::= { FLOW_METER_MIB 29 }
+
+flowmetermibParam30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam30."
+    ::= { FLOW_METER_MIB 30 }
+
+flowmetermibParam31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam31."
+    ::= { FLOW_METER_MIB 31 }
+
+flowmetermibParam32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam32."
+    ::= { FLOW_METER_MIB 32 }
+
+flowmetermibParam33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam33."
+    ::= { FLOW_METER_MIB 33 }
+
+flowmetermibParam34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam34."
+    ::= { FLOW_METER_MIB 34 }
+
+flowmetermibParam35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam35."
+    ::= { FLOW_METER_MIB 35 }
+
+flowmetermibParam36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam36."
+    ::= { FLOW_METER_MIB 36 }
+
+flowmetermibParam37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam37."
+    ::= { FLOW_METER_MIB 37 }
+
+flowmetermibParam38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam38."
+    ::= { FLOW_METER_MIB 38 }
+
+flowmetermibParam39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam39."
+    ::= { FLOW_METER_MIB 39 }
+
+flowmetermibParam40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam40."
+    ::= { FLOW_METER_MIB 40 }
+
+flowmetermibParam41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam41."
+    ::= { FLOW_METER_MIB 41 }
+
+flowmetermibParam42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam42."
+    ::= { FLOW_METER_MIB 42 }
+
+flowmetermibParam43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam43."
+    ::= { FLOW_METER_MIB 43 }
+
+flowmetermibParam44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for flowmetermibParam44."
+    ::= { FLOW_METER_MIB 44 }
+
+END

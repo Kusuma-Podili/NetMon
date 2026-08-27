@@ -1,0 +1,324 @@
+NAT-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+NAT_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Telecom Standards"
+    DESCRIPTION "RFC 4008 Network Address Translation MIB"
+    ::= { 1.3.6.1.2.1.10.150 }
+
+natmibParam1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam1."
+    ::= { NAT_MIB 1 }
+
+natmibParam2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam2."
+    ::= { NAT_MIB 2 }
+
+natmibParam3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam3."
+    ::= { NAT_MIB 3 }
+
+natmibParam4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam4."
+    ::= { NAT_MIB 4 }
+
+natmibParam5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam5."
+    ::= { NAT_MIB 5 }
+
+natmibParam6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam6."
+    ::= { NAT_MIB 6 }
+
+natmibParam7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam7."
+    ::= { NAT_MIB 7 }
+
+natmibParam8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam8."
+    ::= { NAT_MIB 8 }
+
+natmibParam9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam9."
+    ::= { NAT_MIB 9 }
+
+natmibParam10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam10."
+    ::= { NAT_MIB 10 }
+
+natmibParam11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam11."
+    ::= { NAT_MIB 11 }
+
+natmibParam12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam12."
+    ::= { NAT_MIB 12 }
+
+natmibParam13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam13."
+    ::= { NAT_MIB 13 }
+
+natmibParam14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam14."
+    ::= { NAT_MIB 14 }
+
+natmibParam15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam15."
+    ::= { NAT_MIB 15 }
+
+natmibParam16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam16."
+    ::= { NAT_MIB 16 }
+
+natmibParam17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam17."
+    ::= { NAT_MIB 17 }
+
+natmibParam18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam18."
+    ::= { NAT_MIB 18 }
+
+natmibParam19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam19."
+    ::= { NAT_MIB 19 }
+
+natmibParam20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam20."
+    ::= { NAT_MIB 20 }
+
+natmibParam21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam21."
+    ::= { NAT_MIB 21 }
+
+natmibParam22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam22."
+    ::= { NAT_MIB 22 }
+
+natmibParam23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam23."
+    ::= { NAT_MIB 23 }
+
+natmibParam24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam24."
+    ::= { NAT_MIB 24 }
+
+natmibParam25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam25."
+    ::= { NAT_MIB 25 }
+
+natmibParam26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam26."
+    ::= { NAT_MIB 26 }
+
+natmibParam27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam27."
+    ::= { NAT_MIB 27 }
+
+natmibParam28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam28."
+    ::= { NAT_MIB 28 }
+
+natmibParam29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam29."
+    ::= { NAT_MIB 29 }
+
+natmibParam30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam30."
+    ::= { NAT_MIB 30 }
+
+natmibParam31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam31."
+    ::= { NAT_MIB 31 }
+
+natmibParam32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam32."
+    ::= { NAT_MIB 32 }
+
+natmibParam33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam33."
+    ::= { NAT_MIB 33 }
+
+natmibParam34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam34."
+    ::= { NAT_MIB 34 }
+
+natmibParam35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam35."
+    ::= { NAT_MIB 35 }
+
+natmibParam36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam36."
+    ::= { NAT_MIB 36 }
+
+natmibParam37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam37."
+    ::= { NAT_MIB 37 }
+
+natmibParam38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam38."
+    ::= { NAT_MIB 38 }
+
+natmibParam39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam39."
+    ::= { NAT_MIB 39 }
+
+natmibParam40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam40."
+    ::= { NAT_MIB 40 }
+
+natmibParam41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam41."
+    ::= { NAT_MIB 41 }
+
+natmibParam42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam42."
+    ::= { NAT_MIB 42 }
+
+natmibParam43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam43."
+    ::= { NAT_MIB 43 }
+
+natmibParam44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for natmibParam44."
+    ::= { NAT_MIB 44 }
+
+END

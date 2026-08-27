@@ -1,0 +1,324 @@
+DISMAN-EVENT-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+DISMAN_EVENT_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "RFC 2981 Distributed Management Event MIB"
+    ::= { 1.3.6.1.2.1.88 }
+
+dismaneventmibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject1."
+    ::= { DISMAN_EVENT_MIB 1 }
+
+dismaneventmibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject2."
+    ::= { DISMAN_EVENT_MIB 2 }
+
+dismaneventmibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject3."
+    ::= { DISMAN_EVENT_MIB 3 }
+
+dismaneventmibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject4."
+    ::= { DISMAN_EVENT_MIB 4 }
+
+dismaneventmibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject5."
+    ::= { DISMAN_EVENT_MIB 5 }
+
+dismaneventmibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject6."
+    ::= { DISMAN_EVENT_MIB 6 }
+
+dismaneventmibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject7."
+    ::= { DISMAN_EVENT_MIB 7 }
+
+dismaneventmibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject8."
+    ::= { DISMAN_EVENT_MIB 8 }
+
+dismaneventmibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject9."
+    ::= { DISMAN_EVENT_MIB 9 }
+
+dismaneventmibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject10."
+    ::= { DISMAN_EVENT_MIB 10 }
+
+dismaneventmibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject11."
+    ::= { DISMAN_EVENT_MIB 11 }
+
+dismaneventmibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject12."
+    ::= { DISMAN_EVENT_MIB 12 }
+
+dismaneventmibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject13."
+    ::= { DISMAN_EVENT_MIB 13 }
+
+dismaneventmibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject14."
+    ::= { DISMAN_EVENT_MIB 14 }
+
+dismaneventmibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject15."
+    ::= { DISMAN_EVENT_MIB 15 }
+
+dismaneventmibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject16."
+    ::= { DISMAN_EVENT_MIB 16 }
+
+dismaneventmibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject17."
+    ::= { DISMAN_EVENT_MIB 17 }
+
+dismaneventmibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject18."
+    ::= { DISMAN_EVENT_MIB 18 }
+
+dismaneventmibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject19."
+    ::= { DISMAN_EVENT_MIB 19 }
+
+dismaneventmibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject20."
+    ::= { DISMAN_EVENT_MIB 20 }
+
+dismaneventmibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject21."
+    ::= { DISMAN_EVENT_MIB 21 }
+
+dismaneventmibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject22."
+    ::= { DISMAN_EVENT_MIB 22 }
+
+dismaneventmibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject23."
+    ::= { DISMAN_EVENT_MIB 23 }
+
+dismaneventmibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject24."
+    ::= { DISMAN_EVENT_MIB 24 }
+
+dismaneventmibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject25."
+    ::= { DISMAN_EVENT_MIB 25 }
+
+dismaneventmibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject26."
+    ::= { DISMAN_EVENT_MIB 26 }
+
+dismaneventmibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject27."
+    ::= { DISMAN_EVENT_MIB 27 }
+
+dismaneventmibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject28."
+    ::= { DISMAN_EVENT_MIB 28 }
+
+dismaneventmibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject29."
+    ::= { DISMAN_EVENT_MIB 29 }
+
+dismaneventmibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject30."
+    ::= { DISMAN_EVENT_MIB 30 }
+
+dismaneventmibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject31."
+    ::= { DISMAN_EVENT_MIB 31 }
+
+dismaneventmibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject32."
+    ::= { DISMAN_EVENT_MIB 32 }
+
+dismaneventmibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject33."
+    ::= { DISMAN_EVENT_MIB 33 }
+
+dismaneventmibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject34."
+    ::= { DISMAN_EVENT_MIB 34 }
+
+dismaneventmibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject35."
+    ::= { DISMAN_EVENT_MIB 35 }
+
+dismaneventmibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject36."
+    ::= { DISMAN_EVENT_MIB 36 }
+
+dismaneventmibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject37."
+    ::= { DISMAN_EVENT_MIB 37 }
+
+dismaneventmibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject38."
+    ::= { DISMAN_EVENT_MIB 38 }
+
+dismaneventmibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject39."
+    ::= { DISMAN_EVENT_MIB 39 }
+
+dismaneventmibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject40."
+    ::= { DISMAN_EVENT_MIB 40 }
+
+dismaneventmibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject41."
+    ::= { DISMAN_EVENT_MIB 41 }
+
+dismaneventmibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject42."
+    ::= { DISMAN_EVENT_MIB 42 }
+
+dismaneventmibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject43."
+    ::= { DISMAN_EVENT_MIB 43 }
+
+dismaneventmibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismaneventmibObject44."
+    ::= { DISMAN_EVENT_MIB 44 }
+
+END

@@ -1,0 +1,324 @@
+CISCO-CDP-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+CISCO_CDP_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "Cisco Discovery Protocol Neighbor Topology MIB"
+    ::= { 1.3.6.1.4.1.9.9.23 }
+
+ciscocdpmibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject1."
+    ::= { CISCO_CDP_MIB 1 }
+
+ciscocdpmibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject2."
+    ::= { CISCO_CDP_MIB 2 }
+
+ciscocdpmibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject3."
+    ::= { CISCO_CDP_MIB 3 }
+
+ciscocdpmibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject4."
+    ::= { CISCO_CDP_MIB 4 }
+
+ciscocdpmibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject5."
+    ::= { CISCO_CDP_MIB 5 }
+
+ciscocdpmibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject6."
+    ::= { CISCO_CDP_MIB 6 }
+
+ciscocdpmibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject7."
+    ::= { CISCO_CDP_MIB 7 }
+
+ciscocdpmibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject8."
+    ::= { CISCO_CDP_MIB 8 }
+
+ciscocdpmibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject9."
+    ::= { CISCO_CDP_MIB 9 }
+
+ciscocdpmibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject10."
+    ::= { CISCO_CDP_MIB 10 }
+
+ciscocdpmibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject11."
+    ::= { CISCO_CDP_MIB 11 }
+
+ciscocdpmibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject12."
+    ::= { CISCO_CDP_MIB 12 }
+
+ciscocdpmibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject13."
+    ::= { CISCO_CDP_MIB 13 }
+
+ciscocdpmibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject14."
+    ::= { CISCO_CDP_MIB 14 }
+
+ciscocdpmibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject15."
+    ::= { CISCO_CDP_MIB 15 }
+
+ciscocdpmibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject16."
+    ::= { CISCO_CDP_MIB 16 }
+
+ciscocdpmibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject17."
+    ::= { CISCO_CDP_MIB 17 }
+
+ciscocdpmibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject18."
+    ::= { CISCO_CDP_MIB 18 }
+
+ciscocdpmibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject19."
+    ::= { CISCO_CDP_MIB 19 }
+
+ciscocdpmibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject20."
+    ::= { CISCO_CDP_MIB 20 }
+
+ciscocdpmibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject21."
+    ::= { CISCO_CDP_MIB 21 }
+
+ciscocdpmibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject22."
+    ::= { CISCO_CDP_MIB 22 }
+
+ciscocdpmibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject23."
+    ::= { CISCO_CDP_MIB 23 }
+
+ciscocdpmibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject24."
+    ::= { CISCO_CDP_MIB 24 }
+
+ciscocdpmibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject25."
+    ::= { CISCO_CDP_MIB 25 }
+
+ciscocdpmibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject26."
+    ::= { CISCO_CDP_MIB 26 }
+
+ciscocdpmibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject27."
+    ::= { CISCO_CDP_MIB 27 }
+
+ciscocdpmibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject28."
+    ::= { CISCO_CDP_MIB 28 }
+
+ciscocdpmibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject29."
+    ::= { CISCO_CDP_MIB 29 }
+
+ciscocdpmibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject30."
+    ::= { CISCO_CDP_MIB 30 }
+
+ciscocdpmibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject31."
+    ::= { CISCO_CDP_MIB 31 }
+
+ciscocdpmibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject32."
+    ::= { CISCO_CDP_MIB 32 }
+
+ciscocdpmibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject33."
+    ::= { CISCO_CDP_MIB 33 }
+
+ciscocdpmibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject34."
+    ::= { CISCO_CDP_MIB 34 }
+
+ciscocdpmibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject35."
+    ::= { CISCO_CDP_MIB 35 }
+
+ciscocdpmibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject36."
+    ::= { CISCO_CDP_MIB 36 }
+
+ciscocdpmibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject37."
+    ::= { CISCO_CDP_MIB 37 }
+
+ciscocdpmibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject38."
+    ::= { CISCO_CDP_MIB 38 }
+
+ciscocdpmibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject39."
+    ::= { CISCO_CDP_MIB 39 }
+
+ciscocdpmibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject40."
+    ::= { CISCO_CDP_MIB 40 }
+
+ciscocdpmibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject41."
+    ::= { CISCO_CDP_MIB 41 }
+
+ciscocdpmibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject42."
+    ::= { CISCO_CDP_MIB 42 }
+
+ciscocdpmibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject43."
+    ::= { CISCO_CDP_MIB 43 }
+
+ciscocdpmibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscocdpmibObject44."
+    ::= { CISCO_CDP_MIB 44 }
+
+END

@@ -1,0 +1,324 @@
+OSPF-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+OSPF_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "RFC 4750 Open Shortest Path First v2 MIB"
+    ::= { 1.3.6.1.2.1.14 }
+
+ospfmibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject1."
+    ::= { OSPF_MIB 1 }
+
+ospfmibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject2."
+    ::= { OSPF_MIB 2 }
+
+ospfmibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject3."
+    ::= { OSPF_MIB 3 }
+
+ospfmibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject4."
+    ::= { OSPF_MIB 4 }
+
+ospfmibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject5."
+    ::= { OSPF_MIB 5 }
+
+ospfmibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject6."
+    ::= { OSPF_MIB 6 }
+
+ospfmibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject7."
+    ::= { OSPF_MIB 7 }
+
+ospfmibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject8."
+    ::= { OSPF_MIB 8 }
+
+ospfmibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject9."
+    ::= { OSPF_MIB 9 }
+
+ospfmibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject10."
+    ::= { OSPF_MIB 10 }
+
+ospfmibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject11."
+    ::= { OSPF_MIB 11 }
+
+ospfmibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject12."
+    ::= { OSPF_MIB 12 }
+
+ospfmibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject13."
+    ::= { OSPF_MIB 13 }
+
+ospfmibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject14."
+    ::= { OSPF_MIB 14 }
+
+ospfmibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject15."
+    ::= { OSPF_MIB 15 }
+
+ospfmibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject16."
+    ::= { OSPF_MIB 16 }
+
+ospfmibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject17."
+    ::= { OSPF_MIB 17 }
+
+ospfmibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject18."
+    ::= { OSPF_MIB 18 }
+
+ospfmibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject19."
+    ::= { OSPF_MIB 19 }
+
+ospfmibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject20."
+    ::= { OSPF_MIB 20 }
+
+ospfmibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject21."
+    ::= { OSPF_MIB 21 }
+
+ospfmibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject22."
+    ::= { OSPF_MIB 22 }
+
+ospfmibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject23."
+    ::= { OSPF_MIB 23 }
+
+ospfmibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject24."
+    ::= { OSPF_MIB 24 }
+
+ospfmibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject25."
+    ::= { OSPF_MIB 25 }
+
+ospfmibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject26."
+    ::= { OSPF_MIB 26 }
+
+ospfmibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject27."
+    ::= { OSPF_MIB 27 }
+
+ospfmibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject28."
+    ::= { OSPF_MIB 28 }
+
+ospfmibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject29."
+    ::= { OSPF_MIB 29 }
+
+ospfmibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject30."
+    ::= { OSPF_MIB 30 }
+
+ospfmibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject31."
+    ::= { OSPF_MIB 31 }
+
+ospfmibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject32."
+    ::= { OSPF_MIB 32 }
+
+ospfmibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject33."
+    ::= { OSPF_MIB 33 }
+
+ospfmibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject34."
+    ::= { OSPF_MIB 34 }
+
+ospfmibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject35."
+    ::= { OSPF_MIB 35 }
+
+ospfmibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject36."
+    ::= { OSPF_MIB 36 }
+
+ospfmibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject37."
+    ::= { OSPF_MIB 37 }
+
+ospfmibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject38."
+    ::= { OSPF_MIB 38 }
+
+ospfmibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject39."
+    ::= { OSPF_MIB 39 }
+
+ospfmibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject40."
+    ::= { OSPF_MIB 40 }
+
+ospfmibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject41."
+    ::= { OSPF_MIB 41 }
+
+ospfmibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject42."
+    ::= { OSPF_MIB 42 }
+
+ospfmibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject43."
+    ::= { OSPF_MIB 43 }
+
+ospfmibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ospfmibObject44."
+    ::= { OSPF_MIB 44 }
+
+END

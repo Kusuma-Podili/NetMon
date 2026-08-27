@@ -1,0 +1,324 @@
+JUNIPER-BGP-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+JUNIPER_BGP_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "Juniper Junos Border Gateway Protocol M2 MIB"
+    ::= { 1.3.6.1.4.1.2636.5.1.1 }
+
+juniperbgpmibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject1."
+    ::= { JUNIPER_BGP_MIB 1 }
+
+juniperbgpmibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject2."
+    ::= { JUNIPER_BGP_MIB 2 }
+
+juniperbgpmibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject3."
+    ::= { JUNIPER_BGP_MIB 3 }
+
+juniperbgpmibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject4."
+    ::= { JUNIPER_BGP_MIB 4 }
+
+juniperbgpmibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject5."
+    ::= { JUNIPER_BGP_MIB 5 }
+
+juniperbgpmibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject6."
+    ::= { JUNIPER_BGP_MIB 6 }
+
+juniperbgpmibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject7."
+    ::= { JUNIPER_BGP_MIB 7 }
+
+juniperbgpmibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject8."
+    ::= { JUNIPER_BGP_MIB 8 }
+
+juniperbgpmibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject9."
+    ::= { JUNIPER_BGP_MIB 9 }
+
+juniperbgpmibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject10."
+    ::= { JUNIPER_BGP_MIB 10 }
+
+juniperbgpmibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject11."
+    ::= { JUNIPER_BGP_MIB 11 }
+
+juniperbgpmibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject12."
+    ::= { JUNIPER_BGP_MIB 12 }
+
+juniperbgpmibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject13."
+    ::= { JUNIPER_BGP_MIB 13 }
+
+juniperbgpmibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject14."
+    ::= { JUNIPER_BGP_MIB 14 }
+
+juniperbgpmibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject15."
+    ::= { JUNIPER_BGP_MIB 15 }
+
+juniperbgpmibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject16."
+    ::= { JUNIPER_BGP_MIB 16 }
+
+juniperbgpmibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject17."
+    ::= { JUNIPER_BGP_MIB 17 }
+
+juniperbgpmibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject18."
+    ::= { JUNIPER_BGP_MIB 18 }
+
+juniperbgpmibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject19."
+    ::= { JUNIPER_BGP_MIB 19 }
+
+juniperbgpmibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject20."
+    ::= { JUNIPER_BGP_MIB 20 }
+
+juniperbgpmibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject21."
+    ::= { JUNIPER_BGP_MIB 21 }
+
+juniperbgpmibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject22."
+    ::= { JUNIPER_BGP_MIB 22 }
+
+juniperbgpmibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject23."
+    ::= { JUNIPER_BGP_MIB 23 }
+
+juniperbgpmibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject24."
+    ::= { JUNIPER_BGP_MIB 24 }
+
+juniperbgpmibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject25."
+    ::= { JUNIPER_BGP_MIB 25 }
+
+juniperbgpmibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject26."
+    ::= { JUNIPER_BGP_MIB 26 }
+
+juniperbgpmibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject27."
+    ::= { JUNIPER_BGP_MIB 27 }
+
+juniperbgpmibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject28."
+    ::= { JUNIPER_BGP_MIB 28 }
+
+juniperbgpmibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject29."
+    ::= { JUNIPER_BGP_MIB 29 }
+
+juniperbgpmibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject30."
+    ::= { JUNIPER_BGP_MIB 30 }
+
+juniperbgpmibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject31."
+    ::= { JUNIPER_BGP_MIB 31 }
+
+juniperbgpmibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject32."
+    ::= { JUNIPER_BGP_MIB 32 }
+
+juniperbgpmibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject33."
+    ::= { JUNIPER_BGP_MIB 33 }
+
+juniperbgpmibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject34."
+    ::= { JUNIPER_BGP_MIB 34 }
+
+juniperbgpmibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject35."
+    ::= { JUNIPER_BGP_MIB 35 }
+
+juniperbgpmibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject36."
+    ::= { JUNIPER_BGP_MIB 36 }
+
+juniperbgpmibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject37."
+    ::= { JUNIPER_BGP_MIB 37 }
+
+juniperbgpmibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject38."
+    ::= { JUNIPER_BGP_MIB 38 }
+
+juniperbgpmibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject39."
+    ::= { JUNIPER_BGP_MIB 39 }
+
+juniperbgpmibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject40."
+    ::= { JUNIPER_BGP_MIB 40 }
+
+juniperbgpmibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject41."
+    ::= { JUNIPER_BGP_MIB 41 }
+
+juniperbgpmibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject42."
+    ::= { JUNIPER_BGP_MIB 42 }
+
+juniperbgpmibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject43."
+    ::= { JUNIPER_BGP_MIB 43 }
+
+juniperbgpmibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperbgpmibObject44."
+    ::= { JUNIPER_BGP_MIB 44 }
+
+END

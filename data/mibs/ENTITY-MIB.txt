@@ -1,0 +1,324 @@
+ENTITY-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+ENTITY_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "RFC 6933 Physical and Logical Entity MIB"
+    ::= { 1.3.6.1.2.1.47 }
+
+entitymibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject1."
+    ::= { ENTITY_MIB 1 }
+
+entitymibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject2."
+    ::= { ENTITY_MIB 2 }
+
+entitymibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject3."
+    ::= { ENTITY_MIB 3 }
+
+entitymibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject4."
+    ::= { ENTITY_MIB 4 }
+
+entitymibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject5."
+    ::= { ENTITY_MIB 5 }
+
+entitymibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject6."
+    ::= { ENTITY_MIB 6 }
+
+entitymibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject7."
+    ::= { ENTITY_MIB 7 }
+
+entitymibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject8."
+    ::= { ENTITY_MIB 8 }
+
+entitymibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject9."
+    ::= { ENTITY_MIB 9 }
+
+entitymibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject10."
+    ::= { ENTITY_MIB 10 }
+
+entitymibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject11."
+    ::= { ENTITY_MIB 11 }
+
+entitymibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject12."
+    ::= { ENTITY_MIB 12 }
+
+entitymibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject13."
+    ::= { ENTITY_MIB 13 }
+
+entitymibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject14."
+    ::= { ENTITY_MIB 14 }
+
+entitymibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject15."
+    ::= { ENTITY_MIB 15 }
+
+entitymibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject16."
+    ::= { ENTITY_MIB 16 }
+
+entitymibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject17."
+    ::= { ENTITY_MIB 17 }
+
+entitymibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject18."
+    ::= { ENTITY_MIB 18 }
+
+entitymibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject19."
+    ::= { ENTITY_MIB 19 }
+
+entitymibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject20."
+    ::= { ENTITY_MIB 20 }
+
+entitymibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject21."
+    ::= { ENTITY_MIB 21 }
+
+entitymibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject22."
+    ::= { ENTITY_MIB 22 }
+
+entitymibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject23."
+    ::= { ENTITY_MIB 23 }
+
+entitymibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject24."
+    ::= { ENTITY_MIB 24 }
+
+entitymibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject25."
+    ::= { ENTITY_MIB 25 }
+
+entitymibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject26."
+    ::= { ENTITY_MIB 26 }
+
+entitymibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject27."
+    ::= { ENTITY_MIB 27 }
+
+entitymibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject28."
+    ::= { ENTITY_MIB 28 }
+
+entitymibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject29."
+    ::= { ENTITY_MIB 29 }
+
+entitymibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject30."
+    ::= { ENTITY_MIB 30 }
+
+entitymibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject31."
+    ::= { ENTITY_MIB 31 }
+
+entitymibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject32."
+    ::= { ENTITY_MIB 32 }
+
+entitymibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject33."
+    ::= { ENTITY_MIB 33 }
+
+entitymibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject34."
+    ::= { ENTITY_MIB 34 }
+
+entitymibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject35."
+    ::= { ENTITY_MIB 35 }
+
+entitymibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject36."
+    ::= { ENTITY_MIB 36 }
+
+entitymibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject37."
+    ::= { ENTITY_MIB 37 }
+
+entitymibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject38."
+    ::= { ENTITY_MIB 38 }
+
+entitymibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject39."
+    ::= { ENTITY_MIB 39 }
+
+entitymibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject40."
+    ::= { ENTITY_MIB 40 }
+
+entitymibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject41."
+    ::= { ENTITY_MIB 41 }
+
+entitymibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject42."
+    ::= { ENTITY_MIB 42 }
+
+entitymibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject43."
+    ::= { ENTITY_MIB 43 }
+
+entitymibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for entitymibObject44."
+    ::= { ENTITY_MIB 44 }
+
+END

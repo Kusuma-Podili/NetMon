@@ -1,0 +1,324 @@
+ARISTA-SMI-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+ARISTA_SMI_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "Arista EOS Structure of Management Information MIB"
+    ::= { 1.3.6.1.4.1.30065 }
+
+aristasmimibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject1."
+    ::= { ARISTA_SMI_MIB 1 }
+
+aristasmimibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject2."
+    ::= { ARISTA_SMI_MIB 2 }
+
+aristasmimibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject3."
+    ::= { ARISTA_SMI_MIB 3 }
+
+aristasmimibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject4."
+    ::= { ARISTA_SMI_MIB 4 }
+
+aristasmimibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject5."
+    ::= { ARISTA_SMI_MIB 5 }
+
+aristasmimibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject6."
+    ::= { ARISTA_SMI_MIB 6 }
+
+aristasmimibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject7."
+    ::= { ARISTA_SMI_MIB 7 }
+
+aristasmimibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject8."
+    ::= { ARISTA_SMI_MIB 8 }
+
+aristasmimibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject9."
+    ::= { ARISTA_SMI_MIB 9 }
+
+aristasmimibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject10."
+    ::= { ARISTA_SMI_MIB 10 }
+
+aristasmimibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject11."
+    ::= { ARISTA_SMI_MIB 11 }
+
+aristasmimibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject12."
+    ::= { ARISTA_SMI_MIB 12 }
+
+aristasmimibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject13."
+    ::= { ARISTA_SMI_MIB 13 }
+
+aristasmimibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject14."
+    ::= { ARISTA_SMI_MIB 14 }
+
+aristasmimibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject15."
+    ::= { ARISTA_SMI_MIB 15 }
+
+aristasmimibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject16."
+    ::= { ARISTA_SMI_MIB 16 }
+
+aristasmimibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject17."
+    ::= { ARISTA_SMI_MIB 17 }
+
+aristasmimibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject18."
+    ::= { ARISTA_SMI_MIB 18 }
+
+aristasmimibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject19."
+    ::= { ARISTA_SMI_MIB 19 }
+
+aristasmimibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject20."
+    ::= { ARISTA_SMI_MIB 20 }
+
+aristasmimibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject21."
+    ::= { ARISTA_SMI_MIB 21 }
+
+aristasmimibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject22."
+    ::= { ARISTA_SMI_MIB 22 }
+
+aristasmimibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject23."
+    ::= { ARISTA_SMI_MIB 23 }
+
+aristasmimibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject24."
+    ::= { ARISTA_SMI_MIB 24 }
+
+aristasmimibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject25."
+    ::= { ARISTA_SMI_MIB 25 }
+
+aristasmimibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject26."
+    ::= { ARISTA_SMI_MIB 26 }
+
+aristasmimibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject27."
+    ::= { ARISTA_SMI_MIB 27 }
+
+aristasmimibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject28."
+    ::= { ARISTA_SMI_MIB 28 }
+
+aristasmimibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject29."
+    ::= { ARISTA_SMI_MIB 29 }
+
+aristasmimibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject30."
+    ::= { ARISTA_SMI_MIB 30 }
+
+aristasmimibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject31."
+    ::= { ARISTA_SMI_MIB 31 }
+
+aristasmimibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject32."
+    ::= { ARISTA_SMI_MIB 32 }
+
+aristasmimibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject33."
+    ::= { ARISTA_SMI_MIB 33 }
+
+aristasmimibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject34."
+    ::= { ARISTA_SMI_MIB 34 }
+
+aristasmimibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject35."
+    ::= { ARISTA_SMI_MIB 35 }
+
+aristasmimibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject36."
+    ::= { ARISTA_SMI_MIB 36 }
+
+aristasmimibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject37."
+    ::= { ARISTA_SMI_MIB 37 }
+
+aristasmimibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject38."
+    ::= { ARISTA_SMI_MIB 38 }
+
+aristasmimibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject39."
+    ::= { ARISTA_SMI_MIB 39 }
+
+aristasmimibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject40."
+    ::= { ARISTA_SMI_MIB 40 }
+
+aristasmimibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject41."
+    ::= { ARISTA_SMI_MIB 41 }
+
+aristasmimibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject42."
+    ::= { ARISTA_SMI_MIB 42 }
+
+aristasmimibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject43."
+    ::= { ARISTA_SMI_MIB 43 }
+
+aristasmimibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristasmimibObject44."
+    ::= { ARISTA_SMI_MIB 44 }
+
+END

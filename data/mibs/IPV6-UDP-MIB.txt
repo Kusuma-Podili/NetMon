@@ -1,0 +1,324 @@
+IPV6-UDP-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+IPV6_UDP_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Telecom Standards"
+    DESCRIPTION "RFC 2454 UDP over IPv6 MIB"
+    ::= { 1.3.6.1.2.1.56.3 }
+
+ipv6udpmibParam1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam1."
+    ::= { IPV6_UDP_MIB 1 }
+
+ipv6udpmibParam2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam2."
+    ::= { IPV6_UDP_MIB 2 }
+
+ipv6udpmibParam3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam3."
+    ::= { IPV6_UDP_MIB 3 }
+
+ipv6udpmibParam4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam4."
+    ::= { IPV6_UDP_MIB 4 }
+
+ipv6udpmibParam5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam5."
+    ::= { IPV6_UDP_MIB 5 }
+
+ipv6udpmibParam6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam6."
+    ::= { IPV6_UDP_MIB 6 }
+
+ipv6udpmibParam7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam7."
+    ::= { IPV6_UDP_MIB 7 }
+
+ipv6udpmibParam8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam8."
+    ::= { IPV6_UDP_MIB 8 }
+
+ipv6udpmibParam9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam9."
+    ::= { IPV6_UDP_MIB 9 }
+
+ipv6udpmibParam10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam10."
+    ::= { IPV6_UDP_MIB 10 }
+
+ipv6udpmibParam11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam11."
+    ::= { IPV6_UDP_MIB 11 }
+
+ipv6udpmibParam12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam12."
+    ::= { IPV6_UDP_MIB 12 }
+
+ipv6udpmibParam13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam13."
+    ::= { IPV6_UDP_MIB 13 }
+
+ipv6udpmibParam14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam14."
+    ::= { IPV6_UDP_MIB 14 }
+
+ipv6udpmibParam15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam15."
+    ::= { IPV6_UDP_MIB 15 }
+
+ipv6udpmibParam16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam16."
+    ::= { IPV6_UDP_MIB 16 }
+
+ipv6udpmibParam17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam17."
+    ::= { IPV6_UDP_MIB 17 }
+
+ipv6udpmibParam18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam18."
+    ::= { IPV6_UDP_MIB 18 }
+
+ipv6udpmibParam19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam19."
+    ::= { IPV6_UDP_MIB 19 }
+
+ipv6udpmibParam20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam20."
+    ::= { IPV6_UDP_MIB 20 }
+
+ipv6udpmibParam21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam21."
+    ::= { IPV6_UDP_MIB 21 }
+
+ipv6udpmibParam22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam22."
+    ::= { IPV6_UDP_MIB 22 }
+
+ipv6udpmibParam23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam23."
+    ::= { IPV6_UDP_MIB 23 }
+
+ipv6udpmibParam24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam24."
+    ::= { IPV6_UDP_MIB 24 }
+
+ipv6udpmibParam25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam25."
+    ::= { IPV6_UDP_MIB 25 }
+
+ipv6udpmibParam26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam26."
+    ::= { IPV6_UDP_MIB 26 }
+
+ipv6udpmibParam27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam27."
+    ::= { IPV6_UDP_MIB 27 }
+
+ipv6udpmibParam28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam28."
+    ::= { IPV6_UDP_MIB 28 }
+
+ipv6udpmibParam29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam29."
+    ::= { IPV6_UDP_MIB 29 }
+
+ipv6udpmibParam30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam30."
+    ::= { IPV6_UDP_MIB 30 }
+
+ipv6udpmibParam31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam31."
+    ::= { IPV6_UDP_MIB 31 }
+
+ipv6udpmibParam32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam32."
+    ::= { IPV6_UDP_MIB 32 }
+
+ipv6udpmibParam33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam33."
+    ::= { IPV6_UDP_MIB 33 }
+
+ipv6udpmibParam34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam34."
+    ::= { IPV6_UDP_MIB 34 }
+
+ipv6udpmibParam35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam35."
+    ::= { IPV6_UDP_MIB 35 }
+
+ipv6udpmibParam36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam36."
+    ::= { IPV6_UDP_MIB 36 }
+
+ipv6udpmibParam37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam37."
+    ::= { IPV6_UDP_MIB 37 }
+
+ipv6udpmibParam38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam38."
+    ::= { IPV6_UDP_MIB 38 }
+
+ipv6udpmibParam39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam39."
+    ::= { IPV6_UDP_MIB 39 }
+
+ipv6udpmibParam40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam40."
+    ::= { IPV6_UDP_MIB 40 }
+
+ipv6udpmibParam41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam41."
+    ::= { IPV6_UDP_MIB 41 }
+
+ipv6udpmibParam42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam42."
+    ::= { IPV6_UDP_MIB 42 }
+
+ipv6udpmibParam43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam43."
+    ::= { IPV6_UDP_MIB 43 }
+
+ipv6udpmibParam44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6udpmibParam44."
+    ::= { IPV6_UDP_MIB 44 }
+
+END

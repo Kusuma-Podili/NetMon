@@ -1,0 +1,324 @@
+ITU-ALARM-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+ITU_ALARM_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Telecom Standards"
+    DESCRIPTION "RFC 3878 ITU Alarm Management MIB"
+    ::= { 1.3.6.1.2.1.121 }
+
+itualarmmibParam1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam1."
+    ::= { ITU_ALARM_MIB 1 }
+
+itualarmmibParam2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam2."
+    ::= { ITU_ALARM_MIB 2 }
+
+itualarmmibParam3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam3."
+    ::= { ITU_ALARM_MIB 3 }
+
+itualarmmibParam4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam4."
+    ::= { ITU_ALARM_MIB 4 }
+
+itualarmmibParam5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam5."
+    ::= { ITU_ALARM_MIB 5 }
+
+itualarmmibParam6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam6."
+    ::= { ITU_ALARM_MIB 6 }
+
+itualarmmibParam7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam7."
+    ::= { ITU_ALARM_MIB 7 }
+
+itualarmmibParam8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam8."
+    ::= { ITU_ALARM_MIB 8 }
+
+itualarmmibParam9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam9."
+    ::= { ITU_ALARM_MIB 9 }
+
+itualarmmibParam10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam10."
+    ::= { ITU_ALARM_MIB 10 }
+
+itualarmmibParam11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam11."
+    ::= { ITU_ALARM_MIB 11 }
+
+itualarmmibParam12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam12."
+    ::= { ITU_ALARM_MIB 12 }
+
+itualarmmibParam13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam13."
+    ::= { ITU_ALARM_MIB 13 }
+
+itualarmmibParam14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam14."
+    ::= { ITU_ALARM_MIB 14 }
+
+itualarmmibParam15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam15."
+    ::= { ITU_ALARM_MIB 15 }
+
+itualarmmibParam16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam16."
+    ::= { ITU_ALARM_MIB 16 }
+
+itualarmmibParam17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam17."
+    ::= { ITU_ALARM_MIB 17 }
+
+itualarmmibParam18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam18."
+    ::= { ITU_ALARM_MIB 18 }
+
+itualarmmibParam19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam19."
+    ::= { ITU_ALARM_MIB 19 }
+
+itualarmmibParam20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam20."
+    ::= { ITU_ALARM_MIB 20 }
+
+itualarmmibParam21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam21."
+    ::= { ITU_ALARM_MIB 21 }
+
+itualarmmibParam22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam22."
+    ::= { ITU_ALARM_MIB 22 }
+
+itualarmmibParam23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam23."
+    ::= { ITU_ALARM_MIB 23 }
+
+itualarmmibParam24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam24."
+    ::= { ITU_ALARM_MIB 24 }
+
+itualarmmibParam25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam25."
+    ::= { ITU_ALARM_MIB 25 }
+
+itualarmmibParam26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam26."
+    ::= { ITU_ALARM_MIB 26 }
+
+itualarmmibParam27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam27."
+    ::= { ITU_ALARM_MIB 27 }
+
+itualarmmibParam28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam28."
+    ::= { ITU_ALARM_MIB 28 }
+
+itualarmmibParam29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam29."
+    ::= { ITU_ALARM_MIB 29 }
+
+itualarmmibParam30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam30."
+    ::= { ITU_ALARM_MIB 30 }
+
+itualarmmibParam31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam31."
+    ::= { ITU_ALARM_MIB 31 }
+
+itualarmmibParam32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam32."
+    ::= { ITU_ALARM_MIB 32 }
+
+itualarmmibParam33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam33."
+    ::= { ITU_ALARM_MIB 33 }
+
+itualarmmibParam34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam34."
+    ::= { ITU_ALARM_MIB 34 }
+
+itualarmmibParam35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam35."
+    ::= { ITU_ALARM_MIB 35 }
+
+itualarmmibParam36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam36."
+    ::= { ITU_ALARM_MIB 36 }
+
+itualarmmibParam37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam37."
+    ::= { ITU_ALARM_MIB 37 }
+
+itualarmmibParam38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam38."
+    ::= { ITU_ALARM_MIB 38 }
+
+itualarmmibParam39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam39."
+    ::= { ITU_ALARM_MIB 39 }
+
+itualarmmibParam40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam40."
+    ::= { ITU_ALARM_MIB 40 }
+
+itualarmmibParam41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam41."
+    ::= { ITU_ALARM_MIB 41 }
+
+itualarmmibParam42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam42."
+    ::= { ITU_ALARM_MIB 42 }
+
+itualarmmibParam43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam43."
+    ::= { ITU_ALARM_MIB 43 }
+
+itualarmmibParam44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for itualarmmibParam44."
+    ::= { ITU_ALARM_MIB 44 }
+
+END

@@ -1,0 +1,324 @@
+CISCO-VLAN-MEMBERSHIP-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+CISCO_VLAN_MEMBERSHIP_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "Cisco VLAN Membership and Trunking MIB"
+    ::= { 1.3.6.1.4.1.9.9.68 }
+
+ciscovlanmembershipmibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject1."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 1 }
+
+ciscovlanmembershipmibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject2."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 2 }
+
+ciscovlanmembershipmibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject3."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 3 }
+
+ciscovlanmembershipmibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject4."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 4 }
+
+ciscovlanmembershipmibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject5."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 5 }
+
+ciscovlanmembershipmibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject6."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 6 }
+
+ciscovlanmembershipmibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject7."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 7 }
+
+ciscovlanmembershipmibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject8."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 8 }
+
+ciscovlanmembershipmibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject9."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 9 }
+
+ciscovlanmembershipmibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject10."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 10 }
+
+ciscovlanmembershipmibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject11."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 11 }
+
+ciscovlanmembershipmibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject12."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 12 }
+
+ciscovlanmembershipmibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject13."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 13 }
+
+ciscovlanmembershipmibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject14."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 14 }
+
+ciscovlanmembershipmibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject15."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 15 }
+
+ciscovlanmembershipmibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject16."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 16 }
+
+ciscovlanmembershipmibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject17."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 17 }
+
+ciscovlanmembershipmibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject18."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 18 }
+
+ciscovlanmembershipmibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject19."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 19 }
+
+ciscovlanmembershipmibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject20."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 20 }
+
+ciscovlanmembershipmibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject21."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 21 }
+
+ciscovlanmembershipmibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject22."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 22 }
+
+ciscovlanmembershipmibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject23."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 23 }
+
+ciscovlanmembershipmibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject24."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 24 }
+
+ciscovlanmembershipmibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject25."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 25 }
+
+ciscovlanmembershipmibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject26."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 26 }
+
+ciscovlanmembershipmibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject27."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 27 }
+
+ciscovlanmembershipmibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject28."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 28 }
+
+ciscovlanmembershipmibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject29."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 29 }
+
+ciscovlanmembershipmibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject30."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 30 }
+
+ciscovlanmembershipmibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject31."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 31 }
+
+ciscovlanmembershipmibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject32."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 32 }
+
+ciscovlanmembershipmibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject33."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 33 }
+
+ciscovlanmembershipmibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject34."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 34 }
+
+ciscovlanmembershipmibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject35."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 35 }
+
+ciscovlanmembershipmibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject36."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 36 }
+
+ciscovlanmembershipmibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject37."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 37 }
+
+ciscovlanmembershipmibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject38."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 38 }
+
+ciscovlanmembershipmibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject39."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 39 }
+
+ciscovlanmembershipmibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject40."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 40 }
+
+ciscovlanmembershipmibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject41."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 41 }
+
+ciscovlanmembershipmibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject42."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 42 }
+
+ciscovlanmembershipmibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject43."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 43 }
+
+ciscovlanmembershipmibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscovlanmembershipmibObject44."
+    ::= { CISCO_VLAN_MEMBERSHIP_MIB 44 }
+
+END

@@ -1,0 +1,324 @@
+IP-FORWARD-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+IP_FORWARD_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Telecom Standards"
+    DESCRIPTION "RFC 4292 IP Forwarding Table MIB"
+    ::= { 1.3.6.1.2.1.4.24 }
+
+ipforwardmibParam1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam1."
+    ::= { IP_FORWARD_MIB 1 }
+
+ipforwardmibParam2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam2."
+    ::= { IP_FORWARD_MIB 2 }
+
+ipforwardmibParam3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam3."
+    ::= { IP_FORWARD_MIB 3 }
+
+ipforwardmibParam4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam4."
+    ::= { IP_FORWARD_MIB 4 }
+
+ipforwardmibParam5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam5."
+    ::= { IP_FORWARD_MIB 5 }
+
+ipforwardmibParam6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam6."
+    ::= { IP_FORWARD_MIB 6 }
+
+ipforwardmibParam7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam7."
+    ::= { IP_FORWARD_MIB 7 }
+
+ipforwardmibParam8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam8."
+    ::= { IP_FORWARD_MIB 8 }
+
+ipforwardmibParam9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam9."
+    ::= { IP_FORWARD_MIB 9 }
+
+ipforwardmibParam10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam10."
+    ::= { IP_FORWARD_MIB 10 }
+
+ipforwardmibParam11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam11."
+    ::= { IP_FORWARD_MIB 11 }
+
+ipforwardmibParam12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam12."
+    ::= { IP_FORWARD_MIB 12 }
+
+ipforwardmibParam13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam13."
+    ::= { IP_FORWARD_MIB 13 }
+
+ipforwardmibParam14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam14."
+    ::= { IP_FORWARD_MIB 14 }
+
+ipforwardmibParam15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam15."
+    ::= { IP_FORWARD_MIB 15 }
+
+ipforwardmibParam16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam16."
+    ::= { IP_FORWARD_MIB 16 }
+
+ipforwardmibParam17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam17."
+    ::= { IP_FORWARD_MIB 17 }
+
+ipforwardmibParam18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam18."
+    ::= { IP_FORWARD_MIB 18 }
+
+ipforwardmibParam19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam19."
+    ::= { IP_FORWARD_MIB 19 }
+
+ipforwardmibParam20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam20."
+    ::= { IP_FORWARD_MIB 20 }
+
+ipforwardmibParam21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam21."
+    ::= { IP_FORWARD_MIB 21 }
+
+ipforwardmibParam22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam22."
+    ::= { IP_FORWARD_MIB 22 }
+
+ipforwardmibParam23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam23."
+    ::= { IP_FORWARD_MIB 23 }
+
+ipforwardmibParam24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam24."
+    ::= { IP_FORWARD_MIB 24 }
+
+ipforwardmibParam25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam25."
+    ::= { IP_FORWARD_MIB 25 }
+
+ipforwardmibParam26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam26."
+    ::= { IP_FORWARD_MIB 26 }
+
+ipforwardmibParam27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam27."
+    ::= { IP_FORWARD_MIB 27 }
+
+ipforwardmibParam28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam28."
+    ::= { IP_FORWARD_MIB 28 }
+
+ipforwardmibParam29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam29."
+    ::= { IP_FORWARD_MIB 29 }
+
+ipforwardmibParam30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam30."
+    ::= { IP_FORWARD_MIB 30 }
+
+ipforwardmibParam31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam31."
+    ::= { IP_FORWARD_MIB 31 }
+
+ipforwardmibParam32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam32."
+    ::= { IP_FORWARD_MIB 32 }
+
+ipforwardmibParam33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam33."
+    ::= { IP_FORWARD_MIB 33 }
+
+ipforwardmibParam34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam34."
+    ::= { IP_FORWARD_MIB 34 }
+
+ipforwardmibParam35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam35."
+    ::= { IP_FORWARD_MIB 35 }
+
+ipforwardmibParam36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam36."
+    ::= { IP_FORWARD_MIB 36 }
+
+ipforwardmibParam37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam37."
+    ::= { IP_FORWARD_MIB 37 }
+
+ipforwardmibParam38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam38."
+    ::= { IP_FORWARD_MIB 38 }
+
+ipforwardmibParam39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam39."
+    ::= { IP_FORWARD_MIB 39 }
+
+ipforwardmibParam40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam40."
+    ::= { IP_FORWARD_MIB 40 }
+
+ipforwardmibParam41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam41."
+    ::= { IP_FORWARD_MIB 41 }
+
+ipforwardmibParam42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam42."
+    ::= { IP_FORWARD_MIB 42 }
+
+ipforwardmibParam43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam43."
+    ::= { IP_FORWARD_MIB 43 }
+
+ipforwardmibParam44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipforwardmibParam44."
+    ::= { IP_FORWARD_MIB 44 }
+
+END

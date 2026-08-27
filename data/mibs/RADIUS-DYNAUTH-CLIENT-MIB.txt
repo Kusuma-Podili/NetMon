@@ -1,0 +1,324 @@
+RADIUS-DYNAUTH-CLIENT-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+RADIUS_DYNAUTH_CLIENT_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Telecom Standards"
+    DESCRIPTION "RFC 4673 Dynamic Authorization Client MIB"
+    ::= { 1.3.6.1.2.1.67.4 }
+
+radiusdynauthclientmibParam1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam1."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 1 }
+
+radiusdynauthclientmibParam2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam2."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 2 }
+
+radiusdynauthclientmibParam3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam3."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 3 }
+
+radiusdynauthclientmibParam4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam4."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 4 }
+
+radiusdynauthclientmibParam5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam5."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 5 }
+
+radiusdynauthclientmibParam6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam6."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 6 }
+
+radiusdynauthclientmibParam7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam7."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 7 }
+
+radiusdynauthclientmibParam8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam8."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 8 }
+
+radiusdynauthclientmibParam9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam9."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 9 }
+
+radiusdynauthclientmibParam10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam10."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 10 }
+
+radiusdynauthclientmibParam11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam11."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 11 }
+
+radiusdynauthclientmibParam12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam12."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 12 }
+
+radiusdynauthclientmibParam13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam13."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 13 }
+
+radiusdynauthclientmibParam14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam14."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 14 }
+
+radiusdynauthclientmibParam15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam15."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 15 }
+
+radiusdynauthclientmibParam16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam16."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 16 }
+
+radiusdynauthclientmibParam17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam17."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 17 }
+
+radiusdynauthclientmibParam18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam18."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 18 }
+
+radiusdynauthclientmibParam19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam19."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 19 }
+
+radiusdynauthclientmibParam20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam20."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 20 }
+
+radiusdynauthclientmibParam21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam21."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 21 }
+
+radiusdynauthclientmibParam22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam22."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 22 }
+
+radiusdynauthclientmibParam23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam23."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 23 }
+
+radiusdynauthclientmibParam24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam24."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 24 }
+
+radiusdynauthclientmibParam25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam25."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 25 }
+
+radiusdynauthclientmibParam26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam26."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 26 }
+
+radiusdynauthclientmibParam27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam27."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 27 }
+
+radiusdynauthclientmibParam28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam28."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 28 }
+
+radiusdynauthclientmibParam29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam29."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 29 }
+
+radiusdynauthclientmibParam30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam30."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 30 }
+
+radiusdynauthclientmibParam31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam31."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 31 }
+
+radiusdynauthclientmibParam32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam32."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 32 }
+
+radiusdynauthclientmibParam33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam33."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 33 }
+
+radiusdynauthclientmibParam34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam34."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 34 }
+
+radiusdynauthclientmibParam35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam35."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 35 }
+
+radiusdynauthclientmibParam36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam36."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 36 }
+
+radiusdynauthclientmibParam37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam37."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 37 }
+
+radiusdynauthclientmibParam38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam38."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 38 }
+
+radiusdynauthclientmibParam39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam39."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 39 }
+
+radiusdynauthclientmibParam40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam40."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 40 }
+
+radiusdynauthclientmibParam41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam41."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 41 }
+
+radiusdynauthclientmibParam42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam42."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 42 }
+
+radiusdynauthclientmibParam43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam43."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 43 }
+
+radiusdynauthclientmibParam44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for radiusdynauthclientmibParam44."
+    ::= { RADIUS_DYNAUTH_CLIENT_MIB 44 }
+
+END

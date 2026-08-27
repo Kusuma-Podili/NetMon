@@ -1,0 +1,324 @@
+MPLS-LDP-STD-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+MPLS_LDP_STD_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "RFC 3815 MPLS Label Distribution Protocol MIB"
+    ::= { 1.3.6.1.2.1.10.166.4 }
+
+mplsldpstdmibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject1."
+    ::= { MPLS_LDP_STD_MIB 1 }
+
+mplsldpstdmibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject2."
+    ::= { MPLS_LDP_STD_MIB 2 }
+
+mplsldpstdmibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject3."
+    ::= { MPLS_LDP_STD_MIB 3 }
+
+mplsldpstdmibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject4."
+    ::= { MPLS_LDP_STD_MIB 4 }
+
+mplsldpstdmibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject5."
+    ::= { MPLS_LDP_STD_MIB 5 }
+
+mplsldpstdmibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject6."
+    ::= { MPLS_LDP_STD_MIB 6 }
+
+mplsldpstdmibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject7."
+    ::= { MPLS_LDP_STD_MIB 7 }
+
+mplsldpstdmibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject8."
+    ::= { MPLS_LDP_STD_MIB 8 }
+
+mplsldpstdmibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject9."
+    ::= { MPLS_LDP_STD_MIB 9 }
+
+mplsldpstdmibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject10."
+    ::= { MPLS_LDP_STD_MIB 10 }
+
+mplsldpstdmibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject11."
+    ::= { MPLS_LDP_STD_MIB 11 }
+
+mplsldpstdmibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject12."
+    ::= { MPLS_LDP_STD_MIB 12 }
+
+mplsldpstdmibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject13."
+    ::= { MPLS_LDP_STD_MIB 13 }
+
+mplsldpstdmibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject14."
+    ::= { MPLS_LDP_STD_MIB 14 }
+
+mplsldpstdmibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject15."
+    ::= { MPLS_LDP_STD_MIB 15 }
+
+mplsldpstdmibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject16."
+    ::= { MPLS_LDP_STD_MIB 16 }
+
+mplsldpstdmibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject17."
+    ::= { MPLS_LDP_STD_MIB 17 }
+
+mplsldpstdmibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject18."
+    ::= { MPLS_LDP_STD_MIB 18 }
+
+mplsldpstdmibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject19."
+    ::= { MPLS_LDP_STD_MIB 19 }
+
+mplsldpstdmibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject20."
+    ::= { MPLS_LDP_STD_MIB 20 }
+
+mplsldpstdmibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject21."
+    ::= { MPLS_LDP_STD_MIB 21 }
+
+mplsldpstdmibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject22."
+    ::= { MPLS_LDP_STD_MIB 22 }
+
+mplsldpstdmibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject23."
+    ::= { MPLS_LDP_STD_MIB 23 }
+
+mplsldpstdmibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject24."
+    ::= { MPLS_LDP_STD_MIB 24 }
+
+mplsldpstdmibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject25."
+    ::= { MPLS_LDP_STD_MIB 25 }
+
+mplsldpstdmibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject26."
+    ::= { MPLS_LDP_STD_MIB 26 }
+
+mplsldpstdmibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject27."
+    ::= { MPLS_LDP_STD_MIB 27 }
+
+mplsldpstdmibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject28."
+    ::= { MPLS_LDP_STD_MIB 28 }
+
+mplsldpstdmibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject29."
+    ::= { MPLS_LDP_STD_MIB 29 }
+
+mplsldpstdmibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject30."
+    ::= { MPLS_LDP_STD_MIB 30 }
+
+mplsldpstdmibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject31."
+    ::= { MPLS_LDP_STD_MIB 31 }
+
+mplsldpstdmibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject32."
+    ::= { MPLS_LDP_STD_MIB 32 }
+
+mplsldpstdmibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject33."
+    ::= { MPLS_LDP_STD_MIB 33 }
+
+mplsldpstdmibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject34."
+    ::= { MPLS_LDP_STD_MIB 34 }
+
+mplsldpstdmibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject35."
+    ::= { MPLS_LDP_STD_MIB 35 }
+
+mplsldpstdmibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject36."
+    ::= { MPLS_LDP_STD_MIB 36 }
+
+mplsldpstdmibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject37."
+    ::= { MPLS_LDP_STD_MIB 37 }
+
+mplsldpstdmibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject38."
+    ::= { MPLS_LDP_STD_MIB 38 }
+
+mplsldpstdmibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject39."
+    ::= { MPLS_LDP_STD_MIB 39 }
+
+mplsldpstdmibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject40."
+    ::= { MPLS_LDP_STD_MIB 40 }
+
+mplsldpstdmibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject41."
+    ::= { MPLS_LDP_STD_MIB 41 }
+
+mplsldpstdmibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject42."
+    ::= { MPLS_LDP_STD_MIB 42 }
+
+mplsldpstdmibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject43."
+    ::= { MPLS_LDP_STD_MIB 43 }
+
+mplsldpstdmibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for mplsldpstdmibObject44."
+    ::= { MPLS_LDP_STD_MIB 44 }
+
+END

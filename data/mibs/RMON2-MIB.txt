@@ -1,0 +1,324 @@
+RMON2-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+RMON2_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "RFC 2021 RMON-2 Protocol Directory MIB"
+    ::= { 1.3.6.1.2.1.16.2 }
+
+rmon2mibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject1."
+    ::= { RMON2_MIB 1 }
+
+rmon2mibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject2."
+    ::= { RMON2_MIB 2 }
+
+rmon2mibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject3."
+    ::= { RMON2_MIB 3 }
+
+rmon2mibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject4."
+    ::= { RMON2_MIB 4 }
+
+rmon2mibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject5."
+    ::= { RMON2_MIB 5 }
+
+rmon2mibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject6."
+    ::= { RMON2_MIB 6 }
+
+rmon2mibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject7."
+    ::= { RMON2_MIB 7 }
+
+rmon2mibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject8."
+    ::= { RMON2_MIB 8 }
+
+rmon2mibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject9."
+    ::= { RMON2_MIB 9 }
+
+rmon2mibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject10."
+    ::= { RMON2_MIB 10 }
+
+rmon2mibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject11."
+    ::= { RMON2_MIB 11 }
+
+rmon2mibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject12."
+    ::= { RMON2_MIB 12 }
+
+rmon2mibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject13."
+    ::= { RMON2_MIB 13 }
+
+rmon2mibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject14."
+    ::= { RMON2_MIB 14 }
+
+rmon2mibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject15."
+    ::= { RMON2_MIB 15 }
+
+rmon2mibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject16."
+    ::= { RMON2_MIB 16 }
+
+rmon2mibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject17."
+    ::= { RMON2_MIB 17 }
+
+rmon2mibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject18."
+    ::= { RMON2_MIB 18 }
+
+rmon2mibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject19."
+    ::= { RMON2_MIB 19 }
+
+rmon2mibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject20."
+    ::= { RMON2_MIB 20 }
+
+rmon2mibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject21."
+    ::= { RMON2_MIB 21 }
+
+rmon2mibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject22."
+    ::= { RMON2_MIB 22 }
+
+rmon2mibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject23."
+    ::= { RMON2_MIB 23 }
+
+rmon2mibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject24."
+    ::= { RMON2_MIB 24 }
+
+rmon2mibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject25."
+    ::= { RMON2_MIB 25 }
+
+rmon2mibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject26."
+    ::= { RMON2_MIB 26 }
+
+rmon2mibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject27."
+    ::= { RMON2_MIB 27 }
+
+rmon2mibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject28."
+    ::= { RMON2_MIB 28 }
+
+rmon2mibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject29."
+    ::= { RMON2_MIB 29 }
+
+rmon2mibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject30."
+    ::= { RMON2_MIB 30 }
+
+rmon2mibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject31."
+    ::= { RMON2_MIB 31 }
+
+rmon2mibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject32."
+    ::= { RMON2_MIB 32 }
+
+rmon2mibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject33."
+    ::= { RMON2_MIB 33 }
+
+rmon2mibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject34."
+    ::= { RMON2_MIB 34 }
+
+rmon2mibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject35."
+    ::= { RMON2_MIB 35 }
+
+rmon2mibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject36."
+    ::= { RMON2_MIB 36 }
+
+rmon2mibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject37."
+    ::= { RMON2_MIB 37 }
+
+rmon2mibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject38."
+    ::= { RMON2_MIB 38 }
+
+rmon2mibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject39."
+    ::= { RMON2_MIB 39 }
+
+rmon2mibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject40."
+    ::= { RMON2_MIB 40 }
+
+rmon2mibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject41."
+    ::= { RMON2_MIB 41 }
+
+rmon2mibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject42."
+    ::= { RMON2_MIB 42 }
+
+rmon2mibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject43."
+    ::= { RMON2_MIB 43 }
+
+rmon2mibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for rmon2mibObject44."
+    ::= { RMON2_MIB 44 }
+
+END

@@ -1,0 +1,324 @@
+JUNIPER-IF-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+JUNIPER_IF_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "Juniper Junos Interface and Physical Port MIB"
+    ::= { 1.3.6.1.4.1.2636.3.3 }
+
+juniperifmibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject1."
+    ::= { JUNIPER_IF_MIB 1 }
+
+juniperifmibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject2."
+    ::= { JUNIPER_IF_MIB 2 }
+
+juniperifmibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject3."
+    ::= { JUNIPER_IF_MIB 3 }
+
+juniperifmibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject4."
+    ::= { JUNIPER_IF_MIB 4 }
+
+juniperifmibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject5."
+    ::= { JUNIPER_IF_MIB 5 }
+
+juniperifmibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject6."
+    ::= { JUNIPER_IF_MIB 6 }
+
+juniperifmibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject7."
+    ::= { JUNIPER_IF_MIB 7 }
+
+juniperifmibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject8."
+    ::= { JUNIPER_IF_MIB 8 }
+
+juniperifmibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject9."
+    ::= { JUNIPER_IF_MIB 9 }
+
+juniperifmibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject10."
+    ::= { JUNIPER_IF_MIB 10 }
+
+juniperifmibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject11."
+    ::= { JUNIPER_IF_MIB 11 }
+
+juniperifmibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject12."
+    ::= { JUNIPER_IF_MIB 12 }
+
+juniperifmibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject13."
+    ::= { JUNIPER_IF_MIB 13 }
+
+juniperifmibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject14."
+    ::= { JUNIPER_IF_MIB 14 }
+
+juniperifmibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject15."
+    ::= { JUNIPER_IF_MIB 15 }
+
+juniperifmibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject16."
+    ::= { JUNIPER_IF_MIB 16 }
+
+juniperifmibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject17."
+    ::= { JUNIPER_IF_MIB 17 }
+
+juniperifmibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject18."
+    ::= { JUNIPER_IF_MIB 18 }
+
+juniperifmibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject19."
+    ::= { JUNIPER_IF_MIB 19 }
+
+juniperifmibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject20."
+    ::= { JUNIPER_IF_MIB 20 }
+
+juniperifmibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject21."
+    ::= { JUNIPER_IF_MIB 21 }
+
+juniperifmibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject22."
+    ::= { JUNIPER_IF_MIB 22 }
+
+juniperifmibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject23."
+    ::= { JUNIPER_IF_MIB 23 }
+
+juniperifmibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject24."
+    ::= { JUNIPER_IF_MIB 24 }
+
+juniperifmibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject25."
+    ::= { JUNIPER_IF_MIB 25 }
+
+juniperifmibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject26."
+    ::= { JUNIPER_IF_MIB 26 }
+
+juniperifmibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject27."
+    ::= { JUNIPER_IF_MIB 27 }
+
+juniperifmibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject28."
+    ::= { JUNIPER_IF_MIB 28 }
+
+juniperifmibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject29."
+    ::= { JUNIPER_IF_MIB 29 }
+
+juniperifmibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject30."
+    ::= { JUNIPER_IF_MIB 30 }
+
+juniperifmibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject31."
+    ::= { JUNIPER_IF_MIB 31 }
+
+juniperifmibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject32."
+    ::= { JUNIPER_IF_MIB 32 }
+
+juniperifmibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject33."
+    ::= { JUNIPER_IF_MIB 33 }
+
+juniperifmibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject34."
+    ::= { JUNIPER_IF_MIB 34 }
+
+juniperifmibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject35."
+    ::= { JUNIPER_IF_MIB 35 }
+
+juniperifmibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject36."
+    ::= { JUNIPER_IF_MIB 36 }
+
+juniperifmibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject37."
+    ::= { JUNIPER_IF_MIB 37 }
+
+juniperifmibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject38."
+    ::= { JUNIPER_IF_MIB 38 }
+
+juniperifmibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject39."
+    ::= { JUNIPER_IF_MIB 39 }
+
+juniperifmibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject40."
+    ::= { JUNIPER_IF_MIB 40 }
+
+juniperifmibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject41."
+    ::= { JUNIPER_IF_MIB 41 }
+
+juniperifmibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject42."
+    ::= { JUNIPER_IF_MIB 42 }
+
+juniperifmibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject43."
+    ::= { JUNIPER_IF_MIB 43 }
+
+juniperifmibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperifmibObject44."
+    ::= { JUNIPER_IF_MIB 44 }
+
+END

@@ -1,0 +1,324 @@
+BRIDGE-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+BRIDGE_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "RFC 4188 Bridge and STP MIB"
+    ::= { 1.3.6.1.2.1.17 }
+
+bridgemibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject1."
+    ::= { BRIDGE_MIB 1 }
+
+bridgemibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject2."
+    ::= { BRIDGE_MIB 2 }
+
+bridgemibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject3."
+    ::= { BRIDGE_MIB 3 }
+
+bridgemibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject4."
+    ::= { BRIDGE_MIB 4 }
+
+bridgemibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject5."
+    ::= { BRIDGE_MIB 5 }
+
+bridgemibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject6."
+    ::= { BRIDGE_MIB 6 }
+
+bridgemibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject7."
+    ::= { BRIDGE_MIB 7 }
+
+bridgemibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject8."
+    ::= { BRIDGE_MIB 8 }
+
+bridgemibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject9."
+    ::= { BRIDGE_MIB 9 }
+
+bridgemibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject10."
+    ::= { BRIDGE_MIB 10 }
+
+bridgemibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject11."
+    ::= { BRIDGE_MIB 11 }
+
+bridgemibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject12."
+    ::= { BRIDGE_MIB 12 }
+
+bridgemibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject13."
+    ::= { BRIDGE_MIB 13 }
+
+bridgemibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject14."
+    ::= { BRIDGE_MIB 14 }
+
+bridgemibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject15."
+    ::= { BRIDGE_MIB 15 }
+
+bridgemibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject16."
+    ::= { BRIDGE_MIB 16 }
+
+bridgemibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject17."
+    ::= { BRIDGE_MIB 17 }
+
+bridgemibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject18."
+    ::= { BRIDGE_MIB 18 }
+
+bridgemibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject19."
+    ::= { BRIDGE_MIB 19 }
+
+bridgemibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject20."
+    ::= { BRIDGE_MIB 20 }
+
+bridgemibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject21."
+    ::= { BRIDGE_MIB 21 }
+
+bridgemibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject22."
+    ::= { BRIDGE_MIB 22 }
+
+bridgemibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject23."
+    ::= { BRIDGE_MIB 23 }
+
+bridgemibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject24."
+    ::= { BRIDGE_MIB 24 }
+
+bridgemibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject25."
+    ::= { BRIDGE_MIB 25 }
+
+bridgemibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject26."
+    ::= { BRIDGE_MIB 26 }
+
+bridgemibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject27."
+    ::= { BRIDGE_MIB 27 }
+
+bridgemibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject28."
+    ::= { BRIDGE_MIB 28 }
+
+bridgemibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject29."
+    ::= { BRIDGE_MIB 29 }
+
+bridgemibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject30."
+    ::= { BRIDGE_MIB 30 }
+
+bridgemibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject31."
+    ::= { BRIDGE_MIB 31 }
+
+bridgemibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject32."
+    ::= { BRIDGE_MIB 32 }
+
+bridgemibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject33."
+    ::= { BRIDGE_MIB 33 }
+
+bridgemibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject34."
+    ::= { BRIDGE_MIB 34 }
+
+bridgemibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject35."
+    ::= { BRIDGE_MIB 35 }
+
+bridgemibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject36."
+    ::= { BRIDGE_MIB 36 }
+
+bridgemibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject37."
+    ::= { BRIDGE_MIB 37 }
+
+bridgemibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject38."
+    ::= { BRIDGE_MIB 38 }
+
+bridgemibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject39."
+    ::= { BRIDGE_MIB 39 }
+
+bridgemibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject40."
+    ::= { BRIDGE_MIB 40 }
+
+bridgemibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject41."
+    ::= { BRIDGE_MIB 41 }
+
+bridgemibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject42."
+    ::= { BRIDGE_MIB 42 }
+
+bridgemibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject43."
+    ::= { BRIDGE_MIB 43 }
+
+bridgemibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bridgemibObject44."
+    ::= { BRIDGE_MIB 44 }
+
+END

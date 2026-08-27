@@ -1,0 +1,324 @@
+CISCO-PROCESS-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+CISCO_PROCESS_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "Cisco CPU Processor and Process Table MIB"
+    ::= { 1.3.6.1.4.1.9.9.109 }
+
+ciscoprocessmibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject1."
+    ::= { CISCO_PROCESS_MIB 1 }
+
+ciscoprocessmibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject2."
+    ::= { CISCO_PROCESS_MIB 2 }
+
+ciscoprocessmibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject3."
+    ::= { CISCO_PROCESS_MIB 3 }
+
+ciscoprocessmibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject4."
+    ::= { CISCO_PROCESS_MIB 4 }
+
+ciscoprocessmibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject5."
+    ::= { CISCO_PROCESS_MIB 5 }
+
+ciscoprocessmibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject6."
+    ::= { CISCO_PROCESS_MIB 6 }
+
+ciscoprocessmibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject7."
+    ::= { CISCO_PROCESS_MIB 7 }
+
+ciscoprocessmibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject8."
+    ::= { CISCO_PROCESS_MIB 8 }
+
+ciscoprocessmibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject9."
+    ::= { CISCO_PROCESS_MIB 9 }
+
+ciscoprocessmibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject10."
+    ::= { CISCO_PROCESS_MIB 10 }
+
+ciscoprocessmibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject11."
+    ::= { CISCO_PROCESS_MIB 11 }
+
+ciscoprocessmibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject12."
+    ::= { CISCO_PROCESS_MIB 12 }
+
+ciscoprocessmibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject13."
+    ::= { CISCO_PROCESS_MIB 13 }
+
+ciscoprocessmibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject14."
+    ::= { CISCO_PROCESS_MIB 14 }
+
+ciscoprocessmibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject15."
+    ::= { CISCO_PROCESS_MIB 15 }
+
+ciscoprocessmibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject16."
+    ::= { CISCO_PROCESS_MIB 16 }
+
+ciscoprocessmibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject17."
+    ::= { CISCO_PROCESS_MIB 17 }
+
+ciscoprocessmibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject18."
+    ::= { CISCO_PROCESS_MIB 18 }
+
+ciscoprocessmibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject19."
+    ::= { CISCO_PROCESS_MIB 19 }
+
+ciscoprocessmibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject20."
+    ::= { CISCO_PROCESS_MIB 20 }
+
+ciscoprocessmibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject21."
+    ::= { CISCO_PROCESS_MIB 21 }
+
+ciscoprocessmibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject22."
+    ::= { CISCO_PROCESS_MIB 22 }
+
+ciscoprocessmibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject23."
+    ::= { CISCO_PROCESS_MIB 23 }
+
+ciscoprocessmibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject24."
+    ::= { CISCO_PROCESS_MIB 24 }
+
+ciscoprocessmibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject25."
+    ::= { CISCO_PROCESS_MIB 25 }
+
+ciscoprocessmibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject26."
+    ::= { CISCO_PROCESS_MIB 26 }
+
+ciscoprocessmibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject27."
+    ::= { CISCO_PROCESS_MIB 27 }
+
+ciscoprocessmibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject28."
+    ::= { CISCO_PROCESS_MIB 28 }
+
+ciscoprocessmibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject29."
+    ::= { CISCO_PROCESS_MIB 29 }
+
+ciscoprocessmibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject30."
+    ::= { CISCO_PROCESS_MIB 30 }
+
+ciscoprocessmibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject31."
+    ::= { CISCO_PROCESS_MIB 31 }
+
+ciscoprocessmibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject32."
+    ::= { CISCO_PROCESS_MIB 32 }
+
+ciscoprocessmibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject33."
+    ::= { CISCO_PROCESS_MIB 33 }
+
+ciscoprocessmibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject34."
+    ::= { CISCO_PROCESS_MIB 34 }
+
+ciscoprocessmibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject35."
+    ::= { CISCO_PROCESS_MIB 35 }
+
+ciscoprocessmibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject36."
+    ::= { CISCO_PROCESS_MIB 36 }
+
+ciscoprocessmibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject37."
+    ::= { CISCO_PROCESS_MIB 37 }
+
+ciscoprocessmibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject38."
+    ::= { CISCO_PROCESS_MIB 38 }
+
+ciscoprocessmibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject39."
+    ::= { CISCO_PROCESS_MIB 39 }
+
+ciscoprocessmibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject40."
+    ::= { CISCO_PROCESS_MIB 40 }
+
+ciscoprocessmibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject41."
+    ::= { CISCO_PROCESS_MIB 41 }
+
+ciscoprocessmibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject42."
+    ::= { CISCO_PROCESS_MIB 42 }
+
+ciscoprocessmibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject43."
+    ::= { CISCO_PROCESS_MIB 43 }
+
+ciscoprocessmibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoprocessmibObject44."
+    ::= { CISCO_PROCESS_MIB 44 }
+
+END

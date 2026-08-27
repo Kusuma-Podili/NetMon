@@ -1,0 +1,324 @@
+HUAWEI-ENTITY-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+HUAWEI_ENTITY_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "Huawei VRP Hardware Entity State MIB"
+    ::= { 1.3.6.1.4.1.2011.5.25.31 }
+
+huaweientitymibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject1."
+    ::= { HUAWEI_ENTITY_MIB 1 }
+
+huaweientitymibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject2."
+    ::= { HUAWEI_ENTITY_MIB 2 }
+
+huaweientitymibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject3."
+    ::= { HUAWEI_ENTITY_MIB 3 }
+
+huaweientitymibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject4."
+    ::= { HUAWEI_ENTITY_MIB 4 }
+
+huaweientitymibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject5."
+    ::= { HUAWEI_ENTITY_MIB 5 }
+
+huaweientitymibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject6."
+    ::= { HUAWEI_ENTITY_MIB 6 }
+
+huaweientitymibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject7."
+    ::= { HUAWEI_ENTITY_MIB 7 }
+
+huaweientitymibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject8."
+    ::= { HUAWEI_ENTITY_MIB 8 }
+
+huaweientitymibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject9."
+    ::= { HUAWEI_ENTITY_MIB 9 }
+
+huaweientitymibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject10."
+    ::= { HUAWEI_ENTITY_MIB 10 }
+
+huaweientitymibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject11."
+    ::= { HUAWEI_ENTITY_MIB 11 }
+
+huaweientitymibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject12."
+    ::= { HUAWEI_ENTITY_MIB 12 }
+
+huaweientitymibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject13."
+    ::= { HUAWEI_ENTITY_MIB 13 }
+
+huaweientitymibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject14."
+    ::= { HUAWEI_ENTITY_MIB 14 }
+
+huaweientitymibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject15."
+    ::= { HUAWEI_ENTITY_MIB 15 }
+
+huaweientitymibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject16."
+    ::= { HUAWEI_ENTITY_MIB 16 }
+
+huaweientitymibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject17."
+    ::= { HUAWEI_ENTITY_MIB 17 }
+
+huaweientitymibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject18."
+    ::= { HUAWEI_ENTITY_MIB 18 }
+
+huaweientitymibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject19."
+    ::= { HUAWEI_ENTITY_MIB 19 }
+
+huaweientitymibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject20."
+    ::= { HUAWEI_ENTITY_MIB 20 }
+
+huaweientitymibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject21."
+    ::= { HUAWEI_ENTITY_MIB 21 }
+
+huaweientitymibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject22."
+    ::= { HUAWEI_ENTITY_MIB 22 }
+
+huaweientitymibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject23."
+    ::= { HUAWEI_ENTITY_MIB 23 }
+
+huaweientitymibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject24."
+    ::= { HUAWEI_ENTITY_MIB 24 }
+
+huaweientitymibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject25."
+    ::= { HUAWEI_ENTITY_MIB 25 }
+
+huaweientitymibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject26."
+    ::= { HUAWEI_ENTITY_MIB 26 }
+
+huaweientitymibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject27."
+    ::= { HUAWEI_ENTITY_MIB 27 }
+
+huaweientitymibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject28."
+    ::= { HUAWEI_ENTITY_MIB 28 }
+
+huaweientitymibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject29."
+    ::= { HUAWEI_ENTITY_MIB 29 }
+
+huaweientitymibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject30."
+    ::= { HUAWEI_ENTITY_MIB 30 }
+
+huaweientitymibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject31."
+    ::= { HUAWEI_ENTITY_MIB 31 }
+
+huaweientitymibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject32."
+    ::= { HUAWEI_ENTITY_MIB 32 }
+
+huaweientitymibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject33."
+    ::= { HUAWEI_ENTITY_MIB 33 }
+
+huaweientitymibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject34."
+    ::= { HUAWEI_ENTITY_MIB 34 }
+
+huaweientitymibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject35."
+    ::= { HUAWEI_ENTITY_MIB 35 }
+
+huaweientitymibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject36."
+    ::= { HUAWEI_ENTITY_MIB 36 }
+
+huaweientitymibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject37."
+    ::= { HUAWEI_ENTITY_MIB 37 }
+
+huaweientitymibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject38."
+    ::= { HUAWEI_ENTITY_MIB 38 }
+
+huaweientitymibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject39."
+    ::= { HUAWEI_ENTITY_MIB 39 }
+
+huaweientitymibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject40."
+    ::= { HUAWEI_ENTITY_MIB 40 }
+
+huaweientitymibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject41."
+    ::= { HUAWEI_ENTITY_MIB 41 }
+
+huaweientitymibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject42."
+    ::= { HUAWEI_ENTITY_MIB 42 }
+
+huaweientitymibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject43."
+    ::= { HUAWEI_ENTITY_MIB 43 }
+
+huaweientitymibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for huaweientitymibObject44."
+    ::= { HUAWEI_ENTITY_MIB 44 }
+
+END

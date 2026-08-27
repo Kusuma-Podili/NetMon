@@ -1,0 +1,324 @@
+SNMP-MPD-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+SNMP_MPD_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "RFC 3412 SNMP Message Processing and Dispatching MIB"
+    ::= { 1.3.6.1.6.3.11 }
+
+snmpmpdmibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject1."
+    ::= { SNMP_MPD_MIB 1 }
+
+snmpmpdmibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject2."
+    ::= { SNMP_MPD_MIB 2 }
+
+snmpmpdmibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject3."
+    ::= { SNMP_MPD_MIB 3 }
+
+snmpmpdmibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject4."
+    ::= { SNMP_MPD_MIB 4 }
+
+snmpmpdmibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject5."
+    ::= { SNMP_MPD_MIB 5 }
+
+snmpmpdmibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject6."
+    ::= { SNMP_MPD_MIB 6 }
+
+snmpmpdmibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject7."
+    ::= { SNMP_MPD_MIB 7 }
+
+snmpmpdmibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject8."
+    ::= { SNMP_MPD_MIB 8 }
+
+snmpmpdmibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject9."
+    ::= { SNMP_MPD_MIB 9 }
+
+snmpmpdmibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject10."
+    ::= { SNMP_MPD_MIB 10 }
+
+snmpmpdmibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject11."
+    ::= { SNMP_MPD_MIB 11 }
+
+snmpmpdmibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject12."
+    ::= { SNMP_MPD_MIB 12 }
+
+snmpmpdmibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject13."
+    ::= { SNMP_MPD_MIB 13 }
+
+snmpmpdmibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject14."
+    ::= { SNMP_MPD_MIB 14 }
+
+snmpmpdmibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject15."
+    ::= { SNMP_MPD_MIB 15 }
+
+snmpmpdmibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject16."
+    ::= { SNMP_MPD_MIB 16 }
+
+snmpmpdmibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject17."
+    ::= { SNMP_MPD_MIB 17 }
+
+snmpmpdmibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject18."
+    ::= { SNMP_MPD_MIB 18 }
+
+snmpmpdmibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject19."
+    ::= { SNMP_MPD_MIB 19 }
+
+snmpmpdmibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject20."
+    ::= { SNMP_MPD_MIB 20 }
+
+snmpmpdmibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject21."
+    ::= { SNMP_MPD_MIB 21 }
+
+snmpmpdmibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject22."
+    ::= { SNMP_MPD_MIB 22 }
+
+snmpmpdmibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject23."
+    ::= { SNMP_MPD_MIB 23 }
+
+snmpmpdmibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject24."
+    ::= { SNMP_MPD_MIB 24 }
+
+snmpmpdmibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject25."
+    ::= { SNMP_MPD_MIB 25 }
+
+snmpmpdmibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject26."
+    ::= { SNMP_MPD_MIB 26 }
+
+snmpmpdmibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject27."
+    ::= { SNMP_MPD_MIB 27 }
+
+snmpmpdmibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject28."
+    ::= { SNMP_MPD_MIB 28 }
+
+snmpmpdmibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject29."
+    ::= { SNMP_MPD_MIB 29 }
+
+snmpmpdmibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject30."
+    ::= { SNMP_MPD_MIB 30 }
+
+snmpmpdmibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject31."
+    ::= { SNMP_MPD_MIB 31 }
+
+snmpmpdmibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject32."
+    ::= { SNMP_MPD_MIB 32 }
+
+snmpmpdmibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject33."
+    ::= { SNMP_MPD_MIB 33 }
+
+snmpmpdmibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject34."
+    ::= { SNMP_MPD_MIB 34 }
+
+snmpmpdmibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject35."
+    ::= { SNMP_MPD_MIB 35 }
+
+snmpmpdmibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject36."
+    ::= { SNMP_MPD_MIB 36 }
+
+snmpmpdmibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject37."
+    ::= { SNMP_MPD_MIB 37 }
+
+snmpmpdmibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject38."
+    ::= { SNMP_MPD_MIB 38 }
+
+snmpmpdmibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject39."
+    ::= { SNMP_MPD_MIB 39 }
+
+snmpmpdmibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject40."
+    ::= { SNMP_MPD_MIB 40 }
+
+snmpmpdmibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject41."
+    ::= { SNMP_MPD_MIB 41 }
+
+snmpmpdmibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject42."
+    ::= { SNMP_MPD_MIB 42 }
+
+snmpmpdmibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject43."
+    ::= { SNMP_MPD_MIB 43 }
+
+snmpmpdmibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpmpdmibObject44."
+    ::= { SNMP_MPD_MIB 44 }
+
+END

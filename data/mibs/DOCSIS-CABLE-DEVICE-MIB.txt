@@ -1,0 +1,324 @@
+DOCSIS-CABLE-DEVICE-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+DOCSIS_CABLE_DEVICE_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Telecom Standards"
+    DESCRIPTION "RFC 4546 DOCSIS Cable Device MIB"
+    ::= { 1.3.6.1.2.1.10.127 }
+
+docsiscabledevicemibParam1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam1."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 1 }
+
+docsiscabledevicemibParam2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam2."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 2 }
+
+docsiscabledevicemibParam3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam3."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 3 }
+
+docsiscabledevicemibParam4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam4."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 4 }
+
+docsiscabledevicemibParam5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam5."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 5 }
+
+docsiscabledevicemibParam6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam6."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 6 }
+
+docsiscabledevicemibParam7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam7."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 7 }
+
+docsiscabledevicemibParam8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam8."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 8 }
+
+docsiscabledevicemibParam9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam9."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 9 }
+
+docsiscabledevicemibParam10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam10."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 10 }
+
+docsiscabledevicemibParam11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam11."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 11 }
+
+docsiscabledevicemibParam12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam12."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 12 }
+
+docsiscabledevicemibParam13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam13."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 13 }
+
+docsiscabledevicemibParam14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam14."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 14 }
+
+docsiscabledevicemibParam15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam15."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 15 }
+
+docsiscabledevicemibParam16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam16."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 16 }
+
+docsiscabledevicemibParam17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam17."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 17 }
+
+docsiscabledevicemibParam18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam18."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 18 }
+
+docsiscabledevicemibParam19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam19."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 19 }
+
+docsiscabledevicemibParam20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam20."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 20 }
+
+docsiscabledevicemibParam21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam21."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 21 }
+
+docsiscabledevicemibParam22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam22."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 22 }
+
+docsiscabledevicemibParam23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam23."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 23 }
+
+docsiscabledevicemibParam24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam24."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 24 }
+
+docsiscabledevicemibParam25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam25."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 25 }
+
+docsiscabledevicemibParam26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam26."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 26 }
+
+docsiscabledevicemibParam27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam27."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 27 }
+
+docsiscabledevicemibParam28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam28."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 28 }
+
+docsiscabledevicemibParam29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam29."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 29 }
+
+docsiscabledevicemibParam30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam30."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 30 }
+
+docsiscabledevicemibParam31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam31."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 31 }
+
+docsiscabledevicemibParam32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam32."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 32 }
+
+docsiscabledevicemibParam33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam33."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 33 }
+
+docsiscabledevicemibParam34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam34."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 34 }
+
+docsiscabledevicemibParam35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam35."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 35 }
+
+docsiscabledevicemibParam36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam36."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 36 }
+
+docsiscabledevicemibParam37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam37."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 37 }
+
+docsiscabledevicemibParam38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam38."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 38 }
+
+docsiscabledevicemibParam39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam39."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 39 }
+
+docsiscabledevicemibParam40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam40."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 40 }
+
+docsiscabledevicemibParam41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam41."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 41 }
+
+docsiscabledevicemibParam42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam42."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 42 }
+
+docsiscabledevicemibParam43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam43."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 43 }
+
+docsiscabledevicemibParam44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for docsiscabledevicemibParam44."
+    ::= { DOCSIS_CABLE_DEVICE_MIB 44 }
+
+END

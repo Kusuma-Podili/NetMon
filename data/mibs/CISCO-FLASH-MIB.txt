@@ -1,0 +1,324 @@
+CISCO-FLASH-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+CISCO_FLASH_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "Cisco Flash Memory Partition and File System MIB"
+    ::= { 1.3.6.1.4.1.9.9.10 }
+
+ciscoflashmibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject1."
+    ::= { CISCO_FLASH_MIB 1 }
+
+ciscoflashmibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject2."
+    ::= { CISCO_FLASH_MIB 2 }
+
+ciscoflashmibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject3."
+    ::= { CISCO_FLASH_MIB 3 }
+
+ciscoflashmibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject4."
+    ::= { CISCO_FLASH_MIB 4 }
+
+ciscoflashmibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject5."
+    ::= { CISCO_FLASH_MIB 5 }
+
+ciscoflashmibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject6."
+    ::= { CISCO_FLASH_MIB 6 }
+
+ciscoflashmibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject7."
+    ::= { CISCO_FLASH_MIB 7 }
+
+ciscoflashmibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject8."
+    ::= { CISCO_FLASH_MIB 8 }
+
+ciscoflashmibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject9."
+    ::= { CISCO_FLASH_MIB 9 }
+
+ciscoflashmibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject10."
+    ::= { CISCO_FLASH_MIB 10 }
+
+ciscoflashmibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject11."
+    ::= { CISCO_FLASH_MIB 11 }
+
+ciscoflashmibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject12."
+    ::= { CISCO_FLASH_MIB 12 }
+
+ciscoflashmibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject13."
+    ::= { CISCO_FLASH_MIB 13 }
+
+ciscoflashmibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject14."
+    ::= { CISCO_FLASH_MIB 14 }
+
+ciscoflashmibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject15."
+    ::= { CISCO_FLASH_MIB 15 }
+
+ciscoflashmibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject16."
+    ::= { CISCO_FLASH_MIB 16 }
+
+ciscoflashmibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject17."
+    ::= { CISCO_FLASH_MIB 17 }
+
+ciscoflashmibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject18."
+    ::= { CISCO_FLASH_MIB 18 }
+
+ciscoflashmibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject19."
+    ::= { CISCO_FLASH_MIB 19 }
+
+ciscoflashmibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject20."
+    ::= { CISCO_FLASH_MIB 20 }
+
+ciscoflashmibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject21."
+    ::= { CISCO_FLASH_MIB 21 }
+
+ciscoflashmibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject22."
+    ::= { CISCO_FLASH_MIB 22 }
+
+ciscoflashmibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject23."
+    ::= { CISCO_FLASH_MIB 23 }
+
+ciscoflashmibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject24."
+    ::= { CISCO_FLASH_MIB 24 }
+
+ciscoflashmibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject25."
+    ::= { CISCO_FLASH_MIB 25 }
+
+ciscoflashmibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject26."
+    ::= { CISCO_FLASH_MIB 26 }
+
+ciscoflashmibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject27."
+    ::= { CISCO_FLASH_MIB 27 }
+
+ciscoflashmibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject28."
+    ::= { CISCO_FLASH_MIB 28 }
+
+ciscoflashmibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject29."
+    ::= { CISCO_FLASH_MIB 29 }
+
+ciscoflashmibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject30."
+    ::= { CISCO_FLASH_MIB 30 }
+
+ciscoflashmibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject31."
+    ::= { CISCO_FLASH_MIB 31 }
+
+ciscoflashmibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject32."
+    ::= { CISCO_FLASH_MIB 32 }
+
+ciscoflashmibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject33."
+    ::= { CISCO_FLASH_MIB 33 }
+
+ciscoflashmibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject34."
+    ::= { CISCO_FLASH_MIB 34 }
+
+ciscoflashmibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject35."
+    ::= { CISCO_FLASH_MIB 35 }
+
+ciscoflashmibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject36."
+    ::= { CISCO_FLASH_MIB 36 }
+
+ciscoflashmibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject37."
+    ::= { CISCO_FLASH_MIB 37 }
+
+ciscoflashmibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject38."
+    ::= { CISCO_FLASH_MIB 38 }
+
+ciscoflashmibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject39."
+    ::= { CISCO_FLASH_MIB 39 }
+
+ciscoflashmibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject40."
+    ::= { CISCO_FLASH_MIB 40 }
+
+ciscoflashmibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject41."
+    ::= { CISCO_FLASH_MIB 41 }
+
+ciscoflashmibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject42."
+    ::= { CISCO_FLASH_MIB 42 }
+
+ciscoflashmibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject43."
+    ::= { CISCO_FLASH_MIB 43 }
+
+ciscoflashmibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoflashmibObject44."
+    ::= { CISCO_FLASH_MIB 44 }
+
+END

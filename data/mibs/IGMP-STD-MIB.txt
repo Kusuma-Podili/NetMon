@@ -1,0 +1,324 @@
+IGMP-STD-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+IGMP_STD_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "RFC 2933 Internet Group Management Protocol MIB"
+    ::= { 1.3.6.1.2.1.85 }
+
+igmpstdmibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject1."
+    ::= { IGMP_STD_MIB 1 }
+
+igmpstdmibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject2."
+    ::= { IGMP_STD_MIB 2 }
+
+igmpstdmibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject3."
+    ::= { IGMP_STD_MIB 3 }
+
+igmpstdmibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject4."
+    ::= { IGMP_STD_MIB 4 }
+
+igmpstdmibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject5."
+    ::= { IGMP_STD_MIB 5 }
+
+igmpstdmibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject6."
+    ::= { IGMP_STD_MIB 6 }
+
+igmpstdmibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject7."
+    ::= { IGMP_STD_MIB 7 }
+
+igmpstdmibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject8."
+    ::= { IGMP_STD_MIB 8 }
+
+igmpstdmibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject9."
+    ::= { IGMP_STD_MIB 9 }
+
+igmpstdmibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject10."
+    ::= { IGMP_STD_MIB 10 }
+
+igmpstdmibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject11."
+    ::= { IGMP_STD_MIB 11 }
+
+igmpstdmibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject12."
+    ::= { IGMP_STD_MIB 12 }
+
+igmpstdmibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject13."
+    ::= { IGMP_STD_MIB 13 }
+
+igmpstdmibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject14."
+    ::= { IGMP_STD_MIB 14 }
+
+igmpstdmibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject15."
+    ::= { IGMP_STD_MIB 15 }
+
+igmpstdmibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject16."
+    ::= { IGMP_STD_MIB 16 }
+
+igmpstdmibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject17."
+    ::= { IGMP_STD_MIB 17 }
+
+igmpstdmibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject18."
+    ::= { IGMP_STD_MIB 18 }
+
+igmpstdmibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject19."
+    ::= { IGMP_STD_MIB 19 }
+
+igmpstdmibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject20."
+    ::= { IGMP_STD_MIB 20 }
+
+igmpstdmibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject21."
+    ::= { IGMP_STD_MIB 21 }
+
+igmpstdmibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject22."
+    ::= { IGMP_STD_MIB 22 }
+
+igmpstdmibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject23."
+    ::= { IGMP_STD_MIB 23 }
+
+igmpstdmibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject24."
+    ::= { IGMP_STD_MIB 24 }
+
+igmpstdmibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject25."
+    ::= { IGMP_STD_MIB 25 }
+
+igmpstdmibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject26."
+    ::= { IGMP_STD_MIB 26 }
+
+igmpstdmibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject27."
+    ::= { IGMP_STD_MIB 27 }
+
+igmpstdmibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject28."
+    ::= { IGMP_STD_MIB 28 }
+
+igmpstdmibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject29."
+    ::= { IGMP_STD_MIB 29 }
+
+igmpstdmibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject30."
+    ::= { IGMP_STD_MIB 30 }
+
+igmpstdmibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject31."
+    ::= { IGMP_STD_MIB 31 }
+
+igmpstdmibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject32."
+    ::= { IGMP_STD_MIB 32 }
+
+igmpstdmibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject33."
+    ::= { IGMP_STD_MIB 33 }
+
+igmpstdmibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject34."
+    ::= { IGMP_STD_MIB 34 }
+
+igmpstdmibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject35."
+    ::= { IGMP_STD_MIB 35 }
+
+igmpstdmibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject36."
+    ::= { IGMP_STD_MIB 36 }
+
+igmpstdmibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject37."
+    ::= { IGMP_STD_MIB 37 }
+
+igmpstdmibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject38."
+    ::= { IGMP_STD_MIB 38 }
+
+igmpstdmibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject39."
+    ::= { IGMP_STD_MIB 39 }
+
+igmpstdmibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject40."
+    ::= { IGMP_STD_MIB 40 }
+
+igmpstdmibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject41."
+    ::= { IGMP_STD_MIB 41 }
+
+igmpstdmibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject42."
+    ::= { IGMP_STD_MIB 42 }
+
+igmpstdmibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject43."
+    ::= { IGMP_STD_MIB 43 }
+
+igmpstdmibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for igmpstdmibObject44."
+    ::= { IGMP_STD_MIB 44 }
+
+END

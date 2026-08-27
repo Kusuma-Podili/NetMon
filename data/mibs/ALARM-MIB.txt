@@ -1,0 +1,324 @@
+ALARM-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+ALARM_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Telecom Standards"
+    DESCRIPTION "RFC 3877 Alarm Management Information Base"
+    ::= { 1.3.6.1.2.1.118 }
+
+alarmmibParam1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam1."
+    ::= { ALARM_MIB 1 }
+
+alarmmibParam2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam2."
+    ::= { ALARM_MIB 2 }
+
+alarmmibParam3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam3."
+    ::= { ALARM_MIB 3 }
+
+alarmmibParam4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam4."
+    ::= { ALARM_MIB 4 }
+
+alarmmibParam5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam5."
+    ::= { ALARM_MIB 5 }
+
+alarmmibParam6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam6."
+    ::= { ALARM_MIB 6 }
+
+alarmmibParam7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam7."
+    ::= { ALARM_MIB 7 }
+
+alarmmibParam8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam8."
+    ::= { ALARM_MIB 8 }
+
+alarmmibParam9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam9."
+    ::= { ALARM_MIB 9 }
+
+alarmmibParam10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam10."
+    ::= { ALARM_MIB 10 }
+
+alarmmibParam11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam11."
+    ::= { ALARM_MIB 11 }
+
+alarmmibParam12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam12."
+    ::= { ALARM_MIB 12 }
+
+alarmmibParam13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam13."
+    ::= { ALARM_MIB 13 }
+
+alarmmibParam14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam14."
+    ::= { ALARM_MIB 14 }
+
+alarmmibParam15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam15."
+    ::= { ALARM_MIB 15 }
+
+alarmmibParam16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam16."
+    ::= { ALARM_MIB 16 }
+
+alarmmibParam17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam17."
+    ::= { ALARM_MIB 17 }
+
+alarmmibParam18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam18."
+    ::= { ALARM_MIB 18 }
+
+alarmmibParam19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam19."
+    ::= { ALARM_MIB 19 }
+
+alarmmibParam20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam20."
+    ::= { ALARM_MIB 20 }
+
+alarmmibParam21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam21."
+    ::= { ALARM_MIB 21 }
+
+alarmmibParam22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam22."
+    ::= { ALARM_MIB 22 }
+
+alarmmibParam23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam23."
+    ::= { ALARM_MIB 23 }
+
+alarmmibParam24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam24."
+    ::= { ALARM_MIB 24 }
+
+alarmmibParam25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam25."
+    ::= { ALARM_MIB 25 }
+
+alarmmibParam26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam26."
+    ::= { ALARM_MIB 26 }
+
+alarmmibParam27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam27."
+    ::= { ALARM_MIB 27 }
+
+alarmmibParam28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam28."
+    ::= { ALARM_MIB 28 }
+
+alarmmibParam29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam29."
+    ::= { ALARM_MIB 29 }
+
+alarmmibParam30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam30."
+    ::= { ALARM_MIB 30 }
+
+alarmmibParam31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam31."
+    ::= { ALARM_MIB 31 }
+
+alarmmibParam32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam32."
+    ::= { ALARM_MIB 32 }
+
+alarmmibParam33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam33."
+    ::= { ALARM_MIB 33 }
+
+alarmmibParam34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam34."
+    ::= { ALARM_MIB 34 }
+
+alarmmibParam35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam35."
+    ::= { ALARM_MIB 35 }
+
+alarmmibParam36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam36."
+    ::= { ALARM_MIB 36 }
+
+alarmmibParam37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam37."
+    ::= { ALARM_MIB 37 }
+
+alarmmibParam38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam38."
+    ::= { ALARM_MIB 38 }
+
+alarmmibParam39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam39."
+    ::= { ALARM_MIB 39 }
+
+alarmmibParam40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam40."
+    ::= { ALARM_MIB 40 }
+
+alarmmibParam41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam41."
+    ::= { ALARM_MIB 41 }
+
+alarmmibParam42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam42."
+    ::= { ALARM_MIB 42 }
+
+alarmmibParam43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam43."
+    ::= { ALARM_MIB 43 }
+
+alarmmibParam44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for alarmmibParam44."
+    ::= { ALARM_MIB 44 }
+
+END

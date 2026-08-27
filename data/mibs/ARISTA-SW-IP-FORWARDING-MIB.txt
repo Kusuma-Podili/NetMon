@@ -1,0 +1,324 @@
+ARISTA-SW-IP-FORWARDING-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+ARISTA_SW_IP_FORWARDING_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "Arista Hardware Forwarding and TCAM Table MIB"
+    ::= { 1.3.6.1.4.1.30065.3.1 }
+
+aristaswipforwardingmibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject1."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 1 }
+
+aristaswipforwardingmibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject2."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 2 }
+
+aristaswipforwardingmibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject3."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 3 }
+
+aristaswipforwardingmibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject4."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 4 }
+
+aristaswipforwardingmibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject5."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 5 }
+
+aristaswipforwardingmibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject6."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 6 }
+
+aristaswipforwardingmibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject7."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 7 }
+
+aristaswipforwardingmibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject8."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 8 }
+
+aristaswipforwardingmibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject9."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 9 }
+
+aristaswipforwardingmibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject10."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 10 }
+
+aristaswipforwardingmibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject11."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 11 }
+
+aristaswipforwardingmibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject12."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 12 }
+
+aristaswipforwardingmibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject13."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 13 }
+
+aristaswipforwardingmibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject14."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 14 }
+
+aristaswipforwardingmibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject15."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 15 }
+
+aristaswipforwardingmibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject16."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 16 }
+
+aristaswipforwardingmibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject17."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 17 }
+
+aristaswipforwardingmibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject18."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 18 }
+
+aristaswipforwardingmibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject19."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 19 }
+
+aristaswipforwardingmibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject20."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 20 }
+
+aristaswipforwardingmibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject21."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 21 }
+
+aristaswipforwardingmibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject22."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 22 }
+
+aristaswipforwardingmibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject23."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 23 }
+
+aristaswipforwardingmibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject24."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 24 }
+
+aristaswipforwardingmibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject25."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 25 }
+
+aristaswipforwardingmibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject26."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 26 }
+
+aristaswipforwardingmibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject27."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 27 }
+
+aristaswipforwardingmibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject28."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 28 }
+
+aristaswipforwardingmibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject29."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 29 }
+
+aristaswipforwardingmibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject30."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 30 }
+
+aristaswipforwardingmibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject31."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 31 }
+
+aristaswipforwardingmibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject32."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 32 }
+
+aristaswipforwardingmibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject33."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 33 }
+
+aristaswipforwardingmibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject34."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 34 }
+
+aristaswipforwardingmibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject35."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 35 }
+
+aristaswipforwardingmibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject36."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 36 }
+
+aristaswipforwardingmibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject37."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 37 }
+
+aristaswipforwardingmibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject38."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 38 }
+
+aristaswipforwardingmibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject39."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 39 }
+
+aristaswipforwardingmibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject40."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 40 }
+
+aristaswipforwardingmibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject41."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 41 }
+
+aristaswipforwardingmibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject42."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 42 }
+
+aristaswipforwardingmibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject43."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 43 }
+
+aristaswipforwardingmibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for aristaswipforwardingmibObject44."
+    ::= { ARISTA_SW_IP_FORWARDING_MIB 44 }
+
+END

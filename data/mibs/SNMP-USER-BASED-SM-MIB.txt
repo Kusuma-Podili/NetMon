@@ -1,0 +1,324 @@
+SNMP-USER-BASED-SM-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+SNMP_USER_BASED_SM_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "RFC 3414 SNMP User-based Security Model (USM) MIB"
+    ::= { 1.3.6.1.6.3.15 }
+
+snmpuserbasedsmmibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject1."
+    ::= { SNMP_USER_BASED_SM_MIB 1 }
+
+snmpuserbasedsmmibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject2."
+    ::= { SNMP_USER_BASED_SM_MIB 2 }
+
+snmpuserbasedsmmibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject3."
+    ::= { SNMP_USER_BASED_SM_MIB 3 }
+
+snmpuserbasedsmmibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject4."
+    ::= { SNMP_USER_BASED_SM_MIB 4 }
+
+snmpuserbasedsmmibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject5."
+    ::= { SNMP_USER_BASED_SM_MIB 5 }
+
+snmpuserbasedsmmibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject6."
+    ::= { SNMP_USER_BASED_SM_MIB 6 }
+
+snmpuserbasedsmmibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject7."
+    ::= { SNMP_USER_BASED_SM_MIB 7 }
+
+snmpuserbasedsmmibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject8."
+    ::= { SNMP_USER_BASED_SM_MIB 8 }
+
+snmpuserbasedsmmibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject9."
+    ::= { SNMP_USER_BASED_SM_MIB 9 }
+
+snmpuserbasedsmmibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject10."
+    ::= { SNMP_USER_BASED_SM_MIB 10 }
+
+snmpuserbasedsmmibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject11."
+    ::= { SNMP_USER_BASED_SM_MIB 11 }
+
+snmpuserbasedsmmibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject12."
+    ::= { SNMP_USER_BASED_SM_MIB 12 }
+
+snmpuserbasedsmmibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject13."
+    ::= { SNMP_USER_BASED_SM_MIB 13 }
+
+snmpuserbasedsmmibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject14."
+    ::= { SNMP_USER_BASED_SM_MIB 14 }
+
+snmpuserbasedsmmibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject15."
+    ::= { SNMP_USER_BASED_SM_MIB 15 }
+
+snmpuserbasedsmmibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject16."
+    ::= { SNMP_USER_BASED_SM_MIB 16 }
+
+snmpuserbasedsmmibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject17."
+    ::= { SNMP_USER_BASED_SM_MIB 17 }
+
+snmpuserbasedsmmibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject18."
+    ::= { SNMP_USER_BASED_SM_MIB 18 }
+
+snmpuserbasedsmmibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject19."
+    ::= { SNMP_USER_BASED_SM_MIB 19 }
+
+snmpuserbasedsmmibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject20."
+    ::= { SNMP_USER_BASED_SM_MIB 20 }
+
+snmpuserbasedsmmibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject21."
+    ::= { SNMP_USER_BASED_SM_MIB 21 }
+
+snmpuserbasedsmmibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject22."
+    ::= { SNMP_USER_BASED_SM_MIB 22 }
+
+snmpuserbasedsmmibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject23."
+    ::= { SNMP_USER_BASED_SM_MIB 23 }
+
+snmpuserbasedsmmibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject24."
+    ::= { SNMP_USER_BASED_SM_MIB 24 }
+
+snmpuserbasedsmmibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject25."
+    ::= { SNMP_USER_BASED_SM_MIB 25 }
+
+snmpuserbasedsmmibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject26."
+    ::= { SNMP_USER_BASED_SM_MIB 26 }
+
+snmpuserbasedsmmibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject27."
+    ::= { SNMP_USER_BASED_SM_MIB 27 }
+
+snmpuserbasedsmmibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject28."
+    ::= { SNMP_USER_BASED_SM_MIB 28 }
+
+snmpuserbasedsmmibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject29."
+    ::= { SNMP_USER_BASED_SM_MIB 29 }
+
+snmpuserbasedsmmibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject30."
+    ::= { SNMP_USER_BASED_SM_MIB 30 }
+
+snmpuserbasedsmmibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject31."
+    ::= { SNMP_USER_BASED_SM_MIB 31 }
+
+snmpuserbasedsmmibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject32."
+    ::= { SNMP_USER_BASED_SM_MIB 32 }
+
+snmpuserbasedsmmibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject33."
+    ::= { SNMP_USER_BASED_SM_MIB 33 }
+
+snmpuserbasedsmmibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject34."
+    ::= { SNMP_USER_BASED_SM_MIB 34 }
+
+snmpuserbasedsmmibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject35."
+    ::= { SNMP_USER_BASED_SM_MIB 35 }
+
+snmpuserbasedsmmibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject36."
+    ::= { SNMP_USER_BASED_SM_MIB 36 }
+
+snmpuserbasedsmmibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject37."
+    ::= { SNMP_USER_BASED_SM_MIB 37 }
+
+snmpuserbasedsmmibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject38."
+    ::= { SNMP_USER_BASED_SM_MIB 38 }
+
+snmpuserbasedsmmibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject39."
+    ::= { SNMP_USER_BASED_SM_MIB 39 }
+
+snmpuserbasedsmmibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject40."
+    ::= { SNMP_USER_BASED_SM_MIB 40 }
+
+snmpuserbasedsmmibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject41."
+    ::= { SNMP_USER_BASED_SM_MIB 41 }
+
+snmpuserbasedsmmibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject42."
+    ::= { SNMP_USER_BASED_SM_MIB 42 }
+
+snmpuserbasedsmmibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject43."
+    ::= { SNMP_USER_BASED_SM_MIB 43 }
+
+snmpuserbasedsmmibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpuserbasedsmmibObject44."
+    ::= { SNMP_USER_BASED_SM_MIB 44 }
+
+END

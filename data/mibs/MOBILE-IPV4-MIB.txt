@@ -1,0 +1,324 @@
+MOBILE-IPV4-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+MOBILE_IPV4_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Telecom Standards"
+    DESCRIPTION "RFC 2006 Mobile IPv4 MIB"
+    ::= { 1.3.6.1.2.1.10.44 }
+
+mobileipv4mibParam1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam1."
+    ::= { MOBILE_IPV4_MIB 1 }
+
+mobileipv4mibParam2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam2."
+    ::= { MOBILE_IPV4_MIB 2 }
+
+mobileipv4mibParam3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam3."
+    ::= { MOBILE_IPV4_MIB 3 }
+
+mobileipv4mibParam4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam4."
+    ::= { MOBILE_IPV4_MIB 4 }
+
+mobileipv4mibParam5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam5."
+    ::= { MOBILE_IPV4_MIB 5 }
+
+mobileipv4mibParam6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam6."
+    ::= { MOBILE_IPV4_MIB 6 }
+
+mobileipv4mibParam7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam7."
+    ::= { MOBILE_IPV4_MIB 7 }
+
+mobileipv4mibParam8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam8."
+    ::= { MOBILE_IPV4_MIB 8 }
+
+mobileipv4mibParam9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam9."
+    ::= { MOBILE_IPV4_MIB 9 }
+
+mobileipv4mibParam10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam10."
+    ::= { MOBILE_IPV4_MIB 10 }
+
+mobileipv4mibParam11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam11."
+    ::= { MOBILE_IPV4_MIB 11 }
+
+mobileipv4mibParam12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam12."
+    ::= { MOBILE_IPV4_MIB 12 }
+
+mobileipv4mibParam13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam13."
+    ::= { MOBILE_IPV4_MIB 13 }
+
+mobileipv4mibParam14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam14."
+    ::= { MOBILE_IPV4_MIB 14 }
+
+mobileipv4mibParam15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam15."
+    ::= { MOBILE_IPV4_MIB 15 }
+
+mobileipv4mibParam16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam16."
+    ::= { MOBILE_IPV4_MIB 16 }
+
+mobileipv4mibParam17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam17."
+    ::= { MOBILE_IPV4_MIB 17 }
+
+mobileipv4mibParam18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam18."
+    ::= { MOBILE_IPV4_MIB 18 }
+
+mobileipv4mibParam19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam19."
+    ::= { MOBILE_IPV4_MIB 19 }
+
+mobileipv4mibParam20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam20."
+    ::= { MOBILE_IPV4_MIB 20 }
+
+mobileipv4mibParam21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam21."
+    ::= { MOBILE_IPV4_MIB 21 }
+
+mobileipv4mibParam22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam22."
+    ::= { MOBILE_IPV4_MIB 22 }
+
+mobileipv4mibParam23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam23."
+    ::= { MOBILE_IPV4_MIB 23 }
+
+mobileipv4mibParam24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam24."
+    ::= { MOBILE_IPV4_MIB 24 }
+
+mobileipv4mibParam25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam25."
+    ::= { MOBILE_IPV4_MIB 25 }
+
+mobileipv4mibParam26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam26."
+    ::= { MOBILE_IPV4_MIB 26 }
+
+mobileipv4mibParam27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam27."
+    ::= { MOBILE_IPV4_MIB 27 }
+
+mobileipv4mibParam28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam28."
+    ::= { MOBILE_IPV4_MIB 28 }
+
+mobileipv4mibParam29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam29."
+    ::= { MOBILE_IPV4_MIB 29 }
+
+mobileipv4mibParam30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam30."
+    ::= { MOBILE_IPV4_MIB 30 }
+
+mobileipv4mibParam31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam31."
+    ::= { MOBILE_IPV4_MIB 31 }
+
+mobileipv4mibParam32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam32."
+    ::= { MOBILE_IPV4_MIB 32 }
+
+mobileipv4mibParam33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam33."
+    ::= { MOBILE_IPV4_MIB 33 }
+
+mobileipv4mibParam34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam34."
+    ::= { MOBILE_IPV4_MIB 34 }
+
+mobileipv4mibParam35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam35."
+    ::= { MOBILE_IPV4_MIB 35 }
+
+mobileipv4mibParam36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam36."
+    ::= { MOBILE_IPV4_MIB 36 }
+
+mobileipv4mibParam37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam37."
+    ::= { MOBILE_IPV4_MIB 37 }
+
+mobileipv4mibParam38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam38."
+    ::= { MOBILE_IPV4_MIB 38 }
+
+mobileipv4mibParam39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam39."
+    ::= { MOBILE_IPV4_MIB 39 }
+
+mobileipv4mibParam40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam40."
+    ::= { MOBILE_IPV4_MIB 40 }
+
+mobileipv4mibParam41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam41."
+    ::= { MOBILE_IPV4_MIB 41 }
+
+mobileipv4mibParam42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam42."
+    ::= { MOBILE_IPV4_MIB 42 }
+
+mobileipv4mibParam43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam43."
+    ::= { MOBILE_IPV4_MIB 43 }
+
+mobileipv4mibParam44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for mobileipv4mibParam44."
+    ::= { MOBILE_IPV4_MIB 44 }
+
+END

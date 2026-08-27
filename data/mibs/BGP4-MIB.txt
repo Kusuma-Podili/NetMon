@@ -1,0 +1,324 @@
+BGP4-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+BGP4_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "RFC 4273 Border Gateway Protocol 4 MIB"
+    ::= { 1.3.6.1.2.1.15 }
+
+bgp4mibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject1."
+    ::= { BGP4_MIB 1 }
+
+bgp4mibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject2."
+    ::= { BGP4_MIB 2 }
+
+bgp4mibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject3."
+    ::= { BGP4_MIB 3 }
+
+bgp4mibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject4."
+    ::= { BGP4_MIB 4 }
+
+bgp4mibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject5."
+    ::= { BGP4_MIB 5 }
+
+bgp4mibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject6."
+    ::= { BGP4_MIB 6 }
+
+bgp4mibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject7."
+    ::= { BGP4_MIB 7 }
+
+bgp4mibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject8."
+    ::= { BGP4_MIB 8 }
+
+bgp4mibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject9."
+    ::= { BGP4_MIB 9 }
+
+bgp4mibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject10."
+    ::= { BGP4_MIB 10 }
+
+bgp4mibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject11."
+    ::= { BGP4_MIB 11 }
+
+bgp4mibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject12."
+    ::= { BGP4_MIB 12 }
+
+bgp4mibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject13."
+    ::= { BGP4_MIB 13 }
+
+bgp4mibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject14."
+    ::= { BGP4_MIB 14 }
+
+bgp4mibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject15."
+    ::= { BGP4_MIB 15 }
+
+bgp4mibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject16."
+    ::= { BGP4_MIB 16 }
+
+bgp4mibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject17."
+    ::= { BGP4_MIB 17 }
+
+bgp4mibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject18."
+    ::= { BGP4_MIB 18 }
+
+bgp4mibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject19."
+    ::= { BGP4_MIB 19 }
+
+bgp4mibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject20."
+    ::= { BGP4_MIB 20 }
+
+bgp4mibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject21."
+    ::= { BGP4_MIB 21 }
+
+bgp4mibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject22."
+    ::= { BGP4_MIB 22 }
+
+bgp4mibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject23."
+    ::= { BGP4_MIB 23 }
+
+bgp4mibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject24."
+    ::= { BGP4_MIB 24 }
+
+bgp4mibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject25."
+    ::= { BGP4_MIB 25 }
+
+bgp4mibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject26."
+    ::= { BGP4_MIB 26 }
+
+bgp4mibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject27."
+    ::= { BGP4_MIB 27 }
+
+bgp4mibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject28."
+    ::= { BGP4_MIB 28 }
+
+bgp4mibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject29."
+    ::= { BGP4_MIB 29 }
+
+bgp4mibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject30."
+    ::= { BGP4_MIB 30 }
+
+bgp4mibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject31."
+    ::= { BGP4_MIB 31 }
+
+bgp4mibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject32."
+    ::= { BGP4_MIB 32 }
+
+bgp4mibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject33."
+    ::= { BGP4_MIB 33 }
+
+bgp4mibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject34."
+    ::= { BGP4_MIB 34 }
+
+bgp4mibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject35."
+    ::= { BGP4_MIB 35 }
+
+bgp4mibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject36."
+    ::= { BGP4_MIB 36 }
+
+bgp4mibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject37."
+    ::= { BGP4_MIB 37 }
+
+bgp4mibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject38."
+    ::= { BGP4_MIB 38 }
+
+bgp4mibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject39."
+    ::= { BGP4_MIB 39 }
+
+bgp4mibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject40."
+    ::= { BGP4_MIB 40 }
+
+bgp4mibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject41."
+    ::= { BGP4_MIB 41 }
+
+bgp4mibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject42."
+    ::= { BGP4_MIB 42 }
+
+bgp4mibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject43."
+    ::= { BGP4_MIB 43 }
+
+bgp4mibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for bgp4mibObject44."
+    ::= { BGP4_MIB 44 }
+
+END

@@ -1,0 +1,324 @@
+PALOALTO-PAN-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+PALOALTO_PAN_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "Palo Alto PAN-OS Hardware and Security Zone MIB"
+    ::= { 1.3.6.1.4.1.25461.1.1 }
+
+paloaltopanmibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject1."
+    ::= { PALOALTO_PAN_MIB 1 }
+
+paloaltopanmibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject2."
+    ::= { PALOALTO_PAN_MIB 2 }
+
+paloaltopanmibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject3."
+    ::= { PALOALTO_PAN_MIB 3 }
+
+paloaltopanmibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject4."
+    ::= { PALOALTO_PAN_MIB 4 }
+
+paloaltopanmibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject5."
+    ::= { PALOALTO_PAN_MIB 5 }
+
+paloaltopanmibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject6."
+    ::= { PALOALTO_PAN_MIB 6 }
+
+paloaltopanmibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject7."
+    ::= { PALOALTO_PAN_MIB 7 }
+
+paloaltopanmibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject8."
+    ::= { PALOALTO_PAN_MIB 8 }
+
+paloaltopanmibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject9."
+    ::= { PALOALTO_PAN_MIB 9 }
+
+paloaltopanmibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject10."
+    ::= { PALOALTO_PAN_MIB 10 }
+
+paloaltopanmibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject11."
+    ::= { PALOALTO_PAN_MIB 11 }
+
+paloaltopanmibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject12."
+    ::= { PALOALTO_PAN_MIB 12 }
+
+paloaltopanmibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject13."
+    ::= { PALOALTO_PAN_MIB 13 }
+
+paloaltopanmibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject14."
+    ::= { PALOALTO_PAN_MIB 14 }
+
+paloaltopanmibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject15."
+    ::= { PALOALTO_PAN_MIB 15 }
+
+paloaltopanmibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject16."
+    ::= { PALOALTO_PAN_MIB 16 }
+
+paloaltopanmibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject17."
+    ::= { PALOALTO_PAN_MIB 17 }
+
+paloaltopanmibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject18."
+    ::= { PALOALTO_PAN_MIB 18 }
+
+paloaltopanmibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject19."
+    ::= { PALOALTO_PAN_MIB 19 }
+
+paloaltopanmibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject20."
+    ::= { PALOALTO_PAN_MIB 20 }
+
+paloaltopanmibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject21."
+    ::= { PALOALTO_PAN_MIB 21 }
+
+paloaltopanmibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject22."
+    ::= { PALOALTO_PAN_MIB 22 }
+
+paloaltopanmibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject23."
+    ::= { PALOALTO_PAN_MIB 23 }
+
+paloaltopanmibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject24."
+    ::= { PALOALTO_PAN_MIB 24 }
+
+paloaltopanmibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject25."
+    ::= { PALOALTO_PAN_MIB 25 }
+
+paloaltopanmibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject26."
+    ::= { PALOALTO_PAN_MIB 26 }
+
+paloaltopanmibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject27."
+    ::= { PALOALTO_PAN_MIB 27 }
+
+paloaltopanmibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject28."
+    ::= { PALOALTO_PAN_MIB 28 }
+
+paloaltopanmibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject29."
+    ::= { PALOALTO_PAN_MIB 29 }
+
+paloaltopanmibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject30."
+    ::= { PALOALTO_PAN_MIB 30 }
+
+paloaltopanmibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject31."
+    ::= { PALOALTO_PAN_MIB 31 }
+
+paloaltopanmibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject32."
+    ::= { PALOALTO_PAN_MIB 32 }
+
+paloaltopanmibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject33."
+    ::= { PALOALTO_PAN_MIB 33 }
+
+paloaltopanmibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject34."
+    ::= { PALOALTO_PAN_MIB 34 }
+
+paloaltopanmibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject35."
+    ::= { PALOALTO_PAN_MIB 35 }
+
+paloaltopanmibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject36."
+    ::= { PALOALTO_PAN_MIB 36 }
+
+paloaltopanmibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject37."
+    ::= { PALOALTO_PAN_MIB 37 }
+
+paloaltopanmibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject38."
+    ::= { PALOALTO_PAN_MIB 38 }
+
+paloaltopanmibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject39."
+    ::= { PALOALTO_PAN_MIB 39 }
+
+paloaltopanmibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject40."
+    ::= { PALOALTO_PAN_MIB 40 }
+
+paloaltopanmibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject41."
+    ::= { PALOALTO_PAN_MIB 41 }
+
+paloaltopanmibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject42."
+    ::= { PALOALTO_PAN_MIB 42 }
+
+paloaltopanmibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject43."
+    ::= { PALOALTO_PAN_MIB 43 }
+
+paloaltopanmibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for paloaltopanmibObject44."
+    ::= { PALOALTO_PAN_MIB 44 }
+
+END

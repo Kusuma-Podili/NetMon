@@ -1,0 +1,324 @@
+JUNIPER-ALARM-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+JUNIPER_ALARM_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "Juniper Craft Interface Chassis Alarm MIB"
+    ::= { 1.3.6.1.4.1.2636.3.4 }
+
+juniperalarmmibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject1."
+    ::= { JUNIPER_ALARM_MIB 1 }
+
+juniperalarmmibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject2."
+    ::= { JUNIPER_ALARM_MIB 2 }
+
+juniperalarmmibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject3."
+    ::= { JUNIPER_ALARM_MIB 3 }
+
+juniperalarmmibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject4."
+    ::= { JUNIPER_ALARM_MIB 4 }
+
+juniperalarmmibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject5."
+    ::= { JUNIPER_ALARM_MIB 5 }
+
+juniperalarmmibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject6."
+    ::= { JUNIPER_ALARM_MIB 6 }
+
+juniperalarmmibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject7."
+    ::= { JUNIPER_ALARM_MIB 7 }
+
+juniperalarmmibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject8."
+    ::= { JUNIPER_ALARM_MIB 8 }
+
+juniperalarmmibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject9."
+    ::= { JUNIPER_ALARM_MIB 9 }
+
+juniperalarmmibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject10."
+    ::= { JUNIPER_ALARM_MIB 10 }
+
+juniperalarmmibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject11."
+    ::= { JUNIPER_ALARM_MIB 11 }
+
+juniperalarmmibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject12."
+    ::= { JUNIPER_ALARM_MIB 12 }
+
+juniperalarmmibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject13."
+    ::= { JUNIPER_ALARM_MIB 13 }
+
+juniperalarmmibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject14."
+    ::= { JUNIPER_ALARM_MIB 14 }
+
+juniperalarmmibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject15."
+    ::= { JUNIPER_ALARM_MIB 15 }
+
+juniperalarmmibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject16."
+    ::= { JUNIPER_ALARM_MIB 16 }
+
+juniperalarmmibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject17."
+    ::= { JUNIPER_ALARM_MIB 17 }
+
+juniperalarmmibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject18."
+    ::= { JUNIPER_ALARM_MIB 18 }
+
+juniperalarmmibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject19."
+    ::= { JUNIPER_ALARM_MIB 19 }
+
+juniperalarmmibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject20."
+    ::= { JUNIPER_ALARM_MIB 20 }
+
+juniperalarmmibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject21."
+    ::= { JUNIPER_ALARM_MIB 21 }
+
+juniperalarmmibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject22."
+    ::= { JUNIPER_ALARM_MIB 22 }
+
+juniperalarmmibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject23."
+    ::= { JUNIPER_ALARM_MIB 23 }
+
+juniperalarmmibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject24."
+    ::= { JUNIPER_ALARM_MIB 24 }
+
+juniperalarmmibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject25."
+    ::= { JUNIPER_ALARM_MIB 25 }
+
+juniperalarmmibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject26."
+    ::= { JUNIPER_ALARM_MIB 26 }
+
+juniperalarmmibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject27."
+    ::= { JUNIPER_ALARM_MIB 27 }
+
+juniperalarmmibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject28."
+    ::= { JUNIPER_ALARM_MIB 28 }
+
+juniperalarmmibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject29."
+    ::= { JUNIPER_ALARM_MIB 29 }
+
+juniperalarmmibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject30."
+    ::= { JUNIPER_ALARM_MIB 30 }
+
+juniperalarmmibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject31."
+    ::= { JUNIPER_ALARM_MIB 31 }
+
+juniperalarmmibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject32."
+    ::= { JUNIPER_ALARM_MIB 32 }
+
+juniperalarmmibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject33."
+    ::= { JUNIPER_ALARM_MIB 33 }
+
+juniperalarmmibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject34."
+    ::= { JUNIPER_ALARM_MIB 34 }
+
+juniperalarmmibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject35."
+    ::= { JUNIPER_ALARM_MIB 35 }
+
+juniperalarmmibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject36."
+    ::= { JUNIPER_ALARM_MIB 36 }
+
+juniperalarmmibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject37."
+    ::= { JUNIPER_ALARM_MIB 37 }
+
+juniperalarmmibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject38."
+    ::= { JUNIPER_ALARM_MIB 38 }
+
+juniperalarmmibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject39."
+    ::= { JUNIPER_ALARM_MIB 39 }
+
+juniperalarmmibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject40."
+    ::= { JUNIPER_ALARM_MIB 40 }
+
+juniperalarmmibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject41."
+    ::= { JUNIPER_ALARM_MIB 41 }
+
+juniperalarmmibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject42."
+    ::= { JUNIPER_ALARM_MIB 42 }
+
+juniperalarmmibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject43."
+    ::= { JUNIPER_ALARM_MIB 43 }
+
+juniperalarmmibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperalarmmibObject44."
+    ::= { JUNIPER_ALARM_MIB 44 }
+
+END

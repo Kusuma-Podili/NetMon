@@ -1,0 +1,324 @@
+DISMAN-PING-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+DISMAN_PING_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "RFC 4560 Distributed Management Ping MIB"
+    ::= { 1.3.6.1.2.1.80 }
+
+dismanpingmibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject1."
+    ::= { DISMAN_PING_MIB 1 }
+
+dismanpingmibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject2."
+    ::= { DISMAN_PING_MIB 2 }
+
+dismanpingmibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject3."
+    ::= { DISMAN_PING_MIB 3 }
+
+dismanpingmibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject4."
+    ::= { DISMAN_PING_MIB 4 }
+
+dismanpingmibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject5."
+    ::= { DISMAN_PING_MIB 5 }
+
+dismanpingmibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject6."
+    ::= { DISMAN_PING_MIB 6 }
+
+dismanpingmibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject7."
+    ::= { DISMAN_PING_MIB 7 }
+
+dismanpingmibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject8."
+    ::= { DISMAN_PING_MIB 8 }
+
+dismanpingmibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject9."
+    ::= { DISMAN_PING_MIB 9 }
+
+dismanpingmibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject10."
+    ::= { DISMAN_PING_MIB 10 }
+
+dismanpingmibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject11."
+    ::= { DISMAN_PING_MIB 11 }
+
+dismanpingmibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject12."
+    ::= { DISMAN_PING_MIB 12 }
+
+dismanpingmibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject13."
+    ::= { DISMAN_PING_MIB 13 }
+
+dismanpingmibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject14."
+    ::= { DISMAN_PING_MIB 14 }
+
+dismanpingmibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject15."
+    ::= { DISMAN_PING_MIB 15 }
+
+dismanpingmibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject16."
+    ::= { DISMAN_PING_MIB 16 }
+
+dismanpingmibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject17."
+    ::= { DISMAN_PING_MIB 17 }
+
+dismanpingmibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject18."
+    ::= { DISMAN_PING_MIB 18 }
+
+dismanpingmibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject19."
+    ::= { DISMAN_PING_MIB 19 }
+
+dismanpingmibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject20."
+    ::= { DISMAN_PING_MIB 20 }
+
+dismanpingmibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject21."
+    ::= { DISMAN_PING_MIB 21 }
+
+dismanpingmibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject22."
+    ::= { DISMAN_PING_MIB 22 }
+
+dismanpingmibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject23."
+    ::= { DISMAN_PING_MIB 23 }
+
+dismanpingmibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject24."
+    ::= { DISMAN_PING_MIB 24 }
+
+dismanpingmibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject25."
+    ::= { DISMAN_PING_MIB 25 }
+
+dismanpingmibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject26."
+    ::= { DISMAN_PING_MIB 26 }
+
+dismanpingmibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject27."
+    ::= { DISMAN_PING_MIB 27 }
+
+dismanpingmibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject28."
+    ::= { DISMAN_PING_MIB 28 }
+
+dismanpingmibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject29."
+    ::= { DISMAN_PING_MIB 29 }
+
+dismanpingmibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject30."
+    ::= { DISMAN_PING_MIB 30 }
+
+dismanpingmibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject31."
+    ::= { DISMAN_PING_MIB 31 }
+
+dismanpingmibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject32."
+    ::= { DISMAN_PING_MIB 32 }
+
+dismanpingmibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject33."
+    ::= { DISMAN_PING_MIB 33 }
+
+dismanpingmibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject34."
+    ::= { DISMAN_PING_MIB 34 }
+
+dismanpingmibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject35."
+    ::= { DISMAN_PING_MIB 35 }
+
+dismanpingmibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject36."
+    ::= { DISMAN_PING_MIB 36 }
+
+dismanpingmibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject37."
+    ::= { DISMAN_PING_MIB 37 }
+
+dismanpingmibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject38."
+    ::= { DISMAN_PING_MIB 38 }
+
+dismanpingmibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject39."
+    ::= { DISMAN_PING_MIB 39 }
+
+dismanpingmibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject40."
+    ::= { DISMAN_PING_MIB 40 }
+
+dismanpingmibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject41."
+    ::= { DISMAN_PING_MIB 41 }
+
+dismanpingmibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject42."
+    ::= { DISMAN_PING_MIB 42 }
+
+dismanpingmibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject43."
+    ::= { DISMAN_PING_MIB 43 }
+
+dismanpingmibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanpingmibObject44."
+    ::= { DISMAN_PING_MIB 44 }
+
+END

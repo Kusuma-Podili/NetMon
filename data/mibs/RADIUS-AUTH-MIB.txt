@@ -1,0 +1,324 @@
+RADIUS-AUTH-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+RADIUS_AUTH_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "RFC 4668 RADIUS Authentication Client MIB"
+    ::= { 1.3.6.1.2.1.67.1 }
+
+radiusauthmibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject1."
+    ::= { RADIUS_AUTH_MIB 1 }
+
+radiusauthmibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject2."
+    ::= { RADIUS_AUTH_MIB 2 }
+
+radiusauthmibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject3."
+    ::= { RADIUS_AUTH_MIB 3 }
+
+radiusauthmibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject4."
+    ::= { RADIUS_AUTH_MIB 4 }
+
+radiusauthmibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject5."
+    ::= { RADIUS_AUTH_MIB 5 }
+
+radiusauthmibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject6."
+    ::= { RADIUS_AUTH_MIB 6 }
+
+radiusauthmibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject7."
+    ::= { RADIUS_AUTH_MIB 7 }
+
+radiusauthmibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject8."
+    ::= { RADIUS_AUTH_MIB 8 }
+
+radiusauthmibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject9."
+    ::= { RADIUS_AUTH_MIB 9 }
+
+radiusauthmibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject10."
+    ::= { RADIUS_AUTH_MIB 10 }
+
+radiusauthmibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject11."
+    ::= { RADIUS_AUTH_MIB 11 }
+
+radiusauthmibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject12."
+    ::= { RADIUS_AUTH_MIB 12 }
+
+radiusauthmibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject13."
+    ::= { RADIUS_AUTH_MIB 13 }
+
+radiusauthmibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject14."
+    ::= { RADIUS_AUTH_MIB 14 }
+
+radiusauthmibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject15."
+    ::= { RADIUS_AUTH_MIB 15 }
+
+radiusauthmibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject16."
+    ::= { RADIUS_AUTH_MIB 16 }
+
+radiusauthmibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject17."
+    ::= { RADIUS_AUTH_MIB 17 }
+
+radiusauthmibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject18."
+    ::= { RADIUS_AUTH_MIB 18 }
+
+radiusauthmibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject19."
+    ::= { RADIUS_AUTH_MIB 19 }
+
+radiusauthmibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject20."
+    ::= { RADIUS_AUTH_MIB 20 }
+
+radiusauthmibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject21."
+    ::= { RADIUS_AUTH_MIB 21 }
+
+radiusauthmibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject22."
+    ::= { RADIUS_AUTH_MIB 22 }
+
+radiusauthmibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject23."
+    ::= { RADIUS_AUTH_MIB 23 }
+
+radiusauthmibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject24."
+    ::= { RADIUS_AUTH_MIB 24 }
+
+radiusauthmibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject25."
+    ::= { RADIUS_AUTH_MIB 25 }
+
+radiusauthmibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject26."
+    ::= { RADIUS_AUTH_MIB 26 }
+
+radiusauthmibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject27."
+    ::= { RADIUS_AUTH_MIB 27 }
+
+radiusauthmibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject28."
+    ::= { RADIUS_AUTH_MIB 28 }
+
+radiusauthmibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject29."
+    ::= { RADIUS_AUTH_MIB 29 }
+
+radiusauthmibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject30."
+    ::= { RADIUS_AUTH_MIB 30 }
+
+radiusauthmibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject31."
+    ::= { RADIUS_AUTH_MIB 31 }
+
+radiusauthmibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject32."
+    ::= { RADIUS_AUTH_MIB 32 }
+
+radiusauthmibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject33."
+    ::= { RADIUS_AUTH_MIB 33 }
+
+radiusauthmibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject34."
+    ::= { RADIUS_AUTH_MIB 34 }
+
+radiusauthmibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject35."
+    ::= { RADIUS_AUTH_MIB 35 }
+
+radiusauthmibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject36."
+    ::= { RADIUS_AUTH_MIB 36 }
+
+radiusauthmibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject37."
+    ::= { RADIUS_AUTH_MIB 37 }
+
+radiusauthmibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject38."
+    ::= { RADIUS_AUTH_MIB 38 }
+
+radiusauthmibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject39."
+    ::= { RADIUS_AUTH_MIB 39 }
+
+radiusauthmibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject40."
+    ::= { RADIUS_AUTH_MIB 40 }
+
+radiusauthmibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject41."
+    ::= { RADIUS_AUTH_MIB 41 }
+
+radiusauthmibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject42."
+    ::= { RADIUS_AUTH_MIB 42 }
+
+radiusauthmibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject43."
+    ::= { RADIUS_AUTH_MIB 43 }
+
+radiusauthmibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for radiusauthmibObject44."
+    ::= { RADIUS_AUTH_MIB 44 }
+
+END

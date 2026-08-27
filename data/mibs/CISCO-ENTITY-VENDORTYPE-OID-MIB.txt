@@ -1,0 +1,324 @@
+CISCO-ENTITY-VENDORTYPE-OID-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+CISCO_ENTITY_VENDORTYPE_OID_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "Cisco Hardware Chassis and Transceiver OID Catalog"
+    ::= { 1.3.6.1.4.1.9.12.1 }
+
+ciscoentityvendortypeoidmibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject1."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 1 }
+
+ciscoentityvendortypeoidmibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject2."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 2 }
+
+ciscoentityvendortypeoidmibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject3."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 3 }
+
+ciscoentityvendortypeoidmibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject4."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 4 }
+
+ciscoentityvendortypeoidmibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject5."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 5 }
+
+ciscoentityvendortypeoidmibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject6."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 6 }
+
+ciscoentityvendortypeoidmibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject7."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 7 }
+
+ciscoentityvendortypeoidmibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject8."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 8 }
+
+ciscoentityvendortypeoidmibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject9."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 9 }
+
+ciscoentityvendortypeoidmibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject10."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 10 }
+
+ciscoentityvendortypeoidmibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject11."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 11 }
+
+ciscoentityvendortypeoidmibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject12."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 12 }
+
+ciscoentityvendortypeoidmibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject13."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 13 }
+
+ciscoentityvendortypeoidmibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject14."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 14 }
+
+ciscoentityvendortypeoidmibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject15."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 15 }
+
+ciscoentityvendortypeoidmibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject16."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 16 }
+
+ciscoentityvendortypeoidmibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject17."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 17 }
+
+ciscoentityvendortypeoidmibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject18."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 18 }
+
+ciscoentityvendortypeoidmibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject19."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 19 }
+
+ciscoentityvendortypeoidmibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject20."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 20 }
+
+ciscoentityvendortypeoidmibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject21."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 21 }
+
+ciscoentityvendortypeoidmibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject22."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 22 }
+
+ciscoentityvendortypeoidmibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject23."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 23 }
+
+ciscoentityvendortypeoidmibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject24."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 24 }
+
+ciscoentityvendortypeoidmibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject25."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 25 }
+
+ciscoentityvendortypeoidmibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject26."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 26 }
+
+ciscoentityvendortypeoidmibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject27."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 27 }
+
+ciscoentityvendortypeoidmibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject28."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 28 }
+
+ciscoentityvendortypeoidmibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject29."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 29 }
+
+ciscoentityvendortypeoidmibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject30."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 30 }
+
+ciscoentityvendortypeoidmibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject31."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 31 }
+
+ciscoentityvendortypeoidmibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject32."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 32 }
+
+ciscoentityvendortypeoidmibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject33."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 33 }
+
+ciscoentityvendortypeoidmibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject34."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 34 }
+
+ciscoentityvendortypeoidmibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject35."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 35 }
+
+ciscoentityvendortypeoidmibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject36."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 36 }
+
+ciscoentityvendortypeoidmibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject37."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 37 }
+
+ciscoentityvendortypeoidmibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject38."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 38 }
+
+ciscoentityvendortypeoidmibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject39."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 39 }
+
+ciscoentityvendortypeoidmibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject40."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 40 }
+
+ciscoentityvendortypeoidmibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject41."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 41 }
+
+ciscoentityvendortypeoidmibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject42."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 42 }
+
+ciscoentityvendortypeoidmibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject43."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 43 }
+
+ciscoentityvendortypeoidmibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscoentityvendortypeoidmibObject44."
+    ::= { CISCO_ENTITY_VENDORTYPE_OID_MIB 44 }
+
+END

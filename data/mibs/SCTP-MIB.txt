@@ -1,0 +1,324 @@
+SCTP-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+SCTP_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Telecom Standards"
+    DESCRIPTION "RFC 3873 Stream Control Transmission Protocol MIB"
+    ::= { 1.3.6.1.2.1.104 }
+
+sctpmibParam1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam1."
+    ::= { SCTP_MIB 1 }
+
+sctpmibParam2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam2."
+    ::= { SCTP_MIB 2 }
+
+sctpmibParam3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam3."
+    ::= { SCTP_MIB 3 }
+
+sctpmibParam4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam4."
+    ::= { SCTP_MIB 4 }
+
+sctpmibParam5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam5."
+    ::= { SCTP_MIB 5 }
+
+sctpmibParam6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam6."
+    ::= { SCTP_MIB 6 }
+
+sctpmibParam7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam7."
+    ::= { SCTP_MIB 7 }
+
+sctpmibParam8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam8."
+    ::= { SCTP_MIB 8 }
+
+sctpmibParam9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam9."
+    ::= { SCTP_MIB 9 }
+
+sctpmibParam10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam10."
+    ::= { SCTP_MIB 10 }
+
+sctpmibParam11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam11."
+    ::= { SCTP_MIB 11 }
+
+sctpmibParam12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam12."
+    ::= { SCTP_MIB 12 }
+
+sctpmibParam13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam13."
+    ::= { SCTP_MIB 13 }
+
+sctpmibParam14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam14."
+    ::= { SCTP_MIB 14 }
+
+sctpmibParam15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam15."
+    ::= { SCTP_MIB 15 }
+
+sctpmibParam16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam16."
+    ::= { SCTP_MIB 16 }
+
+sctpmibParam17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam17."
+    ::= { SCTP_MIB 17 }
+
+sctpmibParam18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam18."
+    ::= { SCTP_MIB 18 }
+
+sctpmibParam19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam19."
+    ::= { SCTP_MIB 19 }
+
+sctpmibParam20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam20."
+    ::= { SCTP_MIB 20 }
+
+sctpmibParam21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam21."
+    ::= { SCTP_MIB 21 }
+
+sctpmibParam22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam22."
+    ::= { SCTP_MIB 22 }
+
+sctpmibParam23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam23."
+    ::= { SCTP_MIB 23 }
+
+sctpmibParam24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam24."
+    ::= { SCTP_MIB 24 }
+
+sctpmibParam25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam25."
+    ::= { SCTP_MIB 25 }
+
+sctpmibParam26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam26."
+    ::= { SCTP_MIB 26 }
+
+sctpmibParam27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam27."
+    ::= { SCTP_MIB 27 }
+
+sctpmibParam28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam28."
+    ::= { SCTP_MIB 28 }
+
+sctpmibParam29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam29."
+    ::= { SCTP_MIB 29 }
+
+sctpmibParam30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam30."
+    ::= { SCTP_MIB 30 }
+
+sctpmibParam31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam31."
+    ::= { SCTP_MIB 31 }
+
+sctpmibParam32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam32."
+    ::= { SCTP_MIB 32 }
+
+sctpmibParam33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam33."
+    ::= { SCTP_MIB 33 }
+
+sctpmibParam34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam34."
+    ::= { SCTP_MIB 34 }
+
+sctpmibParam35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam35."
+    ::= { SCTP_MIB 35 }
+
+sctpmibParam36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam36."
+    ::= { SCTP_MIB 36 }
+
+sctpmibParam37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam37."
+    ::= { SCTP_MIB 37 }
+
+sctpmibParam38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam38."
+    ::= { SCTP_MIB 38 }
+
+sctpmibParam39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam39."
+    ::= { SCTP_MIB 39 }
+
+sctpmibParam40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam40."
+    ::= { SCTP_MIB 40 }
+
+sctpmibParam41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam41."
+    ::= { SCTP_MIB 41 }
+
+sctpmibParam42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam42."
+    ::= { SCTP_MIB 42 }
+
+sctpmibParam43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam43."
+    ::= { SCTP_MIB 43 }
+
+sctpmibParam44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for sctpmibParam44."
+    ::= { SCTP_MIB 44 }
+
+END

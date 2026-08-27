@@ -1,0 +1,324 @@
+HC-RMON-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+HC_RMON_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Telecom Standards"
+    DESCRIPTION "RFC 3273 High Capacity Remote Network Monitoring MIB"
+    ::= { 1.3.6.1.2.1.16.20 }
+
+hcrmonmibParam1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam1."
+    ::= { HC_RMON_MIB 1 }
+
+hcrmonmibParam2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam2."
+    ::= { HC_RMON_MIB 2 }
+
+hcrmonmibParam3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam3."
+    ::= { HC_RMON_MIB 3 }
+
+hcrmonmibParam4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam4."
+    ::= { HC_RMON_MIB 4 }
+
+hcrmonmibParam5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam5."
+    ::= { HC_RMON_MIB 5 }
+
+hcrmonmibParam6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam6."
+    ::= { HC_RMON_MIB 6 }
+
+hcrmonmibParam7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam7."
+    ::= { HC_RMON_MIB 7 }
+
+hcrmonmibParam8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam8."
+    ::= { HC_RMON_MIB 8 }
+
+hcrmonmibParam9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam9."
+    ::= { HC_RMON_MIB 9 }
+
+hcrmonmibParam10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam10."
+    ::= { HC_RMON_MIB 10 }
+
+hcrmonmibParam11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam11."
+    ::= { HC_RMON_MIB 11 }
+
+hcrmonmibParam12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam12."
+    ::= { HC_RMON_MIB 12 }
+
+hcrmonmibParam13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam13."
+    ::= { HC_RMON_MIB 13 }
+
+hcrmonmibParam14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam14."
+    ::= { HC_RMON_MIB 14 }
+
+hcrmonmibParam15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam15."
+    ::= { HC_RMON_MIB 15 }
+
+hcrmonmibParam16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam16."
+    ::= { HC_RMON_MIB 16 }
+
+hcrmonmibParam17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam17."
+    ::= { HC_RMON_MIB 17 }
+
+hcrmonmibParam18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam18."
+    ::= { HC_RMON_MIB 18 }
+
+hcrmonmibParam19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam19."
+    ::= { HC_RMON_MIB 19 }
+
+hcrmonmibParam20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam20."
+    ::= { HC_RMON_MIB 20 }
+
+hcrmonmibParam21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam21."
+    ::= { HC_RMON_MIB 21 }
+
+hcrmonmibParam22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam22."
+    ::= { HC_RMON_MIB 22 }
+
+hcrmonmibParam23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam23."
+    ::= { HC_RMON_MIB 23 }
+
+hcrmonmibParam24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam24."
+    ::= { HC_RMON_MIB 24 }
+
+hcrmonmibParam25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam25."
+    ::= { HC_RMON_MIB 25 }
+
+hcrmonmibParam26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam26."
+    ::= { HC_RMON_MIB 26 }
+
+hcrmonmibParam27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam27."
+    ::= { HC_RMON_MIB 27 }
+
+hcrmonmibParam28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam28."
+    ::= { HC_RMON_MIB 28 }
+
+hcrmonmibParam29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam29."
+    ::= { HC_RMON_MIB 29 }
+
+hcrmonmibParam30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam30."
+    ::= { HC_RMON_MIB 30 }
+
+hcrmonmibParam31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam31."
+    ::= { HC_RMON_MIB 31 }
+
+hcrmonmibParam32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam32."
+    ::= { HC_RMON_MIB 32 }
+
+hcrmonmibParam33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam33."
+    ::= { HC_RMON_MIB 33 }
+
+hcrmonmibParam34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam34."
+    ::= { HC_RMON_MIB 34 }
+
+hcrmonmibParam35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam35."
+    ::= { HC_RMON_MIB 35 }
+
+hcrmonmibParam36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam36."
+    ::= { HC_RMON_MIB 36 }
+
+hcrmonmibParam37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam37."
+    ::= { HC_RMON_MIB 37 }
+
+hcrmonmibParam38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam38."
+    ::= { HC_RMON_MIB 38 }
+
+hcrmonmibParam39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam39."
+    ::= { HC_RMON_MIB 39 }
+
+hcrmonmibParam40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam40."
+    ::= { HC_RMON_MIB 40 }
+
+hcrmonmibParam41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam41."
+    ::= { HC_RMON_MIB 41 }
+
+hcrmonmibParam42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam42."
+    ::= { HC_RMON_MIB 42 }
+
+hcrmonmibParam43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam43."
+    ::= { HC_RMON_MIB 43 }
+
+hcrmonmibParam44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for hcrmonmibParam44."
+    ::= { HC_RMON_MIB 44 }
+
+END

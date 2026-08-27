@@ -1,0 +1,324 @@
+INET-ADDRESS-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+INET_ADDRESS_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Telecom Standards"
+    DESCRIPTION "RFC 4001 Textual Conventions for Internet Addresses"
+    ::= { 1.3.6.1.2.1.76 }
+
+inetaddressmibParam1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam1."
+    ::= { INET_ADDRESS_MIB 1 }
+
+inetaddressmibParam2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam2."
+    ::= { INET_ADDRESS_MIB 2 }
+
+inetaddressmibParam3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam3."
+    ::= { INET_ADDRESS_MIB 3 }
+
+inetaddressmibParam4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam4."
+    ::= { INET_ADDRESS_MIB 4 }
+
+inetaddressmibParam5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam5."
+    ::= { INET_ADDRESS_MIB 5 }
+
+inetaddressmibParam6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam6."
+    ::= { INET_ADDRESS_MIB 6 }
+
+inetaddressmibParam7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam7."
+    ::= { INET_ADDRESS_MIB 7 }
+
+inetaddressmibParam8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam8."
+    ::= { INET_ADDRESS_MIB 8 }
+
+inetaddressmibParam9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam9."
+    ::= { INET_ADDRESS_MIB 9 }
+
+inetaddressmibParam10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam10."
+    ::= { INET_ADDRESS_MIB 10 }
+
+inetaddressmibParam11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam11."
+    ::= { INET_ADDRESS_MIB 11 }
+
+inetaddressmibParam12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam12."
+    ::= { INET_ADDRESS_MIB 12 }
+
+inetaddressmibParam13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam13."
+    ::= { INET_ADDRESS_MIB 13 }
+
+inetaddressmibParam14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam14."
+    ::= { INET_ADDRESS_MIB 14 }
+
+inetaddressmibParam15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam15."
+    ::= { INET_ADDRESS_MIB 15 }
+
+inetaddressmibParam16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam16."
+    ::= { INET_ADDRESS_MIB 16 }
+
+inetaddressmibParam17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam17."
+    ::= { INET_ADDRESS_MIB 17 }
+
+inetaddressmibParam18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam18."
+    ::= { INET_ADDRESS_MIB 18 }
+
+inetaddressmibParam19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam19."
+    ::= { INET_ADDRESS_MIB 19 }
+
+inetaddressmibParam20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam20."
+    ::= { INET_ADDRESS_MIB 20 }
+
+inetaddressmibParam21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam21."
+    ::= { INET_ADDRESS_MIB 21 }
+
+inetaddressmibParam22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam22."
+    ::= { INET_ADDRESS_MIB 22 }
+
+inetaddressmibParam23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam23."
+    ::= { INET_ADDRESS_MIB 23 }
+
+inetaddressmibParam24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam24."
+    ::= { INET_ADDRESS_MIB 24 }
+
+inetaddressmibParam25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam25."
+    ::= { INET_ADDRESS_MIB 25 }
+
+inetaddressmibParam26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam26."
+    ::= { INET_ADDRESS_MIB 26 }
+
+inetaddressmibParam27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam27."
+    ::= { INET_ADDRESS_MIB 27 }
+
+inetaddressmibParam28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam28."
+    ::= { INET_ADDRESS_MIB 28 }
+
+inetaddressmibParam29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam29."
+    ::= { INET_ADDRESS_MIB 29 }
+
+inetaddressmibParam30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam30."
+    ::= { INET_ADDRESS_MIB 30 }
+
+inetaddressmibParam31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam31."
+    ::= { INET_ADDRESS_MIB 31 }
+
+inetaddressmibParam32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam32."
+    ::= { INET_ADDRESS_MIB 32 }
+
+inetaddressmibParam33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam33."
+    ::= { INET_ADDRESS_MIB 33 }
+
+inetaddressmibParam34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam34."
+    ::= { INET_ADDRESS_MIB 34 }
+
+inetaddressmibParam35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam35."
+    ::= { INET_ADDRESS_MIB 35 }
+
+inetaddressmibParam36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam36."
+    ::= { INET_ADDRESS_MIB 36 }
+
+inetaddressmibParam37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam37."
+    ::= { INET_ADDRESS_MIB 37 }
+
+inetaddressmibParam38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam38."
+    ::= { INET_ADDRESS_MIB 38 }
+
+inetaddressmibParam39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam39."
+    ::= { INET_ADDRESS_MIB 39 }
+
+inetaddressmibParam40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam40."
+    ::= { INET_ADDRESS_MIB 40 }
+
+inetaddressmibParam41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam41."
+    ::= { INET_ADDRESS_MIB 41 }
+
+inetaddressmibParam42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam42."
+    ::= { INET_ADDRESS_MIB 42 }
+
+inetaddressmibParam43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam43."
+    ::= { INET_ADDRESS_MIB 43 }
+
+inetaddressmibParam44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for inetaddressmibParam44."
+    ::= { INET_ADDRESS_MIB 44 }
+
+END

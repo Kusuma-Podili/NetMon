@@ -1,0 +1,324 @@
+SNMP-VIEW-BASED-ACM-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+SNMP_VIEW_BASED_ACM_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "RFC 3415 SNMP View-based Access Control Model (VACM) MIB"
+    ::= { 1.3.6.1.6.3.16 }
+
+snmpviewbasedacmmibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject1."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 1 }
+
+snmpviewbasedacmmibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject2."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 2 }
+
+snmpviewbasedacmmibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject3."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 3 }
+
+snmpviewbasedacmmibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject4."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 4 }
+
+snmpviewbasedacmmibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject5."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 5 }
+
+snmpviewbasedacmmibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject6."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 6 }
+
+snmpviewbasedacmmibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject7."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 7 }
+
+snmpviewbasedacmmibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject8."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 8 }
+
+snmpviewbasedacmmibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject9."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 9 }
+
+snmpviewbasedacmmibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject10."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 10 }
+
+snmpviewbasedacmmibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject11."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 11 }
+
+snmpviewbasedacmmibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject12."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 12 }
+
+snmpviewbasedacmmibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject13."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 13 }
+
+snmpviewbasedacmmibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject14."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 14 }
+
+snmpviewbasedacmmibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject15."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 15 }
+
+snmpviewbasedacmmibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject16."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 16 }
+
+snmpviewbasedacmmibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject17."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 17 }
+
+snmpviewbasedacmmibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject18."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 18 }
+
+snmpviewbasedacmmibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject19."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 19 }
+
+snmpviewbasedacmmibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject20."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 20 }
+
+snmpviewbasedacmmibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject21."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 21 }
+
+snmpviewbasedacmmibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject22."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 22 }
+
+snmpviewbasedacmmibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject23."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 23 }
+
+snmpviewbasedacmmibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject24."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 24 }
+
+snmpviewbasedacmmibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject25."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 25 }
+
+snmpviewbasedacmmibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject26."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 26 }
+
+snmpviewbasedacmmibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject27."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 27 }
+
+snmpviewbasedacmmibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject28."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 28 }
+
+snmpviewbasedacmmibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject29."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 29 }
+
+snmpviewbasedacmmibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject30."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 30 }
+
+snmpviewbasedacmmibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject31."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 31 }
+
+snmpviewbasedacmmibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject32."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 32 }
+
+snmpviewbasedacmmibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject33."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 33 }
+
+snmpviewbasedacmmibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject34."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 34 }
+
+snmpviewbasedacmmibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject35."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 35 }
+
+snmpviewbasedacmmibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject36."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 36 }
+
+snmpviewbasedacmmibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject37."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 37 }
+
+snmpviewbasedacmmibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject38."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 38 }
+
+snmpviewbasedacmmibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject39."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 39 }
+
+snmpviewbasedacmmibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject40."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 40 }
+
+snmpviewbasedacmmibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject41."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 41 }
+
+snmpviewbasedacmmibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject42."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 42 }
+
+snmpviewbasedacmmibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject43."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 43 }
+
+snmpviewbasedacmmibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for snmpviewbasedacmmibObject44."
+    ::= { SNMP_VIEW_BASED_ACM_MIB 44 }
+
+END

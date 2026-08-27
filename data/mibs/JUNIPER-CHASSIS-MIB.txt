@@ -1,0 +1,324 @@
+JUNIPER-CHASSIS-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+JUNIPER_CHASSIS_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "Juniper Hardware Chassis and FPC Component MIB"
+    ::= { 1.3.6.1.4.1.2636.3.1 }
+
+juniperchassismibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject1."
+    ::= { JUNIPER_CHASSIS_MIB 1 }
+
+juniperchassismibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject2."
+    ::= { JUNIPER_CHASSIS_MIB 2 }
+
+juniperchassismibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject3."
+    ::= { JUNIPER_CHASSIS_MIB 3 }
+
+juniperchassismibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject4."
+    ::= { JUNIPER_CHASSIS_MIB 4 }
+
+juniperchassismibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject5."
+    ::= { JUNIPER_CHASSIS_MIB 5 }
+
+juniperchassismibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject6."
+    ::= { JUNIPER_CHASSIS_MIB 6 }
+
+juniperchassismibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject7."
+    ::= { JUNIPER_CHASSIS_MIB 7 }
+
+juniperchassismibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject8."
+    ::= { JUNIPER_CHASSIS_MIB 8 }
+
+juniperchassismibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject9."
+    ::= { JUNIPER_CHASSIS_MIB 9 }
+
+juniperchassismibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject10."
+    ::= { JUNIPER_CHASSIS_MIB 10 }
+
+juniperchassismibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject11."
+    ::= { JUNIPER_CHASSIS_MIB 11 }
+
+juniperchassismibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject12."
+    ::= { JUNIPER_CHASSIS_MIB 12 }
+
+juniperchassismibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject13."
+    ::= { JUNIPER_CHASSIS_MIB 13 }
+
+juniperchassismibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject14."
+    ::= { JUNIPER_CHASSIS_MIB 14 }
+
+juniperchassismibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject15."
+    ::= { JUNIPER_CHASSIS_MIB 15 }
+
+juniperchassismibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject16."
+    ::= { JUNIPER_CHASSIS_MIB 16 }
+
+juniperchassismibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject17."
+    ::= { JUNIPER_CHASSIS_MIB 17 }
+
+juniperchassismibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject18."
+    ::= { JUNIPER_CHASSIS_MIB 18 }
+
+juniperchassismibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject19."
+    ::= { JUNIPER_CHASSIS_MIB 19 }
+
+juniperchassismibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject20."
+    ::= { JUNIPER_CHASSIS_MIB 20 }
+
+juniperchassismibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject21."
+    ::= { JUNIPER_CHASSIS_MIB 21 }
+
+juniperchassismibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject22."
+    ::= { JUNIPER_CHASSIS_MIB 22 }
+
+juniperchassismibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject23."
+    ::= { JUNIPER_CHASSIS_MIB 23 }
+
+juniperchassismibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject24."
+    ::= { JUNIPER_CHASSIS_MIB 24 }
+
+juniperchassismibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject25."
+    ::= { JUNIPER_CHASSIS_MIB 25 }
+
+juniperchassismibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject26."
+    ::= { JUNIPER_CHASSIS_MIB 26 }
+
+juniperchassismibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject27."
+    ::= { JUNIPER_CHASSIS_MIB 27 }
+
+juniperchassismibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject28."
+    ::= { JUNIPER_CHASSIS_MIB 28 }
+
+juniperchassismibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject29."
+    ::= { JUNIPER_CHASSIS_MIB 29 }
+
+juniperchassismibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject30."
+    ::= { JUNIPER_CHASSIS_MIB 30 }
+
+juniperchassismibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject31."
+    ::= { JUNIPER_CHASSIS_MIB 31 }
+
+juniperchassismibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject32."
+    ::= { JUNIPER_CHASSIS_MIB 32 }
+
+juniperchassismibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject33."
+    ::= { JUNIPER_CHASSIS_MIB 33 }
+
+juniperchassismibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject34."
+    ::= { JUNIPER_CHASSIS_MIB 34 }
+
+juniperchassismibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject35."
+    ::= { JUNIPER_CHASSIS_MIB 35 }
+
+juniperchassismibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject36."
+    ::= { JUNIPER_CHASSIS_MIB 36 }
+
+juniperchassismibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject37."
+    ::= { JUNIPER_CHASSIS_MIB 37 }
+
+juniperchassismibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject38."
+    ::= { JUNIPER_CHASSIS_MIB 38 }
+
+juniperchassismibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject39."
+    ::= { JUNIPER_CHASSIS_MIB 39 }
+
+juniperchassismibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject40."
+    ::= { JUNIPER_CHASSIS_MIB 40 }
+
+juniperchassismibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject41."
+    ::= { JUNIPER_CHASSIS_MIB 41 }
+
+juniperchassismibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject42."
+    ::= { JUNIPER_CHASSIS_MIB 42 }
+
+juniperchassismibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject43."
+    ::= { JUNIPER_CHASSIS_MIB 43 }
+
+juniperchassismibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for juniperchassismibObject44."
+    ::= { JUNIPER_CHASSIS_MIB 44 }
+
+END

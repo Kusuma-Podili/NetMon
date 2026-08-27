@@ -1,0 +1,324 @@
+DISMAN-EXPRESSION-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+DISMAN_EXPRESSION_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "RFC 2982 Distributed Management Expression MIB"
+    ::= { 1.3.6.1.2.1.90 }
+
+dismanexpressionmibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject1."
+    ::= { DISMAN_EXPRESSION_MIB 1 }
+
+dismanexpressionmibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject2."
+    ::= { DISMAN_EXPRESSION_MIB 2 }
+
+dismanexpressionmibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject3."
+    ::= { DISMAN_EXPRESSION_MIB 3 }
+
+dismanexpressionmibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject4."
+    ::= { DISMAN_EXPRESSION_MIB 4 }
+
+dismanexpressionmibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject5."
+    ::= { DISMAN_EXPRESSION_MIB 5 }
+
+dismanexpressionmibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject6."
+    ::= { DISMAN_EXPRESSION_MIB 6 }
+
+dismanexpressionmibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject7."
+    ::= { DISMAN_EXPRESSION_MIB 7 }
+
+dismanexpressionmibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject8."
+    ::= { DISMAN_EXPRESSION_MIB 8 }
+
+dismanexpressionmibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject9."
+    ::= { DISMAN_EXPRESSION_MIB 9 }
+
+dismanexpressionmibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject10."
+    ::= { DISMAN_EXPRESSION_MIB 10 }
+
+dismanexpressionmibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject11."
+    ::= { DISMAN_EXPRESSION_MIB 11 }
+
+dismanexpressionmibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject12."
+    ::= { DISMAN_EXPRESSION_MIB 12 }
+
+dismanexpressionmibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject13."
+    ::= { DISMAN_EXPRESSION_MIB 13 }
+
+dismanexpressionmibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject14."
+    ::= { DISMAN_EXPRESSION_MIB 14 }
+
+dismanexpressionmibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject15."
+    ::= { DISMAN_EXPRESSION_MIB 15 }
+
+dismanexpressionmibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject16."
+    ::= { DISMAN_EXPRESSION_MIB 16 }
+
+dismanexpressionmibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject17."
+    ::= { DISMAN_EXPRESSION_MIB 17 }
+
+dismanexpressionmibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject18."
+    ::= { DISMAN_EXPRESSION_MIB 18 }
+
+dismanexpressionmibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject19."
+    ::= { DISMAN_EXPRESSION_MIB 19 }
+
+dismanexpressionmibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject20."
+    ::= { DISMAN_EXPRESSION_MIB 20 }
+
+dismanexpressionmibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject21."
+    ::= { DISMAN_EXPRESSION_MIB 21 }
+
+dismanexpressionmibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject22."
+    ::= { DISMAN_EXPRESSION_MIB 22 }
+
+dismanexpressionmibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject23."
+    ::= { DISMAN_EXPRESSION_MIB 23 }
+
+dismanexpressionmibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject24."
+    ::= { DISMAN_EXPRESSION_MIB 24 }
+
+dismanexpressionmibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject25."
+    ::= { DISMAN_EXPRESSION_MIB 25 }
+
+dismanexpressionmibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject26."
+    ::= { DISMAN_EXPRESSION_MIB 26 }
+
+dismanexpressionmibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject27."
+    ::= { DISMAN_EXPRESSION_MIB 27 }
+
+dismanexpressionmibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject28."
+    ::= { DISMAN_EXPRESSION_MIB 28 }
+
+dismanexpressionmibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject29."
+    ::= { DISMAN_EXPRESSION_MIB 29 }
+
+dismanexpressionmibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject30."
+    ::= { DISMAN_EXPRESSION_MIB 30 }
+
+dismanexpressionmibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject31."
+    ::= { DISMAN_EXPRESSION_MIB 31 }
+
+dismanexpressionmibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject32."
+    ::= { DISMAN_EXPRESSION_MIB 32 }
+
+dismanexpressionmibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject33."
+    ::= { DISMAN_EXPRESSION_MIB 33 }
+
+dismanexpressionmibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject34."
+    ::= { DISMAN_EXPRESSION_MIB 34 }
+
+dismanexpressionmibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject35."
+    ::= { DISMAN_EXPRESSION_MIB 35 }
+
+dismanexpressionmibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject36."
+    ::= { DISMAN_EXPRESSION_MIB 36 }
+
+dismanexpressionmibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject37."
+    ::= { DISMAN_EXPRESSION_MIB 37 }
+
+dismanexpressionmibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject38."
+    ::= { DISMAN_EXPRESSION_MIB 38 }
+
+dismanexpressionmibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject39."
+    ::= { DISMAN_EXPRESSION_MIB 39 }
+
+dismanexpressionmibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject40."
+    ::= { DISMAN_EXPRESSION_MIB 40 }
+
+dismanexpressionmibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject41."
+    ::= { DISMAN_EXPRESSION_MIB 41 }
+
+dismanexpressionmibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject42."
+    ::= { DISMAN_EXPRESSION_MIB 42 }
+
+dismanexpressionmibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject43."
+    ::= { DISMAN_EXPRESSION_MIB 43 }
+
+dismanexpressionmibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for dismanexpressionmibObject44."
+    ::= { DISMAN_EXPRESSION_MIB 44 }
+
+END

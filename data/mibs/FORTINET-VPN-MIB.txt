@@ -1,0 +1,324 @@
+FORTINET-VPN-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+FORTINET_VPN_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "Fortinet IPsec and SSL-VPN Gateway MIB"
+    ::= { 1.3.6.1.4.1.12356.101.12 }
+
+fortinetvpnmibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject1."
+    ::= { FORTINET_VPN_MIB 1 }
+
+fortinetvpnmibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject2."
+    ::= { FORTINET_VPN_MIB 2 }
+
+fortinetvpnmibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject3."
+    ::= { FORTINET_VPN_MIB 3 }
+
+fortinetvpnmibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject4."
+    ::= { FORTINET_VPN_MIB 4 }
+
+fortinetvpnmibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject5."
+    ::= { FORTINET_VPN_MIB 5 }
+
+fortinetvpnmibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject6."
+    ::= { FORTINET_VPN_MIB 6 }
+
+fortinetvpnmibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject7."
+    ::= { FORTINET_VPN_MIB 7 }
+
+fortinetvpnmibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject8."
+    ::= { FORTINET_VPN_MIB 8 }
+
+fortinetvpnmibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject9."
+    ::= { FORTINET_VPN_MIB 9 }
+
+fortinetvpnmibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject10."
+    ::= { FORTINET_VPN_MIB 10 }
+
+fortinetvpnmibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject11."
+    ::= { FORTINET_VPN_MIB 11 }
+
+fortinetvpnmibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject12."
+    ::= { FORTINET_VPN_MIB 12 }
+
+fortinetvpnmibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject13."
+    ::= { FORTINET_VPN_MIB 13 }
+
+fortinetvpnmibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject14."
+    ::= { FORTINET_VPN_MIB 14 }
+
+fortinetvpnmibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject15."
+    ::= { FORTINET_VPN_MIB 15 }
+
+fortinetvpnmibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject16."
+    ::= { FORTINET_VPN_MIB 16 }
+
+fortinetvpnmibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject17."
+    ::= { FORTINET_VPN_MIB 17 }
+
+fortinetvpnmibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject18."
+    ::= { FORTINET_VPN_MIB 18 }
+
+fortinetvpnmibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject19."
+    ::= { FORTINET_VPN_MIB 19 }
+
+fortinetvpnmibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject20."
+    ::= { FORTINET_VPN_MIB 20 }
+
+fortinetvpnmibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject21."
+    ::= { FORTINET_VPN_MIB 21 }
+
+fortinetvpnmibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject22."
+    ::= { FORTINET_VPN_MIB 22 }
+
+fortinetvpnmibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject23."
+    ::= { FORTINET_VPN_MIB 23 }
+
+fortinetvpnmibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject24."
+    ::= { FORTINET_VPN_MIB 24 }
+
+fortinetvpnmibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject25."
+    ::= { FORTINET_VPN_MIB 25 }
+
+fortinetvpnmibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject26."
+    ::= { FORTINET_VPN_MIB 26 }
+
+fortinetvpnmibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject27."
+    ::= { FORTINET_VPN_MIB 27 }
+
+fortinetvpnmibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject28."
+    ::= { FORTINET_VPN_MIB 28 }
+
+fortinetvpnmibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject29."
+    ::= { FORTINET_VPN_MIB 29 }
+
+fortinetvpnmibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject30."
+    ::= { FORTINET_VPN_MIB 30 }
+
+fortinetvpnmibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject31."
+    ::= { FORTINET_VPN_MIB 31 }
+
+fortinetvpnmibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject32."
+    ::= { FORTINET_VPN_MIB 32 }
+
+fortinetvpnmibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject33."
+    ::= { FORTINET_VPN_MIB 33 }
+
+fortinetvpnmibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject34."
+    ::= { FORTINET_VPN_MIB 34 }
+
+fortinetvpnmibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject35."
+    ::= { FORTINET_VPN_MIB 35 }
+
+fortinetvpnmibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject36."
+    ::= { FORTINET_VPN_MIB 36 }
+
+fortinetvpnmibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject37."
+    ::= { FORTINET_VPN_MIB 37 }
+
+fortinetvpnmibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject38."
+    ::= { FORTINET_VPN_MIB 38 }
+
+fortinetvpnmibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject39."
+    ::= { FORTINET_VPN_MIB 39 }
+
+fortinetvpnmibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject40."
+    ::= { FORTINET_VPN_MIB 40 }
+
+fortinetvpnmibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject41."
+    ::= { FORTINET_VPN_MIB 41 }
+
+fortinetvpnmibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject42."
+    ::= { FORTINET_VPN_MIB 42 }
+
+fortinetvpnmibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject43."
+    ::= { FORTINET_VPN_MIB 43 }
+
+fortinetvpnmibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for fortinetvpnmibObject44."
+    ::= { FORTINET_VPN_MIB 44 }
+
+END

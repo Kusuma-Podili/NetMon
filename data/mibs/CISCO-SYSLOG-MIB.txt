@@ -1,0 +1,324 @@
+CISCO-SYSLOG-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+CISCO_SYSLOG_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Enterprise Networking Standards"
+    DESCRIPTION "Cisco System Message Logging and Traps MIB"
+    ::= { 1.3.6.1.4.1.9.9.41 }
+
+ciscosyslogmibObject1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject1."
+    ::= { CISCO_SYSLOG_MIB 1 }
+
+ciscosyslogmibObject2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject2."
+    ::= { CISCO_SYSLOG_MIB 2 }
+
+ciscosyslogmibObject3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject3."
+    ::= { CISCO_SYSLOG_MIB 3 }
+
+ciscosyslogmibObject4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject4."
+    ::= { CISCO_SYSLOG_MIB 4 }
+
+ciscosyslogmibObject5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject5."
+    ::= { CISCO_SYSLOG_MIB 5 }
+
+ciscosyslogmibObject6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject6."
+    ::= { CISCO_SYSLOG_MIB 6 }
+
+ciscosyslogmibObject7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject7."
+    ::= { CISCO_SYSLOG_MIB 7 }
+
+ciscosyslogmibObject8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject8."
+    ::= { CISCO_SYSLOG_MIB 8 }
+
+ciscosyslogmibObject9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject9."
+    ::= { CISCO_SYSLOG_MIB 9 }
+
+ciscosyslogmibObject10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject10."
+    ::= { CISCO_SYSLOG_MIB 10 }
+
+ciscosyslogmibObject11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject11."
+    ::= { CISCO_SYSLOG_MIB 11 }
+
+ciscosyslogmibObject12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject12."
+    ::= { CISCO_SYSLOG_MIB 12 }
+
+ciscosyslogmibObject13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject13."
+    ::= { CISCO_SYSLOG_MIB 13 }
+
+ciscosyslogmibObject14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject14."
+    ::= { CISCO_SYSLOG_MIB 14 }
+
+ciscosyslogmibObject15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject15."
+    ::= { CISCO_SYSLOG_MIB 15 }
+
+ciscosyslogmibObject16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject16."
+    ::= { CISCO_SYSLOG_MIB 16 }
+
+ciscosyslogmibObject17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject17."
+    ::= { CISCO_SYSLOG_MIB 17 }
+
+ciscosyslogmibObject18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject18."
+    ::= { CISCO_SYSLOG_MIB 18 }
+
+ciscosyslogmibObject19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject19."
+    ::= { CISCO_SYSLOG_MIB 19 }
+
+ciscosyslogmibObject20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject20."
+    ::= { CISCO_SYSLOG_MIB 20 }
+
+ciscosyslogmibObject21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject21."
+    ::= { CISCO_SYSLOG_MIB 21 }
+
+ciscosyslogmibObject22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject22."
+    ::= { CISCO_SYSLOG_MIB 22 }
+
+ciscosyslogmibObject23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject23."
+    ::= { CISCO_SYSLOG_MIB 23 }
+
+ciscosyslogmibObject24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject24."
+    ::= { CISCO_SYSLOG_MIB 24 }
+
+ciscosyslogmibObject25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject25."
+    ::= { CISCO_SYSLOG_MIB 25 }
+
+ciscosyslogmibObject26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject26."
+    ::= { CISCO_SYSLOG_MIB 26 }
+
+ciscosyslogmibObject27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject27."
+    ::= { CISCO_SYSLOG_MIB 27 }
+
+ciscosyslogmibObject28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject28."
+    ::= { CISCO_SYSLOG_MIB 28 }
+
+ciscosyslogmibObject29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject29."
+    ::= { CISCO_SYSLOG_MIB 29 }
+
+ciscosyslogmibObject30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject30."
+    ::= { CISCO_SYSLOG_MIB 30 }
+
+ciscosyslogmibObject31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject31."
+    ::= { CISCO_SYSLOG_MIB 31 }
+
+ciscosyslogmibObject32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject32."
+    ::= { CISCO_SYSLOG_MIB 32 }
+
+ciscosyslogmibObject33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject33."
+    ::= { CISCO_SYSLOG_MIB 33 }
+
+ciscosyslogmibObject34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject34."
+    ::= { CISCO_SYSLOG_MIB 34 }
+
+ciscosyslogmibObject35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject35."
+    ::= { CISCO_SYSLOG_MIB 35 }
+
+ciscosyslogmibObject36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject36."
+    ::= { CISCO_SYSLOG_MIB 36 }
+
+ciscosyslogmibObject37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject37."
+    ::= { CISCO_SYSLOG_MIB 37 }
+
+ciscosyslogmibObject38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject38."
+    ::= { CISCO_SYSLOG_MIB 38 }
+
+ciscosyslogmibObject39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject39."
+    ::= { CISCO_SYSLOG_MIB 39 }
+
+ciscosyslogmibObject40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject40."
+    ::= { CISCO_SYSLOG_MIB 40 }
+
+ciscosyslogmibObject41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject41."
+    ::= { CISCO_SYSLOG_MIB 41 }
+
+ciscosyslogmibObject42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject42."
+    ::= { CISCO_SYSLOG_MIB 42 }
+
+ciscosyslogmibObject43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject43."
+    ::= { CISCO_SYSLOG_MIB 43 }
+
+ciscosyslogmibObject44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Description and telemetry specification for ciscosyslogmibObject44."
+    ::= { CISCO_SYSLOG_MIB 44 }
+
+END

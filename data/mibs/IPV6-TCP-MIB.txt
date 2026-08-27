@@ -1,0 +1,324 @@
+IPV6-TCP-MIB DEFINITIONS ::= BEGIN
+
+IMPORTS
+    MODULE-IDENTITY, OBJECT-TYPE, Counter32, Gauge32, Counter64,
+    Integer32, TimeTicks, IpAddress, mib-2
+        FROM SNMPv2-SMI
+    DisplayString, PhysAddress, TruthValue, RowStatus
+        FROM SNMPv2-TC;
+
+IPV6_TCP_MIB MODULE-IDENTITY
+    LAST-UPDATED "202601010000Z"
+    ORGANIZATION "IETF / Telecom Standards"
+    DESCRIPTION "RFC 2452 TCP over IPv6 MIB"
+    ::= { 1.3.6.1.2.1.56.4 }
+
+ipv6tcpmibParam1 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam1."
+    ::= { IPV6_TCP_MIB 1 }
+
+ipv6tcpmibParam2 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam2."
+    ::= { IPV6_TCP_MIB 2 }
+
+ipv6tcpmibParam3 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam3."
+    ::= { IPV6_TCP_MIB 3 }
+
+ipv6tcpmibParam4 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam4."
+    ::= { IPV6_TCP_MIB 4 }
+
+ipv6tcpmibParam5 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam5."
+    ::= { IPV6_TCP_MIB 5 }
+
+ipv6tcpmibParam6 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam6."
+    ::= { IPV6_TCP_MIB 6 }
+
+ipv6tcpmibParam7 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam7."
+    ::= { IPV6_TCP_MIB 7 }
+
+ipv6tcpmibParam8 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam8."
+    ::= { IPV6_TCP_MIB 8 }
+
+ipv6tcpmibParam9 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam9."
+    ::= { IPV6_TCP_MIB 9 }
+
+ipv6tcpmibParam10 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam10."
+    ::= { IPV6_TCP_MIB 10 }
+
+ipv6tcpmibParam11 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam11."
+    ::= { IPV6_TCP_MIB 11 }
+
+ipv6tcpmibParam12 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam12."
+    ::= { IPV6_TCP_MIB 12 }
+
+ipv6tcpmibParam13 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam13."
+    ::= { IPV6_TCP_MIB 13 }
+
+ipv6tcpmibParam14 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam14."
+    ::= { IPV6_TCP_MIB 14 }
+
+ipv6tcpmibParam15 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam15."
+    ::= { IPV6_TCP_MIB 15 }
+
+ipv6tcpmibParam16 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam16."
+    ::= { IPV6_TCP_MIB 16 }
+
+ipv6tcpmibParam17 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam17."
+    ::= { IPV6_TCP_MIB 17 }
+
+ipv6tcpmibParam18 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam18."
+    ::= { IPV6_TCP_MIB 18 }
+
+ipv6tcpmibParam19 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam19."
+    ::= { IPV6_TCP_MIB 19 }
+
+ipv6tcpmibParam20 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam20."
+    ::= { IPV6_TCP_MIB 20 }
+
+ipv6tcpmibParam21 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam21."
+    ::= { IPV6_TCP_MIB 21 }
+
+ipv6tcpmibParam22 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam22."
+    ::= { IPV6_TCP_MIB 22 }
+
+ipv6tcpmibParam23 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam23."
+    ::= { IPV6_TCP_MIB 23 }
+
+ipv6tcpmibParam24 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam24."
+    ::= { IPV6_TCP_MIB 24 }
+
+ipv6tcpmibParam25 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam25."
+    ::= { IPV6_TCP_MIB 25 }
+
+ipv6tcpmibParam26 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam26."
+    ::= { IPV6_TCP_MIB 26 }
+
+ipv6tcpmibParam27 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam27."
+    ::= { IPV6_TCP_MIB 27 }
+
+ipv6tcpmibParam28 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam28."
+    ::= { IPV6_TCP_MIB 28 }
+
+ipv6tcpmibParam29 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam29."
+    ::= { IPV6_TCP_MIB 29 }
+
+ipv6tcpmibParam30 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam30."
+    ::= { IPV6_TCP_MIB 30 }
+
+ipv6tcpmibParam31 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam31."
+    ::= { IPV6_TCP_MIB 31 }
+
+ipv6tcpmibParam32 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam32."
+    ::= { IPV6_TCP_MIB 32 }
+
+ipv6tcpmibParam33 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam33."
+    ::= { IPV6_TCP_MIB 33 }
+
+ipv6tcpmibParam34 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam34."
+    ::= { IPV6_TCP_MIB 34 }
+
+ipv6tcpmibParam35 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam35."
+    ::= { IPV6_TCP_MIB 35 }
+
+ipv6tcpmibParam36 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam36."
+    ::= { IPV6_TCP_MIB 36 }
+
+ipv6tcpmibParam37 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam37."
+    ::= { IPV6_TCP_MIB 37 }
+
+ipv6tcpmibParam38 OBJECT-TYPE
+    SYNTAX      Integer32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam38."
+    ::= { IPV6_TCP_MIB 38 }
+
+ipv6tcpmibParam39 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam39."
+    ::= { IPV6_TCP_MIB 39 }
+
+ipv6tcpmibParam40 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-write
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam40."
+    ::= { IPV6_TCP_MIB 40 }
+
+ipv6tcpmibParam41 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam41."
+    ::= { IPV6_TCP_MIB 41 }
+
+ipv6tcpmibParam42 OBJECT-TYPE
+    SYNTAX      Gauge32
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam42."
+    ::= { IPV6_TCP_MIB 42 }
+
+ipv6tcpmibParam43 OBJECT-TYPE
+    SYNTAX      DisplayString
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam43."
+    ::= { IPV6_TCP_MIB 43 }
+
+ipv6tcpmibParam44 OBJECT-TYPE
+    SYNTAX      Counter64
+    MAX-ACCESS  read-only
+    STATUS      current
+    DESCRIPTION "Telemetry specification and definition for ipv6tcpmibParam44."
+    ::= { IPV6_TCP_MIB 44 }
+
+END
