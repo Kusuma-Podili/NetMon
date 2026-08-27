@@ -1,0 +1,55 @@
+version: '3.8'
+
+services:
+  netmonitor-core:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: netmonitor-core
+    restart: unless-stopped
+    ports:
+      - "8080:8080"   # HTTP REST API & Web UI
+      - "161:161/udp" # SNMP Trap listener
+      - "2055:2055/udp" # NetFlow v5/v9 receiver
+      - "6343:6343/udp" # sFlow receiver
+      - "4739:4739/udp" # IPFIX receiver
+      - "514:514/udp"   # Syslog RFC 5424 receiver
+    environment:
+      - NETMONITOR_PORT=8080
+      - NETMONITOR_ENV=production
+      - NETMONITOR_DATA_DIR=/app/data
+      - NETMONITOR_LOG_LEVEL=INFO
+    volumes:
+      - netmonitor_data:/app/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8080/api/v1/system/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+    networks:
+      - netmonitor-net
+
+  netmonitor-simulator:
+    build:
+      context: .
+      dockerfile: Dockerfile.simulator
+    container_name: netmonitor-simulator
+    restart: unless-stopped
+    depends_on:
+      netmonitor-core:
+        condition: service_healthy
+    environment:
+      - SIMULATOR_TARGET_HOST=netmonitor-core
+      - SIMULATOR_NETFLOW_PORT=2055
+      - SIMULATOR_SFLOW_PORT=6343
+      - SIMULATOR_SYSLOG_PORT=514
+      - SIMULATOR_NODES=15
+    networks:
+      - netmonitor-net
+
+networks:
+  netmonitor-net:
+    driver: bridge
+
+volumes:
+  netmonitor_data:

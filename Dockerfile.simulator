@@ -1,0 +1,15 @@
+# NetMonitor Virtual Network Simulator Container
+FROM python:3.11-slim
+
+WORKDIR /app
+
+# Copy project files
+COPY pyproject.toml setup.py README.md LICENSE /app/
+COPY netmonitor /app/netmonitor
+
+RUN pip install --no-cache-dir -e .
+
+ENV SIMULATOR_TARGET_HOST=netmonitor-core
+ENV SIMULATOR_NODES=15
+
+CMD ["python", "-m", "netmonitor.simulator.simulator_runner", "--target", "netmonitor-core", "--nodes", "15"]

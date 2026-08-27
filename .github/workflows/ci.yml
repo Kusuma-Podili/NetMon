@@ -1,0 +1,99 @@
+name: NetMonitor CI/CD Pipeline
+
+on:
+  push:
+    branches: [ main, master, develop ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  test:
+    name: Multi-Tier Test Suite (${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+
+    steps:
+    - uses: actions/checkout@v3
+
+    - name: Set up Python ${{ matrix.python-version }}
+      uses: actions/setup-python@v4
+      with:
+        python-version: ${{ matrix.python-version }}
+
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install -e .
+
+    - name: Run ASN.1 and SNMP Protocol Tests
+      run: |
+        python -m unittest tests/test_asn1_snmp.py -v
+
+    - name: Run Flow Parser Tests (NetFlow/sFlow/IPFIX)
+      run: |
+        python -m unittest tests/test_flow_parsers.py -v
+
+    - name: Run DPI & Packet Dissector Tests
+      run: |
+        python -m unittest tests/test_dpi_packet.py -v
+
+    - name: Run Topology Graph Algorithm Tests
+      run: |
+        python -m unittest tests/test_topology_engine.py -v
+
+    - name: Run Time-Series & Anomaly Detection Tests
+      run: |
+        python -m unittest tests/test_time_series_anomaly.py -v
+
+    - name: Run Alerting & Escalation Tests
+      run: |
+        python -m unittest tests/test_alerting_rules.py -v
+
+    - name: Run IPAM Subnet & Conflict Tests
+      run: |
+        python -m unittest tests/test_ipam_subnet.py -v
+
+    - name: Run Config Drift & Compliance Tests
+      run: |
+        python -m unittest tests/test_config_diff.py -v
+
+    - name: Run REST API Integration Tests
+      run: |
+        python -m unittest tests/test_api_endpoints.py -v
+
+    - name: Run Virtual Network Simulator Tests
+      run: |
+        python -m unittest tests/test_simulator.py -v
+
+    - name: Run End-to-End Telemetry Pipeline Tests
+      run: |
+        python -m unittest tests/test_e2e_pipeline.py -v
+
+  docker:
+    name: Docker Build Verification
+    runs-on: ubuntu-latest
+    needs: test
+    steps:
+    - uses: actions/checkout@v3
+
+    - name: Set up Docker Buildx
+      uses: docker/setup-buildx-action@v2
+
+    - name: Build Core Docker Image
+      uses: docker/build-push-action@v4
+      with:
+        context: .
+        file: ./Dockerfile
+        push: false
+        tags: netmonitor/core:latest
+
+    - name: Build Simulator Docker Image
+      uses: docker/build-push-action@v4
+      with:
+        context: .
+        file: ./Dockerfile.simulator
+        push: false
+        tags: netmonitor/simulator:latest
