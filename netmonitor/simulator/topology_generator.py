@@ -212,7 +212,7 @@ class EnterpriseTopologyGenerator:
             for i in range(1, 9):
                 if_speed = 100000000000 if dev.layer == 3 else (40000000000 if dev.layer == 2 else 10000000000)
                 iface = InterfaceModel(
-                    id=f"if-{dev.id[:8]}-port{i}",
+                    id=f"if-{dev.id}-port{i}",
                     device_id=dev.id,
                     if_index=i,
                     if_name=f"HundredGigE0/{i}" if dev.layer == 3 else (f"FortyGigE0/{i}" if dev.layer == 2 else f"GigabitEthernet0/{i}"),

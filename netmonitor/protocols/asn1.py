@@ -142,15 +142,14 @@ class BEREncoder:
     def encode_integer(val: int, tag: int = ASN1Type.INTEGER) -> bytes:
         if val == 0:
             return bytes([tag, 1, 0])
-        # Two's complement representation
-        is_neg = val < 0
-        if is_neg:
-            val = (1 << (val.bit_length() + 8)) + val
-        byte_len = (val.bit_length() + 8) // 8
-        val_bytes = val.to_bytes(byte_len, byteorder="big", signed=is_neg)
-        # Normalize leading zeros
-        if not is_neg and val_bytes[0] >= 0x80:
-            val_bytes = b"\x00" + val_bytes
+        # Two's complement representation using to_bytes with minimum required length
+        byte_len = 1
+        while True:
+            try:
+                val_bytes = val.to_bytes(byte_len, byteorder="big", signed=True)
+                break
+            except OverflowError:
+                byte_len += 1
         return BEREncoder.encode_tlv(tag, val_bytes)
 
     @staticmethod
