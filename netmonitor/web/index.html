@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NetMonitor – Enterprise Network Monitoring & Management</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="dark-theme">
+  <div id="app" class="app-layout">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M3 12h3m12 0h3M12 3v3m0 12v3"></path>
+            <path d="M5.6 5.6l2.1 2.1m8.6 8.6l2.1 2.1M5.6 18.4l2.1-2.1m8.6-8.6l2.1-2.1"></path>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h2>NetMonitor</h2>
+          <span class="version-tag">ENTERPRISE v2.4</span>
+        </div>
+      </div>
+
+      <nav class="nav-menu">
+        <button class="nav-item active" data-tab="tab-dashboard">
+          <span class="nav-icon">&#128202;</span> Dashboard
+        </button>
+        <button class="nav-item" data-tab="tab-topology">
+          <span class="nav-icon">&#128376;</span> Network Topology
+        </button>
+        <button class="nav-item" data-tab="tab-flows">
+          <span class="nav-icon">&#128256;</span> Flow Analytics
+        </button>
+        <button class="nav-item" data-tab="tab-packets">
+          <span class="nav-icon">&#128269;</span> Packet Inspector
+        </button>
+        <button class="nav-item" data-tab="tab-devices">
+          <span class="nav-icon">&#128187;</span> Device CMDB
+        </button>
+        <button class="nav-item" data-tab="tab-ipam">
+          <span class="nav-icon">&#128203;</span> IPAM & Subnets
+        </button>
+        <button class="nav-item" data-tab="tab-configs">
+          <span class="nav-icon">&#128221;</span> Config Drift & Diff
+        </button>
+        <button class="nav-item" data-tab="tab-alerts">
+          <span class="nav-icon">&#9888;</span> Alert Center
+          <span id="badge-alert-count" class="badge badge-danger">0</span>
+        </button>
+        <button class="nav-item" data-tab="tab-syslog">
+          <span class="nav-icon">&#128196;</span> Syslog Stream
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="status-indicator">
+          <span class="pulse-dot"></span>
+          <span id="system-status-text">Connected to Core</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <!-- Top Header -->
+      <header class="top-header">
+        <div class="header-left">
+          <h1 id="page-title">Executive Dashboard</h1>
+          <span id="refresh-status" class="last-sync">Auto-sync: 5s</span>
+        </div>
+        <div class="header-right">
+          <button id="btn-trigger-simulator" class="btn btn-outline">&#9881; Simulator Controls</button>
+          <div class="user-profile">
+            <span class="user-avatar">&#128100;</span>
+            <span class="user-name">Administrator</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- View Containers -->
+      <div class="content-body">
+        <!-- 1. Executive Dashboard -->
+        <section id="tab-dashboard" class="tab-pane active">
+          <div class="metrics-grid">
+            <div class="kpi-card">
+              <div class="kpi-title">Total Network Devices</div>
+              <div class="kpi-value" id="kpi-total-devices">0</div>
+              <div class="kpi-sub" id="kpi-devices-up"><span class="badge badge-success">0 UP</span> <span class="badge badge-danger">0 DOWN</span></div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-title">Average Core CPU Load</div>
+              <div class="kpi-value" id="kpi-avg-cpu">0.0%</div>
+              <div class="progress-bar"><div id="kpi-cpu-bar" class="progress-fill" style="width: 0%;"></div></div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-title">Average Memory Load</div>
+              <div class="kpi-value" id="kpi-avg-mem">0.0%</div>
+              <div class="progress-bar"><div id="kpi-mem-bar" class="progress-fill" style="width: 0%;"></div></div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-title">Active Security / Network Alerts</div>
+              <div class="kpi-value text-danger" id="kpi-active-alerts">0</div>
+              <div class="kpi-sub" id="kpi-critical-alerts">0 Critical Incidents</div>
+            </div>
+          </div>
+
+          <div class="dashboard-split-view">
+            <div class="panel">
+              <div class="panel-header">
+                <h3>Real-time Interface Throughput (Top Links)</h3>
+              </div>
+              <div class="panel-body">
+                <canvas id="chart-throughput" width="600" height="240"></canvas>
+              </div>
+            </div>
+            <div class="panel">
+              <div class="panel-header">
+                <h3>Active Incidents & Alerts</h3>
+              </div>
+              <div class="panel-body">
+                <div id="dashboard-recent-alerts" class="alert-list-container">
+                  <div class="empty-state">No active incidents. Network is healthy.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. Network Topology -->
+        <section id="tab-topology" class="tab-pane">
+          <div class="topology-toolbar">
+            <div class="toolbar-group">
+              <label>Layout Mode:</label>
+              <select id="topo-layout-select" class="form-select">
+                <option value="hierarchical">Hierarchical (Core -> Dist -> Access)</option>
+                <option value="force">Force Directed Physics</option>
+              </select>
+            </div>
+            <div class="toolbar-group">
+              <button id="btn-calc-shortest-path" class="btn btn-outline">Compute Shortest Path</button>
+              <button id="btn-calc-stp" class="btn btn-outline">Calculate Spanning Tree</button>
+            </div>
+          </div>
+          <div class="topology-canvas-container">
+            <svg id="topology-svg" width="100%" height="600"></svg>
+            <div id="topo-details-card" class="floating-details-card hidden">
+              <div class="card-header">
+                <h4 id="topo-card-title">Device Details</h4>
+                <button id="btn-close-topo-card" class="btn-close">&times;</button>
+              </div>
+              <div id="topo-card-body" class="card-body"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. Flow Analytics -->
+        <section id="tab-flows" class="tab-pane">
+          <div class="flows-grid">
+            <div class="panel">
+              <div class="panel-header"><h3>Top Talkers by Bandwidth</h3></div>
+              <div class="panel-body">
+                <table class="data-table">
+                  <thead>
+                    <tr><th>Source IP</th><th>Destination IP</th><th>Protocol</th><th>Port</th><th>Total Bytes</th><th>Packets</th></tr>
+                  </thead>
+                  <tbody id="table-top-talkers"></tbody>
+                </table>
+              </div>
+            </div>
+            <div class="panel">
+              <div class="panel-header"><h3>Protocol Breakdown</h3></div>
+              <div class="panel-body">
+                <div id="protocol-distribution-bars" class="protocol-bar-container"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4. Packet Inspector (Wireshark-Grade) -->
+        <section id="tab-packets" class="tab-pane">
+          <div class="packet-inspector-container">
+            <div class="packet-table-wrapper">
+              <table class="data-table packet-table">
+                <thead>
+                  <tr><th>#</th><th>Time</th><th>Source IP</th><th>Destination IP</th><th>Proto</th><th>Length</th><th>Info</th></tr>
+                </thead>
+                <tbody id="table-packet-frames"></tbody>
+              </table>
+            </div>
+            <div class="packet-details-split">
+              <div class="panel packet-tree-panel">
+                <div class="panel-header"><h3>Protocol Dissection Tree</h3></div>
+                <div id="packet-tree-view" class="packet-tree">
+                  <div class="empty-state">Select a frame from the packet list above to inspect protocol headers.</div>
+                </div>
+              </div>
+              <div class="panel packet-hex-panel">
+                <div class="panel-header"><h3>Raw Hex / ASCII Payload</h3></div>
+                <pre id="packet-hex-view" class="hex-viewer">00000000  00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |................|</pre>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5. Device CMDB -->
+        <section id="tab-devices" class="tab-pane">
+          <div class="panel">
+            <div class="panel-header">
+              <h3>Managed Network Devices</h3>
+              <button id="btn-add-device" class="btn btn-primary">+ Add Network Device</button>
+            </div>
+            <div class="panel-body">
+              <table class="data-table">
+                <thead>
+                  <tr><th>Hostname</th><th>Management IP</th><th>Type</th><th>Vendor & Model</th><th>OS Version</th><th>Layer</th><th>Status</th><th>CPU / MEM</th></tr>
+                </thead>
+                <tbody id="table-devices-list"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- 6. IPAM & Subnets -->
+        <section id="tab-ipam" class="tab-pane">
+          <div class="panel">
+            <div class="panel-header">
+              <h3>IP Address Blocks & Subnets</h3>
+              <button id="btn-add-subnet" class="btn btn-primary">+ Create IP Block</button>
+            </div>
+            <div class="panel-body">
+              <div id="ipam-blocks-container" class="ipam-cards-grid"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 7. Config Drift & Diff -->
+        <section id="tab-configs" class="tab-pane">
+          <div class="panel">
+            <div class="panel-header">
+              <h3>Configuration Baseline vs Current Running Diff</h3>
+              <select id="config-device-select" class="form-select"></select>
+            </div>
+            <div class="panel-body">
+              <div class="diff-viewer-wrapper">
+                <div class="diff-stats" id="diff-stats-header">Added: 0 | Removed: 0 | Unchanged: 0</div>
+                <div id="diff-content" class="diff-editor"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 8. Alert Center -->
+        <section id="tab-alerts" class="tab-pane">
+          <div class="panel">
+            <div class="panel-header">
+              <h3>Incident Triage & Alert Management</h3>
+            </div>
+            <div class="panel-body">
+              <table class="data-table">
+                <thead>
+                  <tr><th>Severity</th><th>Incident Title</th><th>Entity</th><th>Metric & Value</th><th>Status</th><th>Timestamp</th><th>Actions</th></tr>
+                </thead>
+                <tbody id="table-alerts-list"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- 9. Syslog Stream -->
+        <section id="tab-syslog" class="tab-pane">
+          <div class="panel">
+            <div class="panel-header">
+              <h3>RFC 5424 Structured Syslog Stream</h3>
+            </div>
+            <div class="panel-body">
+              <div id="syslog-feed" class="syslog-terminal"></div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <!-- Simulator Control Modal -->
+  <div id="modal-simulator" class="modal-backdrop hidden">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3>Virtual Network Lab Simulator Controls</h3>
+        <button id="btn-close-sim-modal" class="btn-close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p>Inject real-time anomalies into the virtual campus network:</p>
+        <div class="sim-actions-grid">
+          <button id="btn-sim-ddos" class="btn btn-danger">&#9889; Inject Volumetric DDoS Attack</button>
+          <button id="btn-sim-spike" class="btn btn-warning">&#128200; Trigger Core Bandwidth Spike</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/app.js"></script>
+  <script src="js/topology.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/flow_explorer.js"></script>
+  <script src="js/packet_inspector.js"></script>
+  <script src="js/device_manager.js"></script>
+  <script src="js/ipam_manager.js"></script>
+  <script src="js/config_manager.js"></script>
+  <script src="js/alert_center.js"></script>
+  <script src="js/simulator_control.js"></script>
+</body>
+</html>
