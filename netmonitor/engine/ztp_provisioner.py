@@ -12,6 +12,8 @@ from typing import Dict, Any, List, Optional
 
 
 class ZTPProvisioner:
+    DEFAULT_BOOT_PORT = 69  # TFTP port for initial kernel/image pull
+
     @staticmethod
     def generate_cisco_poap_script(target_hostname: str, mgmt_ip: str, mgmt_gateway: str) -> str:
         return f"""# Python POAP Script for {target_hostname}
