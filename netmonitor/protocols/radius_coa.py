@@ -21,6 +21,7 @@ class RADIUSCoAManager:
     CODE_DISCONNECT_ACK = 41
     CODE_COA_REQUEST = 43
     CODE_COA_ACK = 44
+    DEFAULT_COA_PORT = 3799
 
     @staticmethod
     def build_disconnect_request(
