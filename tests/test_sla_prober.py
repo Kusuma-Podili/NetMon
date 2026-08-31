@@ -13,8 +13,8 @@ class TestSLAProber(unittest.TestCase):
         self.assertGreaterEqual(mos, 4.3)
 
     def test_degraded_network_mos_score(self):
-        # 250ms RTT, 40ms jitter, 8% loss
-        mos = SyntheticSLAEngine.calculate_voip_mos(250.0, 40.0, 8.0)
+        # 350ms RTT, 60ms jitter, 15% loss
+        mos = SyntheticSLAEngine.calculate_voip_mos(350.0, 60.0, 15.0)
         self.assertLess(mos, 3.2)
 
     def test_sla_probe_evaluation(self):

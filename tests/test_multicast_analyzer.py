@@ -28,8 +28,8 @@ class TestMulticastAnalyzer(unittest.TestCase):
         self.assertNotIn("192.168.1.100", self.analyzer.get_active_groups().get("239.255.255.250", []))
 
     def test_igmp_v3_membership_report(self):
-        # IGMPv3 Report with 1 Group Record
-        hdr = struct.pack(">BBHH", 0x22, 0, 0, 1)
+        # IGMPv3 Report (8 bytes header: Type, Resv, Checksum, Resv, NumRecords)
+        hdr = struct.pack(">BBHHH", 0x22, 0, 0, 0, 1)
         rec = struct.pack(">BBH4s", 2, 0, 0, socket.inet_aton("224.0.1.1"))  # EXCLUDE mode, 0 sources
         payload = hdr + rec
 

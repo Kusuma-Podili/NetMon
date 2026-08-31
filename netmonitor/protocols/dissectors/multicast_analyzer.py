@@ -71,8 +71,8 @@ class MulticastAnalyzer:
         elif msg_type == 0x17:  # v2 Leave
             if group_ip in self.group_table and sender_ip in self.group_table[group_ip]:
                 self.group_table[group_ip].remove(sender_ip)
-        elif msg_type == 0x22 and len(payload) >= 12:  # v3 Report
-            num_records = struct.unpack(">H", payload[6:8])[0]
+        elif msg_type == 0x22 and len(payload) >= 8:  # v3 Report (RFC 3376)
+            num_records = struct.unpack(">H", payload[6:8])[0] if len(payload) >= 8 else 0
             offset = 8
             for _ in range(num_records):
                 if offset + 8 > len(payload):
