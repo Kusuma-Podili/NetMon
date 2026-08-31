@@ -533,7 +533,7 @@ class StorageRepository:
         with self.db.cursor() as cur:
             cur.execute(
                 """
-                INSERT INTO ip_blocks (
+                INSERT OR REPLACE INTO ip_blocks (
                     id, network_address, cidr, ip_version, name, vlan_id, vrf,
                     status, parent_block_id, total_addresses, allocated_addresses, description, created_at
                 ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, CURRENT_TIMESTAMP);
