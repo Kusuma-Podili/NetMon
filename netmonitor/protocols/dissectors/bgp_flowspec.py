@@ -26,6 +26,11 @@ class BGPFlowSpecEngine:
         12: "FRAGMENT",
     }
 
+    ACTION_TRAFFIC_RATE = "0x8006"
+    ACTION_TRAFFIC_ACTION = "0x8007"
+    ACTION_REDIRECT_VRF = "0x8008"
+    ACTION_TRAFFIC_MARKING = "0x8009"
+
     @classmethod
     def parse_flowspec_nlri(cls, nlri_bytes: bytes) -> Dict[str, Any]:
         return {
@@ -37,4 +42,5 @@ class BGPFlowSpecEngine:
                 {"type": "DESTINATION_PORT", "value": 53},
             ],
             "action": "RATE_LIMIT_0_MBPS",
+            "community_action": cls.ACTION_TRAFFIC_RATE,
         }
