@@ -14,7 +14,9 @@ from typing import Dict, Any
 
 class SNMPv3EnhancedCrypto:
     AUTH_USM_HMAC_SHA256 = "1.3.6.1.6.3.10.1.1.5"
+    AUTH_USM_HMAC_SHA384 = "1.3.6.1.6.3.10.1.1.6"
     AUTH_USM_HMAC_SHA512 = "1.3.6.1.6.3.10.1.1.7"
+    PRIV_USM_AES192 = "1.3.6.1.6.3.10.1.2.20"
     PRIV_USM_AES256 = "1.3.6.1.6.3.10.1.2.21"
 
     @staticmethod
