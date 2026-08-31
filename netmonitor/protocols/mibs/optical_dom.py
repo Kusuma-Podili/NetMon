@@ -12,6 +12,9 @@ from typing import Dict, Any, List
 
 
 class OpticalTransceiverTelemetry:
+    TX_POWER_WARNING_THRESHOLD_DBM = -10.0
+    RX_POWER_WARNING_THRESHOLD_DBM = -18.0
+
     @staticmethod
     def mw_to_dbm(mw: float) -> float:
         if mw <= 0.0001:
