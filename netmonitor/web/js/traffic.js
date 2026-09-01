@@ -125,7 +125,7 @@ window.TrafficModule = {
     ctx.clearRect(0, 0, w, h);
 
     // Grid lines
-    ctx.strokeStyle = 'rgba(255, 255, 255, 0.05)';
+    ctx.strokeStyle = '#e2e8f0';
     ctx.lineWidth = 1;
     for (let y = 40; y < h; y += 40) {
       ctx.beginPath();
@@ -136,9 +136,9 @@ window.TrafficModule = {
 
     const now = Date.now() / 1000;
 
-    // Line 1: Download (Blue)
+    // Line 1: Download (Enterprise Royal Blue)
     ctx.beginPath();
-    ctx.strokeStyle = '#388bfd';
+    ctx.strokeStyle = '#2563eb';
     ctx.lineWidth = 3;
     for (let x = 0; x <= w; x += 15) {
       const y = Math.sin(now + x * 0.02) * 45 + Math.cos(now * 0.8 + x * 0.01) * 20 + (h * 0.45);
@@ -147,9 +147,9 @@ window.TrafficModule = {
     }
     ctx.stroke();
 
-    // Line 2: Upload (Green)
+    // Line 2: Upload (Emerald Green)
     ctx.beginPath();
-    ctx.strokeStyle = '#3fb950';
+    ctx.strokeStyle = '#16a34a';
     ctx.lineWidth = 2.5;
     for (let x = 0; x <= w; x += 15) {
       const y = Math.sin(now * 1.3 + x * 0.025) * 30 + Math.cos(now * 0.6 + x * 0.015) * 15 + (h * 0.7);

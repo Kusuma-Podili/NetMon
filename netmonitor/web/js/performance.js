@@ -115,7 +115,7 @@ window.PerformanceModule = {
     ctx.clearRect(0, 0, w, h);
 
     // Grid
-    ctx.strokeStyle = 'rgba(255, 255, 255, 0.05)';
+    ctx.strokeStyle = '#e2e8f0';
     ctx.lineWidth = 1;
     for (let y = 30; y < h; y += 35) {
       ctx.beginPath();
@@ -126,9 +126,9 @@ window.PerformanceModule = {
 
     const time = Date.now() / 600;
 
-    // CPU Line (Purple)
+    // CPU Line (Royal Violet)
     ctx.beginPath();
-    ctx.strokeStyle = '#a371f7';
+    ctx.strokeStyle = '#7c3aed';
     ctx.lineWidth = 2.5;
     for (let x = 0; x <= w; x += 12) {
       const y = Math.sin(time + x * 0.04) * 20 + Math.cos(time * 0.7 + x * 0.02) * 10 + (h * 0.4);
@@ -137,9 +137,9 @@ window.PerformanceModule = {
     }
     ctx.stroke();
 
-    // Memory Line (Blue)
+    // Memory Line (Enterprise Blue)
     ctx.beginPath();
-    ctx.strokeStyle = '#388bfd';
+    ctx.strokeStyle = '#2563eb';
     ctx.lineWidth = 2.5;
     for (let x = 0; x <= w; x += 12) {
       const y = Math.sin(time * 0.8 + x * 0.03) * 15 + (h * 0.65);

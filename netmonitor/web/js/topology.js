@@ -110,10 +110,10 @@ window.TopologyModule = {
       line.setAttribute('y1', src.y);
       line.setAttribute('x2', tgt.x);
       line.setAttribute('y2', tgt.y);
-      line.setAttribute('stroke', isUp ? '#388bfd' : '#f85149');
+      line.setAttribute('stroke', isUp ? '#2563eb' : '#dc2626');
       line.setAttribute('stroke-width', isUp ? '2' : '2.5');
       line.setAttribute('stroke-dasharray', isUp ? 'none' : '4,4');
-      line.setAttribute('stroke-opacity', '0.65');
+      line.setAttribute('stroke-opacity', '0.6');
       gViewport.appendChild(line);
     });
 
@@ -128,17 +128,17 @@ window.TopologyModule = {
       const isServer = node.layer === 4 || (node.label && node.label.toLowerCase().includes('srv'));
       const radius = isCore ? 20 : (isServer ? 16 : 14);
 
-      // Outer glow circle
+      // Outer halo circle
       const halo = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
       halo.setAttribute('r', radius + 5);
-      halo.setAttribute('fill', isUp ? 'rgba(63, 185, 80, 0.15)' : 'rgba(248, 81, 73, 0.2)');
+      halo.setAttribute('fill', isUp ? 'rgba(22, 163, 74, 0.12)' : 'rgba(220, 38, 38, 0.12)');
       gNode.appendChild(halo);
 
       // Main Circle
       const circle = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
       circle.setAttribute('r', radius);
-      circle.setAttribute('fill', isCore ? '#8b5cf6' : (isServer ? '#06b6d4' : '#388bfd'));
-      circle.setAttribute('stroke', isUp ? '#3fb950' : '#f85149');
+      circle.setAttribute('fill', isCore ? '#7c3aed' : (isServer ? '#0284c7' : '#2563eb'));
+      circle.setAttribute('stroke', isUp ? '#16a34a' : '#dc2626');
       circle.setAttribute('stroke-width', '3');
       gNode.appendChild(circle);
 
@@ -146,15 +146,16 @@ window.TopologyModule = {
       const icon = document.createElementNS('http://www.w3.org/2000/svg', 'text');
       icon.setAttribute('text-anchor', 'middle');
       icon.setAttribute('dominant-baseline', 'central');
-      icon.setAttribute('font-size', '12px');
+      icon.setAttribute('font-size', '11px');
+      icon.setAttribute('fill', '#ffffff');
       icon.textContent = isCore ? '👑' : (isServer ? '💾' : '🔌');
       gNode.appendChild(icon);
 
       // Primary Device Name Label
       const textName = document.createElementNS('http://www.w3.org/2000/svg', 'text');
-      textName.setAttribute('y', radius + 16);
+      textName.setAttribute('y', radius + 15);
       textName.setAttribute('text-anchor', 'middle');
-      textName.setAttribute('fill', '#f0f6fc');
+      textName.setAttribute('fill', '#0f172a');
       textName.setAttribute('font-size', '11px');
       textName.setAttribute('font-weight', '700');
       textName.textContent = node.label ? node.label.split('.')[0] : 'Device';
@@ -162,9 +163,9 @@ window.TopologyModule = {
 
       // Sub IP Label
       const textIP = document.createElementNS('http://www.w3.org/2000/svg', 'text');
-      textIP.setAttribute('y', radius + 28);
+      textIP.setAttribute('y', radius + 27);
       textIP.setAttribute('text-anchor', 'middle');
-      textIP.setAttribute('fill', '#8b949e');
+      textIP.setAttribute('fill', '#64748b');
       textIP.setAttribute('font-size', '9.5px');
       textIP.setAttribute('font-family', 'var(--font-mono)');
       textIP.textContent = node.ip || '10.0.0.x';
