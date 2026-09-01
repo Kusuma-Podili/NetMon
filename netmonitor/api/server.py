@@ -38,7 +38,7 @@ class NetMonitorHTTPRequestHandler(BaseHTTPRequestHandler):
     static_dir: str = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "web"))
 
     def _send_json(self, status_code: int, data: Dict[str, Any]) -> None:
-        payload = json.dumps(data).encode("utf-8")
+        payload = json.dumps(data, default=str).encode("utf-8")
         self.send_response(status_code)
         self.send_header("Content-Type", "application/json; charset=utf-8")
         self.send_header("Content-Length", str(len(payload)))
