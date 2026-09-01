@@ -95,11 +95,11 @@ window.TrafficModule = {
     if (!container) return;
 
     const data = [
-      { name: 'Secure Web (HTTPS/TLS)', pct: 45, color: '#388bfd' },
-      { name: 'Database Queries (SQL)', pct: 25, color: '#39c5cf' },
-      { name: 'DNS & Name Resolution', pct: 15, color: '#3fb950' },
-      { name: 'Management & Monitoring', pct: 10, color: '#a371f7' },
-      { name: 'Other Network Traffic', pct: 5, color: '#6e7681' },
+      { name: 'Secure Web (HTTPS/TLS)', pct: 45, color: '#818cf8' },
+      { name: 'Database Queries (SQL)', pct: 25, color: '#38bdf8' },
+      { name: 'DNS & Name Resolution', pct: 15, color: '#4ade80' },
+      { name: 'Management & Monitoring', pct: 10, color: '#c084fc' },
+      { name: 'Other Network Traffic', pct: 5, color: '#a8a29e' },
     ];
 
     container.innerHTML = data.map((d) => `
@@ -125,7 +125,7 @@ window.TrafficModule = {
     ctx.clearRect(0, 0, w, h);
 
     // Grid lines
-    ctx.strokeStyle = '#e2e8f0';
+    ctx.strokeStyle = '#e8e3d8';
     ctx.lineWidth = 1;
     for (let y = 40; y < h; y += 40) {
       ctx.beginPath();
@@ -136,9 +136,9 @@ window.TrafficModule = {
 
     const now = Date.now() / 1000;
 
-    // Line 1: Download (Enterprise Royal Blue)
+    // Line 1: Download (Warm Sage Pine)
     ctx.beginPath();
-    ctx.strokeStyle = '#2563eb';
+    ctx.strokeStyle = '#3d5a52';
     ctx.lineWidth = 3;
     for (let x = 0; x <= w; x += 15) {
       const y = Math.sin(now + x * 0.02) * 45 + Math.cos(now * 0.8 + x * 0.01) * 20 + (h * 0.45);
@@ -147,9 +147,9 @@ window.TrafficModule = {
     }
     ctx.stroke();
 
-    // Line 2: Upload (Emerald Green)
+    // Line 2: Upload (Soft Mint)
     ctx.beginPath();
-    ctx.strokeStyle = '#16a34a';
+    ctx.strokeStyle = '#40916c';
     ctx.lineWidth = 2.5;
     for (let x = 0; x <= w; x += 15) {
       const y = Math.sin(now * 1.3 + x * 0.025) * 30 + Math.cos(now * 0.6 + x * 0.015) * 15 + (h * 0.7);

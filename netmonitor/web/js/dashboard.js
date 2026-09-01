@@ -112,7 +112,7 @@ window.DashboardModule = {
     ctx.clearRect(0, 0, w, h);
 
     // Grid
-    ctx.strokeStyle = '#e2e8f0';
+    ctx.strokeStyle = '#e8e3d8';
     ctx.lineWidth = 1;
     for (let y = 30; y < h; y += 30) {
       ctx.beginPath();
@@ -121,10 +121,10 @@ window.DashboardModule = {
       ctx.stroke();
     }
 
-    // Animated Smooth Bandwidth Line
+    // Animated Smooth Bandwidth Line (Warm Sage Pine)
     const time = Date.now() / 800;
     ctx.beginPath();
-    ctx.strokeStyle = '#2563eb';
+    ctx.strokeStyle = '#3d5a52';
     ctx.lineWidth = 2.5;
 
     for (let x = 0; x <= w; x += 10) {
@@ -134,12 +134,12 @@ window.DashboardModule = {
     }
     ctx.stroke();
 
-    // Fill Gradient
+    // Fill Gradient (Soft Sage)
     ctx.lineTo(w, h);
     ctx.lineTo(0, h);
     const grad = ctx.createLinearGradient(0, 0, 0, h);
-    grad.addColorStop(0, 'rgba(37, 99, 235, 0.12)');
-    grad.addColorStop(1, 'rgba(37, 99, 235, 0.0)');
+    grad.addColorStop(0, 'rgba(61, 90, 82, 0.14)');
+    grad.addColorStop(1, 'rgba(61, 90, 82, 0.0)');
     ctx.fillStyle = grad;
     ctx.fill();
   },

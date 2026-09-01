@@ -110,14 +110,14 @@ window.TopologyModule = {
       line.setAttribute('y1', src.y);
       line.setAttribute('x2', tgt.x);
       line.setAttribute('y2', tgt.y);
-      line.setAttribute('stroke', isUp ? '#2563eb' : '#dc2626');
+      line.setAttribute('stroke', isUp ? '#94a3b8' : '#f43f5e');
       line.setAttribute('stroke-width', isUp ? '2' : '2.5');
       line.setAttribute('stroke-dasharray', isUp ? 'none' : '4,4');
-      line.setAttribute('stroke-opacity', '0.6');
+      line.setAttribute('stroke-opacity', '0.7');
       gViewport.appendChild(line);
     });
 
-    // 2. Draw Nodes
+    // 2. Draw Nodes (Pastel Accents)
     (this.graphData.nodes || []).forEach((node) => {
       const gNode = document.createElementNS('http://www.w3.org/2000/svg', 'g');
       gNode.setAttribute('transform', `translate(${node.x}, ${node.y})`);
@@ -128,18 +128,18 @@ window.TopologyModule = {
       const isServer = node.layer === 4 || (node.label && node.label.toLowerCase().includes('srv'));
       const radius = isCore ? 20 : (isServer ? 16 : 14);
 
-      // Outer halo circle
+      // Outer pastel halo
       const halo = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
       halo.setAttribute('r', radius + 5);
-      halo.setAttribute('fill', isUp ? 'rgba(22, 163, 74, 0.12)' : 'rgba(220, 38, 38, 0.12)');
+      halo.setAttribute('fill', isUp ? 'rgba(64, 145, 108, 0.18)' : 'rgba(225, 29, 72, 0.18)');
       gNode.appendChild(halo);
 
-      // Main Circle
+      // Main Circle (Pastel tones)
       const circle = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
       circle.setAttribute('r', radius);
-      circle.setAttribute('fill', isCore ? '#7c3aed' : (isServer ? '#0284c7' : '#2563eb'));
-      circle.setAttribute('stroke', isUp ? '#16a34a' : '#dc2626');
-      circle.setAttribute('stroke-width', '3');
+      circle.setAttribute('fill', isCore ? '#c4b5fd' : (isServer ? '#7dd3fc' : '#86efac'));
+      circle.setAttribute('stroke', isUp ? '#2d6a4f' : '#be123c');
+      circle.setAttribute('stroke-width', '2.5');
       gNode.appendChild(circle);
 
       // Icon symbol inside node
@@ -147,25 +147,25 @@ window.TopologyModule = {
       icon.setAttribute('text-anchor', 'middle');
       icon.setAttribute('dominant-baseline', 'central');
       icon.setAttribute('font-size', '11px');
-      icon.setAttribute('fill', '#ffffff');
+      icon.setAttribute('fill', '#1f2937');
       icon.textContent = isCore ? '👑' : (isServer ? '💾' : '🔌');
       gNode.appendChild(icon);
 
-      // Primary Device Name Label
+      // Primary Device Name Label (Warm Dark Espresso)
       const textName = document.createElementNS('http://www.w3.org/2000/svg', 'text');
       textName.setAttribute('y', radius + 15);
       textName.setAttribute('text-anchor', 'middle');
-      textName.setAttribute('fill', '#0f172a');
+      textName.setAttribute('fill', '#2d2a26');
       textName.setAttribute('font-size', '11px');
       textName.setAttribute('font-weight', '700');
       textName.textContent = node.label ? node.label.split('.')[0] : 'Device';
       gNode.appendChild(textName);
 
-      // Sub IP Label
+      // Sub IP Label (Warm Stone)
       const textIP = document.createElementNS('http://www.w3.org/2000/svg', 'text');
       textIP.setAttribute('y', radius + 27);
       textIP.setAttribute('text-anchor', 'middle');
-      textIP.setAttribute('fill', '#64748b');
+      textIP.setAttribute('fill', '#78716c');
       textIP.setAttribute('font-size', '9.5px');
       textIP.setAttribute('font-family', 'var(--font-mono)');
       textIP.textContent = node.ip || '10.0.0.x';
