@@ -1,99 +1,207 @@
 /**
- * NetMonitor Interactive Network Topology Graph Module
+ * NetMonitor – Simple, Human-Friendly Network Map (Topology) Module
  */
 
 window.TopologyModule = {
-  svg: null,
   graphData: { nodes: [], links: [] },
+  zoomLevel: 1.0,
   selectedNode: null,
 
+  init() {
+    this.bindControls();
+  },
+
+  bindControls() {
+    const btnRefresh = document.getElementById('btn-map-refresh');
+    const btnZoomIn = document.getElementById('btn-map-zoom-in');
+    const btnZoomOut = document.getElementById('btn-map-zoom-out');
+    const btnReset = document.getElementById('btn-map-reset');
+    const btnCloseCard = document.getElementById('btn-close-map-card');
+    const btnCardDetails = document.getElementById('btn-map-card-details');
+
+    if (btnRefresh) btnRefresh.addEventListener('click', () => this.refresh());
+    if (btnZoomIn) {
+      btnZoomIn.addEventListener('click', () => {
+        this.zoomLevel = Math.min(2.0, this.zoomLevel + 0.2);
+        this.applyZoom();
+      });
+    }
+    if (btnZoomOut) {
+      btnZoomOut.addEventListener('click', () => {
+        this.zoomLevel = Math.max(0.5, this.zoomLevel - 0.2);
+        this.applyZoom();
+      });
+    }
+    if (btnReset) {
+      btnReset.addEventListener('click', () => {
+        this.zoomLevel = 1.0;
+        this.applyZoom();
+      });
+    }
+    if (btnCloseCard) {
+      btnCloseCard.addEventListener('click', () => {
+        const card = document.getElementById('map-floating-card');
+        if (card) card.classList.add('hidden');
+      });
+    }
+    if (btnCardDetails) {
+      btnCardDetails.addEventListener('click', () => {
+        if (this.selectedNode && window.DeviceModule) {
+          DeviceModule.openDetailsModal(this.selectedNode.id);
+        }
+      });
+    }
+  },
+
   async refresh() {
+    const loading = document.getElementById('map-loading-indicator');
+    if (loading) loading.classList.remove('hidden');
+
     try {
       const resp = await NetMonitorApp.apiGet('/api/v1/topology/graph');
-      if (resp.success) {
+      if (resp && resp.success && resp.data) {
         this.graphData = resp.data;
         this.render();
       }
     } catch (e) {
-      console.error('Topology fetch failed:', e);
+      console.warn('Topology fetch error:', e);
+    } finally {
+      if (loading) loading.classList.add('hidden');
+    }
+  },
+
+  applyZoom() {
+    const svg = document.getElementById('interactive-network-svg');
+    if (!svg) return;
+    const g = svg.querySelector('g.viewport-group');
+    if (g) {
+      g.setAttribute('transform', `scale(${this.zoomLevel})`);
     }
   },
 
   render() {
-    const svg = document.getElementById('topology-svg');
+    const svg = document.getElementById('interactive-network-svg');
     if (!svg) return;
-    svg.innerHTML = ''; // Clear canvas
+    svg.innerHTML = '';
 
-    const width = svg.clientWidth || 1000;
+    const width = svg.clientWidth || 950;
     const height = 600;
 
-    // 1. Draw Links
-    this.graphData.links.forEach((link) => {
-      const srcNode = this.graphData.nodes.find((n) => n.id === link.source);
-      const tgtNode = this.graphData.nodes.find((n) => n.id === link.target);
-      if (!srcNode || !tgtNode) return;
+    // Viewport Group for Zooming & Panning
+    const gViewport = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+    gViewport.setAttribute('class', 'viewport-group');
+    gViewport.setAttribute('transform', `scale(${this.zoomLevel})`);
+    svg.appendChild(gViewport);
 
+    if (!this.graphData.nodes || this.graphData.nodes.length === 0) {
+      this.refresh();
+      return;
+    }
+
+    // 1. Draw Links
+    (this.graphData.links || []).forEach((link) => {
+      const src = this.graphData.nodes.find((n) => n.id === link.source);
+      const tgt = this.graphData.nodes.find((n) => n.id === link.target);
+      if (!src || !tgt) return;
+
+      const isUp = link.status === 'UP';
       const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
-      line.setAttribute('x1', srcNode.x);
-      line.setAttribute('y1', srcNode.y);
-      line.setAttribute('x2', tgtNode.x);
-      line.setAttribute('y2', tgtNode.y);
-      line.setAttribute('stroke', link.status === 'UP' ? '#3b82f6' : '#ef4444');
-      line.setAttribute('stroke-width', link.speed >= 100000000000 ? '3.5' : (link.speed >= 40000000000 ? '2.5' : '1.5'));
-      line.setAttribute('stroke-opacity', '0.6');
-      svg.appendChild(line);
+      line.setAttribute('x1', src.x);
+      line.setAttribute('y1', src.y);
+      line.setAttribute('x2', tgt.x);
+      line.setAttribute('y2', tgt.y);
+      line.setAttribute('stroke', isUp ? '#388bfd' : '#f85149');
+      line.setAttribute('stroke-width', isUp ? '2' : '2.5');
+      line.setAttribute('stroke-dasharray', isUp ? 'none' : '4,4');
+      line.setAttribute('stroke-opacity', '0.65');
+      gViewport.appendChild(line);
     });
 
     // 2. Draw Nodes
-    this.graphData.nodes.forEach((node) => {
-      const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
-      g.setAttribute('transform', `translate(${node.x}, ${node.y})`);
-      g.style.cursor = 'pointer';
+    (this.graphData.nodes || []).forEach((node) => {
+      const gNode = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+      gNode.setAttribute('transform', `translate(${node.x}, ${node.y})`);
+      gNode.style.cursor = 'pointer';
 
-      // Node circle
+      const isUp = node.status === 'UP';
+      const isCore = node.layer === 3 || (node.label && node.label.toLowerCase().includes('core'));
+      const isServer = node.layer === 4 || (node.label && node.label.toLowerCase().includes('srv'));
+      const radius = isCore ? 20 : (isServer ? 16 : 14);
+
+      // Outer glow circle
+      const halo = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+      halo.setAttribute('r', radius + 5);
+      halo.setAttribute('fill', isUp ? 'rgba(63, 185, 80, 0.15)' : 'rgba(248, 81, 73, 0.2)');
+      gNode.appendChild(halo);
+
+      // Main Circle
       const circle = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
-      circle.setAttribute('r', node.layer === 3 ? '18' : (node.layer === 2 ? '14' : '11'));
-      circle.setAttribute('fill', node.layer === 3 ? '#8b5cf6' : (node.layer === 2 ? '#3b82f6' : (node.layer === 4 ? '#f59e0b' : '#06b6d4')));
-      circle.setAttribute('stroke', node.status === 'UP' ? '#10b981' : '#ef4444');
-      circle.setAttribute('stroke-width', '2.5');
+      circle.setAttribute('r', radius);
+      circle.setAttribute('fill', isCore ? '#8b5cf6' : (isServer ? '#06b6d4' : '#388bfd'));
+      circle.setAttribute('stroke', isUp ? '#3fb950' : '#f85149');
+      circle.setAttribute('stroke-width', '3');
+      gNode.appendChild(circle);
 
-      // Label text
-      const text = document.createElementNS('http://www.w3.org/2000/svg', 'text');
-      text.setAttribute('y', 28);
-      text.setAttribute('text-anchor', 'middle');
-      text.setAttribute('fill', '#f9fafb');
-      text.setAttribute('font-size', '11px');
-      text.setAttribute('font-family', 'var(--font-mono)');
-      text.textContent = node.label.split('.')[0];
+      // Icon symbol inside node
+      const icon = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+      icon.setAttribute('text-anchor', 'middle');
+      icon.setAttribute('dominant-baseline', 'central');
+      icon.setAttribute('font-size', '12px');
+      icon.textContent = isCore ? '👑' : (isServer ? '💾' : '🔌');
+      gNode.appendChild(icon);
 
-      g.appendChild(circle);
-      g.appendChild(text);
+      // Primary Device Name Label
+      const textName = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+      textName.setAttribute('y', radius + 16);
+      textName.setAttribute('text-anchor', 'middle');
+      textName.setAttribute('fill', '#f0f6fc');
+      textName.setAttribute('font-size', '11px');
+      textName.setAttribute('font-weight', '700');
+      textName.textContent = node.label ? node.label.split('.')[0] : 'Device';
+      gNode.appendChild(textName);
 
-      g.addEventListener('click', () => this.showNodeDetails(node));
-      svg.appendChild(g);
+      // Sub IP Label
+      const textIP = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+      textIP.setAttribute('y', radius + 28);
+      textIP.setAttribute('text-anchor', 'middle');
+      textIP.setAttribute('fill', '#8b949e');
+      textIP.setAttribute('font-size', '9.5px');
+      textIP.setAttribute('font-family', 'var(--font-mono)');
+      textIP.textContent = node.ip || '10.0.0.x';
+      gNode.appendChild(textIP);
+
+      // Click Event -> Show Floating Card
+      gNode.addEventListener('click', (e) => {
+        e.stopPropagation();
+        this.showFloatingCard(node);
+      });
+
+      gViewport.appendChild(gNode);
     });
   },
 
-  showNodeDetails(node) {
-    const card = document.getElementById('topo-details-card');
-    const title = document.getElementById('topo-card-title');
-    const body = document.getElementById('topo-card-body');
-    const btnClose = document.getElementById('btn-close-topo-card');
+  showFloatingCard(node) {
+    this.selectedNode = node;
+    const card = document.getElementById('map-floating-card');
+    const nameEl = document.getElementById('map-card-name');
+    const bodyEl = document.getElementById('map-card-body');
 
-    if (!card || !body) return;
-    title.textContent = node.label;
-    body.innerHTML = `
-      <p><strong>IP Address:</strong> ${node.ip}</p>
-      <p><strong>Device Type:</strong> <span class="badge badge-info">${node.type}</span></p>
-      <p><strong>Network Layer:</strong> Layer ${node.layer}</p>
-      <p><strong>Status:</strong> <span class="badge ${node.status === 'UP' ? 'badge-success' : 'badge-danger'}">${node.status}</span></p>
-      <p><strong>CPU Load:</strong> ${node.cpu.toFixed(1)}%</p>
-      <p><strong>Memory Load:</strong> ${node.memory.toFixed(1)}%</p>
+    if (!card || !bodyEl) return;
+
+    const isUp = node.status === 'UP';
+    nameEl.textContent = node.label || 'Device Details';
+    bodyEl.innerHTML = `
+      <div><strong>Status:</strong> <span class="status-badge ${isUp ? 'green' : 'red'}">${isUp ? '🟢 Online' : '🔴 Offline'}</span></div>
+      <div><strong>IP Address:</strong> <span class="ip-tag">${node.ip || '10.0.0.1'}</span></div>
+      <div><strong>Device Type:</strong> <span class="badge badge-info">${node.type || 'Router'}</span></div>
+      <div><strong>Processor Load:</strong> ${(node.cpu || 20).toFixed(1)}%</div>
+      <div><strong>Memory Load:</strong> ${(node.memory || 35).toFixed(1)}%</div>
     `;
-    card.classList.remove('hidden');
 
-    if (btnClose) {
-      btnClose.onclick = () => card.classList.add('hidden');
-    }
+    card.classList.remove('hidden');
   },
 };
+
+document.addEventListener('DOMContentLoaded', () => {
+  TopologyModule.init();
+});

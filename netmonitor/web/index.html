@@ -3,317 +3,949 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NetMonitor – Enterprise Network Monitoring & Management</title>
+  <title>NetMonitor – Simple & Modern Network Monitoring</title>
   <link rel="stylesheet" href="css/style.css">
-  <!-- Fonts & Icons -->
+  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body class="dark-theme">
   <div id="app" class="app-layout">
-    <!-- Sidebar Navigation -->
-    <aside class="sidebar">
+    
+    <!-- Mobile Header Bar -->
+    <div class="mobile-nav-bar">
+      <button id="btn-toggle-sidebar" class="btn-icon" aria-label="Toggle Menu">
+        <span>☰</span>
+      </button>
+      <div class="brand-mobile">
+        <span class="logo-dot"></span>
+        <strong>NetMonitor</strong>
+      </div>
+      <div class="status-pill-mobile" id="mobile-network-status">
+        <span class="status-dot green"></span> Normal
+      </div>
+    </div>
+
+    <!-- 1. Left Sidebar Navigation -->
+    <aside id="sidebar" class="sidebar">
       <div class="brand">
-        <div class="logo-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <div class="logo-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="12" cy="12" r="3"></circle>
             <path d="M3 12h3m12 0h3M12 3v3m0 12v3"></path>
             <path d="M5.6 5.6l2.1 2.1m8.6 8.6l2.1 2.1M5.6 18.4l2.1-2.1m8.6-8.6l2.1-2.1"></path>
           </svg>
         </div>
-        <div class="brand-text">
+        <div class="brand-info">
           <h2>NetMonitor</h2>
-          <span class="version-tag">ENTERPRISE v2.4</span>
+          <span class="badge-sub">Enterprise Edition</span>
         </div>
       </div>
 
+      <!-- Navigation Menu -->
       <nav class="nav-menu">
-        <button class="nav-item active" data-tab="tab-dashboard">
-          <span class="nav-icon">&#128202;</span> Dashboard
+        <button class="nav-item active" data-page="page-dashboard">
+          <span class="nav-icon">🏠</span>
+          <span class="nav-label">Dashboard</span>
         </button>
-        <button class="nav-item" data-tab="tab-topology">
-          <span class="nav-icon">&#128376;</span> Network Topology
+        <button class="nav-item" data-page="page-devices">
+          <span class="nav-icon">🖥️</span>
+          <span class="nav-label">All Devices</span>
+          <span id="nav-badge-devices" class="nav-counter">15</span>
         </button>
-        <button class="nav-item" data-tab="tab-flows">
-          <span class="nav-icon">&#128256;</span> Flow Analytics
+        <button class="nav-item" data-page="page-map">
+          <span class="nav-icon">🌐</span>
+          <span class="nav-label">Network Map</span>
         </button>
-        <button class="nav-item" data-tab="tab-packets">
-          <span class="nav-icon">&#128269;</span> Packet Inspector
+        <button class="nav-item" data-page="page-traffic">
+          <span class="nav-icon">📊</span>
+          <span class="nav-label">Network Traffic</span>
         </button>
-        <button class="nav-item" data-tab="tab-devices">
-          <span class="nav-icon">&#128187;</span> Device CMDB
+        <button class="nav-item" data-page="page-alerts">
+          <span class="nav-icon">🚨</span>
+          <span class="nav-label">Alerts</span>
+          <span id="nav-badge-alerts" class="nav-counter danger">0</span>
         </button>
-        <button class="nav-item" data-tab="tab-ipam">
-          <span class="nav-icon">&#128203;</span> IPAM & Subnets
+        <button class="nav-item" data-page="page-ipam">
+          <span class="nav-icon">📍</span>
+          <span class="nav-label">IP Addresses</span>
         </button>
-        <button class="nav-item" data-tab="tab-configs">
-          <span class="nav-icon">&#128221;</span> Config Drift & Diff
+        <button class="nav-item" data-page="page-performance">
+          <span class="nav-icon">📈</span>
+          <span class="nav-label">Performance</span>
         </button>
-        <button class="nav-item" data-tab="tab-alerts">
-          <span class="nav-icon">&#9888;</span> Alert Center
-          <span id="badge-alert-count" class="badge badge-danger">0</span>
-        </button>
-        <button class="nav-item" data-tab="tab-syslog">
-          <span class="nav-icon">&#128196;</span> Syslog Stream
+        <button class="nav-item" data-page="page-settings">
+          <span class="nav-icon">⚙️</span>
+          <span class="nav-label">Settings</span>
         </button>
       </nav>
 
+      <!-- Sidebar Footer Status -->
       <div class="sidebar-footer">
-        <div class="status-indicator">
-          <span class="pulse-dot"></span>
-          <span id="system-status-text">Connected to Core</span>
+        <div class="demo-tag">
+          <span class="pulse-indicator"></span>
+          <span id="sidebar-status-text">Demo Network Active</span>
         </div>
+        <div class="last-sync-label" id="sidebar-sync-time">Updated just now</div>
       </div>
     </aside>
 
-    <!-- Main Content Area -->
+    <!-- 2. Main Application Workspace -->
     <main class="main-content">
-      <!-- Top Header -->
-      <header class="top-header">
-        <div class="header-left">
-          <h1 id="page-title">Executive Dashboard</h1>
-          <span id="refresh-status" class="last-sync">Auto-sync: 5s</span>
+      
+      <!-- Top Action Bar -->
+      <header class="top-bar">
+        <div class="header-titles">
+          <h1 id="main-header-title">Network Overview</h1>
+          <p id="main-header-subtitle">Here is the current status of your network.</p>
         </div>
-        <div class="header-right">
-          <button id="btn-trigger-simulator" class="btn btn-outline">&#9881; Simulator Controls</button>
-          <div class="user-profile">
-            <span class="user-avatar">&#128100;</span>
-            <span class="user-name">Administrator</span>
+        <div class="header-actions">
+          <button id="btn-quick-refresh" class="btn btn-secondary" title="Check network status right now">
+            <span>🔄 Refresh</span>
+          </button>
+          <div class="system-health-badge" id="system-health-pill">
+            <span class="status-dot green"></span>
+            <span id="system-health-label">System Healthy</span>
           </div>
         </div>
       </header>
 
-      <!-- View Containers -->
-      <div class="content-body">
-        <!-- 1. Executive Dashboard -->
-        <section id="tab-dashboard" class="tab-pane active">
-          <div class="metrics-grid">
-            <div class="kpi-card">
-              <div class="kpi-title">Total Network Devices</div>
-              <div class="kpi-value" id="kpi-total-devices">0</div>
-              <div class="kpi-sub" id="kpi-devices-up"><span class="badge badge-success">0 UP</span> <span class="badge badge-danger">0 DOWN</span></div>
+      <!-- Global Notification Toast / Banner Container -->
+      <div id="toast-container" class="toast-container"></div>
+
+      <!-- Page Containers -->
+      <div class="page-viewport">
+
+        <!-- ===================================================================
+             PAGE 1: DASHBOARD (HOME)
+             =================================================================== -->
+        <section id="page-dashboard" class="page-view active">
+          
+          <!-- Demo Network Banner -->
+          <div class="demo-banner">
+            <div class="demo-banner-icon">ℹ️</div>
+            <div class="demo-banner-content">
+              <strong>Demo Network is running</strong>
+              <p>15 simulated devices (routers, switches, servers) are active and sending live network activity.</p>
             </div>
-            <div class="kpi-card">
-              <div class="kpi-title">Average Core CPU Load</div>
-              <div class="kpi-value" id="kpi-avg-cpu">0.0%</div>
-              <div class="progress-bar"><div id="kpi-cpu-bar" class="progress-fill" style="width: 0%;"></div></div>
+            <button class="btn btn-sm btn-outline" onclick="NetMonitorApp.showPage('page-settings')">Simulator Controls</button>
+          </div>
+
+          <!-- 4 Main Summary Cards -->
+          <div class="summary-cards-grid">
+            <!-- Card 1: Total Devices -->
+            <div class="card summary-card">
+              <div class="card-top">
+                <span class="card-label">Total Devices</span>
+                <span class="card-icon blue">🖥️</span>
+              </div>
+              <div class="card-value" id="card-total-devices">15</div>
+              <div class="card-subtitle">Devices being monitored</div>
+              <button class="btn btn-card" onclick="NetMonitorApp.showDevicesWithFilter('all')">View Devices →</button>
             </div>
-            <div class="kpi-card">
-              <div class="kpi-title">Average Memory Load</div>
-              <div class="kpi-value" id="kpi-avg-mem">0.0%</div>
-              <div class="progress-bar"><div id="kpi-mem-bar" class="progress-fill" style="width: 0%;"></div></div>
+
+            <!-- Card 2: Online Devices -->
+            <div class="card summary-card border-green">
+              <div class="card-top">
+                <span class="card-label">Online</span>
+                <span class="card-icon green">🟢</span>
+              </div>
+              <div class="card-value text-green" id="card-online-devices">13</div>
+              <div class="card-subtitle">Working normally</div>
+              <button class="btn btn-card text-green" onclick="NetMonitorApp.showDevicesWithFilter('online')">View Online →</button>
             </div>
-            <div class="kpi-card">
-              <div class="kpi-title">Active Security / Network Alerts</div>
-              <div class="kpi-value text-danger" id="kpi-active-alerts">0</div>
-              <div class="kpi-sub" id="kpi-critical-alerts">0 Critical Incidents</div>
+
+            <!-- Card 3: Offline Devices -->
+            <div class="card summary-card border-red">
+              <div class="card-top">
+                <span class="card-label">Offline</span>
+                <span class="card-icon red">🔴</span>
+              </div>
+              <div class="card-value text-red" id="card-offline-devices">1</div>
+              <div class="card-subtitle">Devices not responding</div>
+              <button class="btn btn-card text-red" onclick="NetMonitorApp.showDevicesWithFilter('offline')">View Offline →</button>
+            </div>
+
+            <!-- Card 4: Problems -->
+            <div class="card summary-card border-amber">
+              <div class="card-top">
+                <span class="card-label">Problems</span>
+                <span class="card-icon amber">⚠️</span>
+              </div>
+              <div class="card-value text-amber" id="card-problem-devices">1</div>
+              <div class="card-subtitle">Needs attention</div>
+              <button class="btn btn-card text-amber" onclick="NetMonitorApp.showPage('page-alerts')">View Problems →</button>
             </div>
           </div>
 
-          <div class="dashboard-split-view">
-            <div class="panel">
+          <!-- Split Dashboard Panels -->
+          <div class="dashboard-grid-two">
+            
+            <!-- Urgent Problems / Alerts -->
+            <div class="card panel-card">
               <div class="panel-header">
-                <h3>Real-time Interface Throughput (Top Links)</h3>
+                <div>
+                  <h3>🚨 Urgent Problems & Alerts</h3>
+                  <p class="panel-subtitle">Items that require administrator attention</p>
+                </div>
+                <button class="btn btn-sm btn-ghost" onclick="NetMonitorApp.showPage('page-alerts')">View All Alerts</button>
               </div>
               <div class="panel-body">
-                <canvas id="chart-throughput" width="600" height="240"></canvas>
+                <div id="home-urgent-alerts-list" class="simple-alert-list">
+                  <div class="loading-spinner">Loading recent alerts...</div>
+                </div>
               </div>
             </div>
-            <div class="panel">
+
+            <!-- Quick Traffic Overview -->
+            <div class="card panel-card">
               <div class="panel-header">
-                <h3>Active Incidents & Alerts</h3>
+                <div>
+                  <h3>📊 Network Traffic Overview</h3>
+                  <p class="panel-subtitle">Current data moving through your network</p>
+                </div>
+                <button class="btn btn-sm btn-ghost" onclick="NetMonitorApp.showPage('page-traffic')">Full Traffic View</button>
               </div>
               <div class="panel-body">
-                <div id="dashboard-recent-alerts" class="alert-list-container">
-                  <div class="empty-state">No active incidents. Network is healthy.</div>
+                <div class="traffic-mini-metrics">
+                  <div class="mini-stat">
+                    <span class="mini-stat-label">Data Coming In</span>
+                    <span class="mini-stat-val" id="mini-stat-in">124.5 MB/s</span>
+                  </div>
+                  <div class="mini-stat">
+                    <span class="mini-stat-label">Data Going Out</span>
+                    <span class="mini-stat-val" id="mini-stat-out">82.3 MB/s</span>
+                  </div>
+                  <div class="mini-stat">
+                    <span class="mini-stat-label">Active Connections</span>
+                    <span class="mini-stat-val" id="mini-stat-conn">342</span>
+                  </div>
+                </div>
+                <div class="chart-canvas-box">
+                  <canvas id="home-traffic-canvas" width="500" height="150"></canvas>
                 </div>
               </div>
             </div>
           </div>
+
+          <!-- Bottom Section: Mini Network Map + Recent Activity -->
+          <div class="dashboard-grid-two">
+            
+            <!-- Network Connection Snapshot -->
+            <div class="card panel-card">
+              <div class="panel-header">
+                <div>
+                  <h3>🌐 Network Map Snapshot</h3>
+                  <p class="panel-subtitle">How your main devices are connected</p>
+                </div>
+                <button class="btn btn-sm btn-ghost" onclick="NetMonitorApp.showPage('page-map')">Open Interactive Map</button>
+              </div>
+              <div class="panel-body">
+                <div class="mini-map-tree" id="home-mini-map-tree">
+                  <!-- Simplified visual tree -->
+                  <div class="tree-node tree-cloud">☁️ Internet Gateway</div>
+                  <div class="tree-line">↓</div>
+                  <div class="tree-node tree-router">🟢 Core Router <span class="ip-tag">10.0.0.1</span></div>
+                  <div class="tree-line">↓</div>
+                  <div class="tree-node tree-fw">🟢 Main Firewall <span class="ip-tag">10.0.0.2</span></div>
+                  <div class="tree-line">↓</div>
+                  <div class="tree-node tree-switch">🟢 Core Switch <span class="ip-tag">10.0.0.3</span></div>
+                  <div class="tree-branches">
+                    <div class="tree-branch-item">🟢 Access Switch 1</div>
+                    <div class="tree-branch-item">🔴 Access Switch 2 (Check)</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Recent Network Activity Feed -->
+            <div class="card panel-card">
+              <div class="panel-header">
+                <div>
+                  <h3>📝 Recent Network Activity</h3>
+                  <p class="panel-subtitle">Latest events and status changes</p>
+                </div>
+                <button class="btn btn-sm btn-ghost" onclick="DeviceModule.refresh()">Refresh</button>
+              </div>
+              <div class="panel-body">
+                <div id="home-activity-feed" class="activity-feed-list">
+                  <div class="activity-item">
+                    <span class="activity-time">Just now</span>
+                    <span class="activity-device">Core Router</span>
+                    <span class="status-badge green">Normal</span>
+                    <span class="activity-desc">Operating normally. Latency 1.2ms.</span>
+                  </div>
+                  <div class="activity-item">
+                    <span class="activity-time">5m ago</span>
+                    <span class="activity-device">Distribution Switch 2</span>
+                    <span class="status-badge amber">High Traffic</span>
+                    <span class="activity-desc">Network usage reached 84%.</span>
+                  </div>
+                  <div class="activity-item">
+                    <span class="activity-time">12m ago</span>
+                    <span class="activity-device">Branch Router 02</span>
+                    <span class="status-badge red">Offline</span>
+                    <span class="activity-desc">Device stopped responding to ping.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
         </section>
 
-        <!-- 2. Network Topology -->
-        <section id="tab-topology" class="tab-pane">
-          <div class="topology-toolbar">
-            <div class="toolbar-group">
-              <label>Layout Mode:</label>
-              <select id="topo-layout-select" class="form-select">
-                <option value="hierarchical">Hierarchical (Core -> Dist -> Access)</option>
-                <option value="force">Force Directed Physics</option>
+        <!-- ===================================================================
+             PAGE 2: ALL DEVICES
+             =================================================================== -->
+        <section id="page-devices" class="page-view">
+          
+          <div class="page-intro-header">
+            <div>
+              <h2>All Devices</h2>
+              <p class="text-muted">View and manage all devices connected to your network.</p>
+            </div>
+            <div class="intro-actions">
+              <button id="btn-open-add-device" class="btn btn-primary">➕ Add Device</button>
+              <button id="btn-refresh-devices" class="btn btn-secondary">🔄 Refresh</button>
+            </div>
+          </div>
+
+          <!-- Filter and Search Toolbar -->
+          <div class="toolbar-card card">
+            <div class="filters-group">
+              <span class="filter-label">Filter:</span>
+              <button class="btn btn-filter active" data-filter="all">📋 All Devices (<span id="count-filter-all">15</span>)</button>
+              <button class="btn btn-filter" data-filter="online">🟢 Online (<span id="count-filter-online">13</span>)</button>
+              <button class="btn btn-filter" data-filter="offline">🔴 Offline (<span id="count-filter-offline">1</span>)</button>
+              <button class="btn btn-filter" data-filter="problems">⚠️ Problems (<span id="count-filter-problems">1</span>)</button>
+            </div>
+            <div class="search-box">
+              <span class="search-icon">🔍</span>
+              <input type="text" id="device-search-input" class="form-input search-input" placeholder="Search devices by name, IP address, type, location...">
+              <button id="btn-clear-search" class="btn-clear hidden">&times;</button>
+            </div>
+          </div>
+
+          <!-- Devices Table Card -->
+          <div class="card table-card">
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Status</th>
+                    <th>Device Name</th>
+                    <th>Type</th>
+                    <th>IP Address</th>
+                    <th>Location</th>
+                    <th>Health <span class="help-tooltip" title="Current operational health based on CPU, memory, and packet response">ℹ️</span></th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="table-all-devices-body">
+                  <tr><td colspan="7" class="loading-row">Loading devices...</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- ===================================================================
+             PAGE 3: NETWORK MAP
+             =================================================================== -->
+        <section id="page-map" class="page-view">
+          
+          <div class="page-intro-header">
+            <div>
+              <h2>Network Map</h2>
+              <p class="text-muted">See how your devices are connected.</p>
+            </div>
+            <div class="map-controls">
+              <button id="btn-map-refresh" class="btn btn-secondary">🔄 Refresh Map</button>
+              <button id="btn-map-zoom-in" class="btn btn-secondary" title="Zoom in">🔍 Zoom In</button>
+              <button id="btn-map-zoom-out" class="btn btn-secondary" title="Zoom out">🔍 Zoom Out</button>
+              <button id="btn-map-reset" class="btn btn-secondary" title="Reset view">🏠 Reset View</button>
+            </div>
+          </div>
+
+          <!-- Map Legend Bar -->
+          <div class="map-legend-bar card">
+            <span class="legend-title">Legend:</span>
+            <span class="legend-item"><span class="legend-dot green"></span> Online / Normal</span>
+            <span class="legend-item"><span class="legend-dot amber"></span> High Traffic / Warning</span>
+            <span class="legend-item"><span class="legend-dot red"></span> Offline / Broken Link</span>
+            <span class="legend-item"><span class="legend-pill core"></span> Core Router/Switch</span>
+            <span class="legend-item"><span class="legend-pill server"></span> Server / Host</span>
+            <span class="legend-hint">💡 Tip: Click any device to view its details.</span>
+          </div>
+
+          <!-- Interactive Map Canvas Container -->
+          <div class="card map-canvas-card">
+            <div id="map-loading-indicator" class="map-loading hidden">Building network map...</div>
+            <svg id="interactive-network-svg" width="100%" height="600"></svg>
+            
+            <!-- Map Device Quick Preview Box (Floating) -->
+            <div id="map-floating-card" class="map-floating-card hidden">
+              <div class="card-header">
+                <h4 id="map-card-name">Device Name</h4>
+                <button id="btn-close-map-card" class="btn-close">&times;</button>
+              </div>
+              <div id="map-card-body" class="map-card-body"></div>
+              <div class="map-card-footer">
+                <button id="btn-map-card-details" class="btn btn-sm btn-primary">View Full Details →</button>
+              </div>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- ===================================================================
+             PAGE 4: NETWORK TRAFFIC
+             =================================================================== -->
+        <section id="page-traffic" class="page-view">
+          
+          <div class="page-intro-header">
+            <div>
+              <h2>Network Traffic</h2>
+              <p class="text-muted">See how much data is moving through your network.</p>
+            </div>
+            <div class="time-filter-buttons">
+              <button class="btn btn-filter active" data-time="1h">Last 1 Hour</button>
+              <button class="btn btn-filter" data-time="6h">Last 6 Hours</button>
+              <button class="btn btn-filter" data-time="24h">Last 24 Hours</button>
+              <button class="btn btn-filter" data-time="7d">Last 7 Days</button>
+            </div>
+          </div>
+
+          <!-- 4 Traffic KPI Cards -->
+          <div class="summary-cards-grid">
+            <div class="card stat-card">
+              <div class="stat-icon-box blue">⬇️</div>
+              <div class="stat-meta">
+                <span class="stat-title">Data Coming In</span>
+                <span class="stat-value" id="traffic-card-in">142.5 MB/s</span>
+                <span class="stat-sub">Download rate</span>
+              </div>
+            </div>
+            <div class="card stat-card">
+              <div class="stat-icon-box green">⬆️</div>
+              <div class="stat-meta">
+                <span class="stat-title">Data Going Out</span>
+                <span class="stat-value" id="traffic-card-out">88.2 MB/s</span>
+                <span class="stat-sub">Upload rate</span>
+              </div>
+            </div>
+            <div class="card stat-card">
+              <div class="stat-icon-box purple">🔄</div>
+              <div class="stat-meta">
+                <span class="stat-title">Total Data</span>
+                <span class="stat-value" id="traffic-card-total">1.28 TB</span>
+                <span class="stat-sub">Transferred today</span>
+              </div>
+            </div>
+            <div class="card stat-card">
+              <div class="stat-icon-box amber">🔌</div>
+              <div class="stat-meta">
+                <span class="stat-title">Active Connections</span>
+                <span class="stat-value" id="traffic-card-conn">342</span>
+                <span class="stat-sub">Live sessions</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Live Bandwidth Trend Chart -->
+          <div class="card panel-card">
+            <div class="panel-header">
+              <div>
+                <h3>📈 Data Flow Over Time</h3>
+                <p class="panel-subtitle">Shows upload and download bandwidth trends</p>
+              </div>
+            </div>
+            <div class="panel-body">
+              <canvas id="traffic-full-chart" width="900" height="260"></canvas>
+            </div>
+          </div>
+
+          <!-- Top Data Consumers Table -->
+          <div class="card panel-card">
+            <div class="panel-header">
+              <div>
+                <h3>👥 Top Data Consumers (Top Talkers)</h3>
+                <p class="panel-subtitle">Devices and connections using the most bandwidth</p>
+              </div>
+            </div>
+            <div class="panel-body table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Source Device</th>
+                    <th>Destination Device</th>
+                    <th>Traffic Type</th>
+                    <th>Port</th>
+                    <th>Data Transferred</th>
+                    <th>Packets Sent</th>
+                  </tr>
+                </thead>
+                <tbody id="traffic-top-talkers-body">
+                  <tr><td colspan="6" class="loading-row">Loading traffic consumers...</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Expandable: Advanced Network Details -->
+          <div class="card expandable-card">
+            <button class="expand-header" id="btn-toggle-advanced-traffic">
+              <span>🔧 Advanced Network Details (Protocol Breakdown & Packet Inspector)</span>
+              <span id="icon-expand-traffic">▼</span>
+            </button>
+            <div id="advanced-traffic-content" class="expand-body hidden">
+              <div class="protocol-bar-wrapper">
+                <h4>Protocol Distribution (Web, DNS, Database, Management)</h4>
+                <div id="advanced-protocol-bars" class="protocol-bars-container"></div>
+              </div>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- ===================================================================
+             PAGE 5: ALERTS
+             =================================================================== -->
+        <section id="page-alerts" class="page-view">
+          
+          <div class="page-intro-header">
+            <div>
+              <h2>Alerts</h2>
+              <p class="text-muted">Problems and warnings that need your attention.</p>
+            </div>
+            <button id="btn-refresh-alerts" class="btn btn-secondary">🔄 Refresh Alerts</button>
+          </div>
+
+          <!-- Alerts Filter Toolbar -->
+          <div class="toolbar-card card">
+            <div class="filters-group">
+              <span class="filter-label">Filter:</span>
+              <button class="btn btn-filter active" data-alert-filter="all">All Alerts (<span id="alert-count-all">0</span>)</button>
+              <button class="btn btn-filter" data-alert-filter="CRITICAL">🔴 Critical (<span id="alert-count-crit">0</span>)</button>
+              <button class="btn btn-filter" data-alert-filter="WARNING">🟡 Warnings (<span id="alert-count-warn">0</span>)</button>
+              <button class="btn btn-filter" data-alert-filter="RESOLVED">🟢 Resolved (<span id="alert-count-res">0</span>)</button>
+            </div>
+          </div>
+
+          <!-- Alerts Table Card -->
+          <div class="card table-card">
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Status</th>
+                    <th>Problem Description</th>
+                    <th>Device Affected</th>
+                    <th>Time Reported</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody id="table-alerts-body">
+                  <tr><td colspan="5" class="loading-row">Loading alerts...</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- ===================================================================
+             PAGE 6: IP ADDRESSES
+             =================================================================== -->
+        <section id="page-ipam" class="page-view">
+          
+          <div class="page-intro-header">
+            <div>
+              <h2>IP Addresses</h2>
+              <p class="text-muted">Manage the IP addresses used by your network.</p>
+            </div>
+            <button id="btn-refresh-ipam" class="btn btn-secondary">🔄 Refresh</button>
+          </div>
+
+          <!-- IP Summary Cards -->
+          <div class="summary-cards-grid three-col">
+            <div class="card summary-card">
+              <div class="card-top">
+                <span class="card-label">Total IP Addresses</span>
+                <span class="card-icon blue">📍</span>
+              </div>
+              <div class="card-value" id="ipam-stat-total">768</div>
+              <div class="card-subtitle">Across all configured subnets</div>
+            </div>
+            <div class="card summary-card border-green">
+              <div class="card-top">
+                <span class="card-label">Used IP Addresses</span>
+                <span class="card-icon green">🔵</span>
+              </div>
+              <div class="card-value text-green" id="ipam-stat-used">142</div>
+              <div class="card-subtitle">Assigned to active devices</div>
+            </div>
+            <div class="card summary-card border-blue">
+              <div class="card-top">
+                <span class="card-label">Available IP Addresses</span>
+                <span class="card-icon blue">🟢</span>
+              </div>
+              <div class="card-value text-blue" id="ipam-stat-free">626</div>
+              <div class="card-subtitle">Free for new devices</div>
+            </div>
+          </div>
+
+          <!-- IP Address Table Card -->
+          <div class="card table-card">
+            <div class="panel-header">
+              <h3>Assigned IP Address List</h3>
+              <input type="text" id="ipam-search-input" class="form-input search-input" placeholder="Search IP or hostname...">
+            </div>
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>IP Address</th>
+                    <th>Device Assigned</th>
+                    <th>Status</th>
+                    <th>Location / Network Zone</th>
+                  </tr>
+                </thead>
+                <tbody id="table-ipam-body">
+                  <tr><td colspan="4" class="loading-row">Loading IP addresses...</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- ===================================================================
+             PAGE 7: PERFORMANCE
+             =================================================================== -->
+        <section id="page-performance" class="page-view">
+          
+          <div class="page-intro-header">
+            <div>
+              <h2>Network Performance</h2>
+              <p class="text-muted">Check how well your devices are working.</p>
+            </div>
+            <div class="device-selector-box">
+              <label for="perf-device-select"><strong>Device:</strong></label>
+              <select id="perf-device-select" class="form-select">
+                <option value="">Loading devices...</option>
               </select>
             </div>
-            <div class="toolbar-group">
-              <button id="btn-calc-shortest-path" class="btn btn-outline">Compute Shortest Path</button>
-              <button id="btn-calc-stp" class="btn btn-outline">Calculate Spanning Tree</button>
-            </div>
           </div>
-          <div class="topology-canvas-container">
-            <svg id="topology-svg" width="100%" height="600"></svg>
-            <div id="topo-details-card" class="floating-details-card hidden">
-              <div class="card-header">
-                <h4 id="topo-card-title">Device Details</h4>
-                <button id="btn-close-topo-card" class="btn-close">&times;</button>
-              </div>
-              <div id="topo-card-body" class="card-body"></div>
-            </div>
-          </div>
-        </section>
 
-        <!-- 3. Flow Analytics -->
-        <section id="tab-flows" class="tab-pane">
-          <div class="flows-grid">
-            <div class="panel">
-              <div class="panel-header"><h3>Top Talkers by Bandwidth</h3></div>
-              <div class="panel-body">
-                <table class="data-table">
-                  <thead>
-                    <tr><th>Source IP</th><th>Destination IP</th><th>Protocol</th><th>Port</th><th>Total Bytes</th><th>Packets</th></tr>
-                  </thead>
-                  <tbody id="table-top-talkers"></tbody>
-                </table>
+          <!-- Performance Metric Cards for Selected Device -->
+          <div class="summary-cards-grid">
+            
+            <!-- CPU Usage -->
+            <div class="card stat-card">
+              <div class="stat-icon-box purple">🧠</div>
+              <div class="stat-meta">
+                <span class="stat-title">CPU Usage <span class="help-tooltip" title="Shows how much of the device's processor is currently being used.">ℹ️</span></span>
+                <span class="stat-value" id="perf-val-cpu">24.5%</span>
+                <div class="progress-track"><div id="perf-bar-cpu" class="progress-bar-fill" style="width: 24.5%;"></div></div>
               </div>
             </div>
-            <div class="panel">
-              <div class="panel-header"><h3>Protocol Breakdown</h3></div>
-              <div class="panel-body">
-                <div id="protocol-distribution-bars" class="protocol-bar-container"></div>
+
+            <!-- Memory Usage -->
+            <div class="card stat-card">
+              <div class="stat-icon-box blue">💾</div>
+              <div class="stat-meta">
+                <span class="stat-title">Memory Usage <span class="help-tooltip" title="Shows how much of the device's memory/RAM is currently occupied.">ℹ️</span></span>
+                <span class="stat-value" id="perf-val-mem">38.2%</span>
+                <div class="progress-track"><div id="perf-bar-mem" class="progress-bar-fill" style="width: 38.2%;"></div></div>
+              </div>
+            </div>
+
+            <!-- Network Usage -->
+            <div class="card stat-card">
+              <div class="stat-icon-box green">📶</div>
+              <div class="stat-meta">
+                <span class="stat-title">Network Usage <span class="help-tooltip" title="Shows how much network data the device is currently sending and receiving.">ℹ️</span></span>
+                <span class="stat-value" id="perf-val-net">45.2 MB/s</span>
+                <span class="stat-sub" id="perf-sub-net">Normal throughput</span>
+              </div>
+            </div>
+
+            <!-- Response Time -->
+            <div class="card stat-card">
+              <div class="stat-icon-box amber">⚡</div>
+              <div class="stat-meta">
+                <span class="stat-title">Response Time <span class="help-tooltip" title="How fast the device replies to ping tests (lower is better).">ℹ️</span></span>
+                <span class="stat-value" id="perf-val-ping">1.4 ms</span>
+                <span class="stat-sub">Excellent latency</span>
               </div>
             </div>
           </div>
-        </section>
 
-        <!-- 4. Packet Inspector (Wireshark-Grade) -->
-        <section id="tab-packets" class="tab-pane">
-          <div class="packet-inspector-container">
-            <div class="packet-table-wrapper">
-              <table class="data-table packet-table">
-                <thead>
-                  <tr><th>#</th><th>Time</th><th>Source IP</th><th>Destination IP</th><th>Proto</th><th>Length</th><th>Info</th></tr>
-                </thead>
-                <tbody id="table-packet-frames"></tbody>
-              </table>
+          <!-- Performance Graph & Uptime Panel -->
+          <div class="dashboard-grid-two">
+            
+            <div class="card panel-card">
+              <div class="panel-header">
+                <h3>Live Device Load History</h3>
+                <span class="badge badge-info">Real-Time</span>
+              </div>
+              <div class="panel-body">
+                <canvas id="perf-chart-canvas" width="500" height="220"></canvas>
+              </div>
             </div>
-            <div class="packet-details-split">
-              <div class="panel packet-tree-panel">
-                <div class="panel-header"><h3>Protocol Dissection Tree</h3></div>
-                <div id="packet-tree-view" class="packet-tree">
-                  <div class="empty-state">Select a frame from the packet list above to inspect protocol headers.</div>
+
+            <div class="card panel-card">
+              <div class="panel-header">
+                <h3>Device Health Details</h3>
+              </div>
+              <div class="panel-body">
+                <div class="device-details-grid" id="perf-device-meta-list">
+                  <div class="meta-item">
+                    <span class="meta-label">Device Name:</span>
+                    <strong class="meta-val" id="perf-meta-name">Core Router</strong>
+                  </div>
+                  <div class="meta-item">
+                    <span class="meta-label">IP Address:</span>
+                    <strong class="meta-val" id="perf-meta-ip">10.0.0.1</strong>
+                  </div>
+                  <div class="meta-item">
+                    <span class="meta-label">Status:</span>
+                    <span class="status-badge green" id="perf-meta-status">Online</span>
+                  </div>
+                  <div class="meta-item">
+                    <span class="meta-label">Lost Packets <span class="help-tooltip" title="Packets that did not successfully reach their destination.">ℹ️</span>:</span>
+                    <strong class="meta-val" id="perf-meta-loss">0.0% (Zero loss)</strong>
+                  </div>
+                  <div class="meta-item">
+                    <span class="meta-label">Device Uptime <span class="help-tooltip" title="How long the device has been running without restarting.">ℹ️</span>:</span>
+                    <strong class="meta-val" id="perf-meta-uptime">18 days, 4 hours</strong>
+                  </div>
+                  <div class="meta-item">
+                    <span class="meta-label">Device Connection:</span>
+                    <strong class="meta-val text-green" id="perf-meta-connection">Active & Responding</strong>
+                  </div>
                 </div>
               </div>
-              <div class="panel packet-hex-panel">
-                <div class="panel-header"><h3>Raw Hex / ASCII Payload</h3></div>
-                <pre id="packet-hex-view" class="hex-viewer">00000000  00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  |................|</pre>
+            </div>
+
+          </div>
+
+        </section>
+
+        <!-- ===================================================================
+             PAGE 8: SETTINGS & SIMULATOR
+             =================================================================== -->
+        <section id="page-settings" class="page-view">
+          
+          <div class="page-intro-header">
+            <div>
+              <h2>Settings & Demo Controls</h2>
+              <p class="text-muted">Customize dashboard preferences and control the network simulator.</p>
+            </div>
+          </div>
+
+          <div class="dashboard-grid-two">
+            
+            <!-- Virtual Network Simulator Control Card -->
+            <div class="card panel-card">
+              <div class="panel-header">
+                <div>
+                  <h3>🧪 Virtual Network Lab Simulator</h3>
+                  <p class="panel-subtitle">Test and inject network events into the simulated lab</p>
+                </div>
+                <span class="status-badge green">Active</span>
+              </div>
+              <div class="panel-body">
+                <p class="text-muted">The simulator generates realistic traffic across 15 network devices. You can test how NetMonitor detects events:</p>
+                
+                <div class="sim-actions-flex">
+                  <button id="btn-sim-traffic-spike" class="btn btn-warning">📈 Trigger Traffic Spike</button>
+                  <button id="btn-sim-device-fail" class="btn btn-danger">🔴 Simulate Device Offline</button>
+                  <button id="btn-sim-ddos-burst" class="btn btn-danger">⚡ Simulate DDoS Influx</button>
+                  <button id="btn-sim-restore-all" class="btn btn-secondary">🔄 Reset All to Normal</button>
+                </div>
+                <div id="sim-status-banner" class="sim-feedback-box">
+                  <span>ℹ️ Status: All 15 simulated devices operating normally.</span>
+                </div>
               </div>
             </div>
-          </div>
-        </section>
 
-        <!-- 5. Device CMDB -->
-        <section id="tab-devices" class="tab-pane">
-          <div class="panel">
-            <div class="panel-header">
-              <h3>Managed Network Devices</h3>
-              <button id="btn-add-device" class="btn btn-primary">+ Add Network Device</button>
-            </div>
-            <div class="panel-body">
-              <table class="data-table">
-                <thead>
-                  <tr><th>Hostname</th><th>Management IP</th><th>Type</th><th>Vendor & Model</th><th>OS Version</th><th>Layer</th><th>Status</th><th>CPU / MEM</th></tr>
-                </thead>
-                <tbody id="table-devices-list"></tbody>
-              </table>
-            </div>
-          </div>
-        </section>
-
-        <!-- 6. IPAM & Subnets -->
-        <section id="tab-ipam" class="tab-pane">
-          <div class="panel">
-            <div class="panel-header">
-              <h3>IP Address Blocks & Subnets</h3>
-              <button id="btn-add-subnet" class="btn btn-primary">+ Create IP Block</button>
-            </div>
-            <div class="panel-body">
-              <div id="ipam-blocks-container" class="ipam-cards-grid"></div>
-            </div>
-          </div>
-        </section>
-
-        <!-- 7. Config Drift & Diff -->
-        <section id="tab-configs" class="tab-pane">
-          <div class="panel">
-            <div class="panel-header">
-              <h3>Configuration Baseline vs Current Running Diff</h3>
-              <select id="config-device-select" class="form-select"></select>
-            </div>
-            <div class="panel-body">
-              <div class="diff-viewer-wrapper">
-                <div class="diff-stats" id="diff-stats-header">Added: 0 | Removed: 0 | Unchanged: 0</div>
-                <div id="diff-content" class="diff-editor"></div>
+            <!-- Monitoring Preferences Card -->
+            <div class="card panel-card">
+              <div class="panel-header">
+                <div>
+                  <h3>⚙️ Dashboard Preferences</h3>
+                  <p class="panel-subtitle">Display and auto-refresh settings</p>
+                </div>
+              </div>
+              <div class="panel-body">
+                <div class="settings-form">
+                  <div class="form-group">
+                    <label for="select-refresh-rate"><strong>Auto-Refresh Frequency:</strong></label>
+                    <select id="select-refresh-rate" class="form-select">
+                      <option value="3000">Every 3 seconds (Fastest)</option>
+                      <option value="5000" selected>Every 5 seconds (Recommended)</option>
+                      <option value="15000">Every 15 seconds</option>
+                      <option value="30000">Every 30 seconds</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="select-app-theme"><strong>Color Theme:</strong></label>
+                    <select id="select-app-theme" class="form-select">
+                      <option value="dark" selected>🌙 Dark Theme (Modern Enterprise)</option>
+                      <option value="light">☀️ Light Theme</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <button id="btn-save-settings" class="btn btn-primary">Save Preferences</button>
+                  </div>
+                </div>
               </div>
             </div>
+
           </div>
+
         </section>
 
-        <!-- 8. Alert Center -->
-        <section id="tab-alerts" class="tab-pane">
-          <div class="panel">
-            <div class="panel-header">
-              <h3>Incident Triage & Alert Management</h3>
-            </div>
-            <div class="panel-body">
-              <table class="data-table">
-                <thead>
-                  <tr><th>Severity</th><th>Incident Title</th><th>Entity</th><th>Metric & Value</th><th>Status</th><th>Timestamp</th><th>Actions</th></tr>
-                </thead>
-                <tbody id="table-alerts-list"></tbody>
-              </table>
-            </div>
-          </div>
-        </section>
-
-        <!-- 9. Syslog Stream -->
-        <section id="tab-syslog" class="tab-pane">
-          <div class="panel">
-            <div class="panel-header">
-              <h3>RFC 5424 Structured Syslog Stream</h3>
-            </div>
-            <div class="panel-body">
-              <div id="syslog-feed" class="syslog-terminal"></div>
-            </div>
-          </div>
-        </section>
       </div>
     </main>
   </div>
 
-  <!-- Simulator Control Modal -->
-  <div id="modal-simulator" class="modal-backdrop hidden">
-    <div class="modal-dialog">
+  <!-- ===================================================================
+       MODAL 1: ADD DEVICE MODAL
+       =================================================================== -->
+  <div id="modal-add-device" class="modal-backdrop hidden">
+    <div class="modal-card">
       <div class="modal-header">
-        <h3>Virtual Network Lab Simulator Controls</h3>
-        <button id="btn-close-sim-modal" class="btn-close">&times;</button>
+        <h3>➕ Add Network Device</h3>
+        <button id="btn-close-add-device-modal" class="btn-close">&times;</button>
       </div>
+      <form id="form-add-device" class="modal-body">
+        <div class="form-group">
+          <label><strong>Device Name / Hostname *</strong></label>
+          <input type="text" id="input-dev-name" class="form-input" placeholder="e.g. Core-Router-01" required>
+        </div>
+        <div class="form-group">
+          <label><strong>IP Address *</strong></label>
+          <input type="text" id="input-dev-ip" class="form-input" placeholder="e.g. 192.168.1.1" required>
+        </div>
+        <div class="form-group">
+          <label><strong>Device Type *</strong></label>
+          <select id="input-dev-type" class="form-select">
+            <option value="ROUTER">Router</option>
+            <option value="CORE_SWITCH">Core Switch</option>
+            <option value="DIST_SWITCH">Distribution Switch</option>
+            <option value="ACCESS_SWITCH">Access Switch</option>
+            <option value="FIREWALL">Firewall</option>
+            <option value="SERVER">Server / Host</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label><strong>Location</strong></label>
+          <input type="text" id="input-dev-location" class="form-input" placeholder="e.g. Main Office / Data Center">
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" onclick="DeviceModule.closeAddModal()">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Device</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================================================================
+       MODAL 2: DEVICE DETAILS FULL VIEW MODAL
+       =================================================================== -->
+  <div id="modal-device-details" class="modal-backdrop hidden">
+    <div class="modal-card modal-large">
+      <div class="modal-header">
+        <div>
+          <h3 id="modal-dev-title">Device Details</h3>
+          <p id="modal-dev-sub" class="text-muted">Detailed health and performance metrics</p>
+        </div>
+        <button id="btn-close-device-details-modal" class="btn-close">&times;</button>
+      </div>
+      
       <div class="modal-body">
-        <p>Inject real-time anomalies into the virtual campus network:</p>
-        <div class="sim-actions-grid">
-          <button id="btn-sim-ddos" class="btn btn-danger">&#9889; Inject Volumetric DDoS Attack</button>
-          <button id="btn-sim-spike" class="btn btn-warning">&#128200; Trigger Core Bandwidth Spike</button>
+        <!-- Top Quick Metrics -->
+        <div class="details-top-grid">
+          <div class="detail-kpi">
+            <span class="detail-label">Status</span>
+            <span id="dev-detail-status" class="status-badge green">Online</span>
+          </div>
+          <div class="detail-kpi">
+            <span class="detail-label">IP Address</span>
+            <strong id="dev-detail-ip">10.0.0.1</strong>
+          </div>
+          <div class="detail-kpi">
+            <span class="detail-label">Device Type</span>
+            <span id="dev-detail-type" class="badge badge-info">Router</span>
+          </div>
+          <div class="detail-kpi">
+            <span class="detail-label">Location</span>
+            <strong id="dev-detail-location">Main Office</strong>
+          </div>
+        </div>
+
+        <!-- Metric Bars -->
+        <div class="details-metrics-box card">
+          <div class="metric-row">
+            <div class="metric-row-header">
+              <span><strong>CPU Usage</strong> <span class="help-tooltip" title="Shows how much of the device's processor is currently being used.">ℹ️</span></span>
+              <span id="dev-detail-cpu-val">22.0%</span>
+            </div>
+            <div class="progress-track"><div id="dev-detail-cpu-bar" class="progress-bar-fill" style="width: 22%;"></div></div>
+          </div>
+          <div class="metric-row">
+            <div class="metric-row-header">
+              <span><strong>Memory Usage</strong> <span class="help-tooltip" title="Shows how much of the device's memory is currently occupied.">ℹ️</span></span>
+              <span id="dev-detail-mem-val">41.5%</span>
+            </div>
+            <div class="progress-track"><div id="dev-detail-mem-bar" class="progress-bar-fill" style="width: 41.5%;"></div></div>
+          </div>
+        </div>
+
+        <!-- Additional Specifications Grid -->
+        <div class="details-info-table">
+          <div class="info-cell"><span class="info-k">Device Connection:</span> <strong id="dev-detail-conn" class="text-green">Active & Responding</strong></div>
+          <div class="info-cell"><span class="info-k">Network Usage:</span> <strong id="dev-detail-net">34.2 MB/s</strong></div>
+          <div class="info-cell"><span class="info-k">Lost Packets:</span> <strong id="dev-detail-loss">0.0%</strong></div>
+          <div class="info-cell"><span class="info-k">Device Uptime:</span> <strong id="dev-detail-uptime">14 days, 6 hours</strong></div>
+          <div class="info-cell"><span class="info-k">Vendor & Model:</span> <strong id="dev-detail-vendor">Cisco Catalyst 9600</strong></div>
+          <div class="info-cell"><span class="info-k">Last Checked:</span> <strong id="dev-detail-checked">Just now</strong></div>
+        </div>
+
+        <!-- Recent Messages / Syslog for this device -->
+        <div class="details-messages-box">
+          <h4>Recent Device Messages</h4>
+          <div id="dev-detail-messages" class="messages-scroll-box">
+            <div class="msg-row">No error messages reported. Device is healthy.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Actions -->
+      <div class="modal-footer space-between">
+        <button class="btn btn-secondary" onclick="DeviceModule.closeDetailsModal()">← Back to Devices</button>
+        <div class="footer-btn-group">
+          <button id="btn-dev-action-perf" class="btn btn-outline">📊 View Performance</button>
+          <button id="btn-dev-action-alerts" class="btn btn-outline">🚨 View Alerts</button>
+          <button id="btn-dev-action-map" class="btn btn-primary">🌐 View Connections</button>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- Scripts -->
+  <!-- JavaScript Modules -->
   <script src="js/app.js"></script>
-  <script src="js/topology.js"></script>
   <script src="js/dashboard.js"></script>
-  <script src="js/flow_explorer.js"></script>
-  <script src="js/packet_inspector.js"></script>
   <script src="js/device_manager.js"></script>
-  <script src="js/ipam_manager.js"></script>
-  <script src="js/config_manager.js"></script>
+  <script src="js/topology.js"></script>
+  <script src="js/traffic.js"></script>
   <script src="js/alert_center.js"></script>
-  <script src="js/simulator_control.js"></script>
+  <script src="js/performance.js"></script>
+  <script src="js/ipam_manager.js"></script>
+  <script src="js/settings.js"></script>
 </body>
 </html>
